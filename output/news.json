@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-27T15:32+09:00",
+  "generated_at": "2026-11-30T07:50+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "홈플러스, 석 달 만에 다시 '마지막 영업'‥통매각 가능할까?",
-          "source": "MBC",
-          "link": "https://n.news.naver.com/mnews/article/214/0001538336",
+          "title": "내년부터 '시총' 상폐 기준 → '시총+이익'으로 개정",
+          "source": "비즈워치",
+          "link": "https://n.news.naver.com/mnews/article/648/0000053078",
           "published": null,
-          "count": 56
+          "count": 60
         },
         {
-          "title": "“배당금은 70만원, 수익률은 -30%”…삼전 개미들 웃픈 현실",
-          "source": "이데일리",
-          "link": "https://n.news.naver.com/mnews/article/018/0006416613",
+          "title": "경총 \"민주당 정년연장안, 8년 아닌 4년 만에 65세 정년…청년 채용 위축\"",
+          "source": "노컷뉴스",
+          "link": "https://n.news.naver.com/mnews/article/079/0004214939",
           "published": null,
-          "count": 35
+          "count": 51
         },
         {
-          "title": "삼성SDI, 3차 ESS 입찰 물량 63% 확보…SK온 점유율 줄어도 물량 56%↑",
-          "source": "아이뉴스24",
-          "link": "https://n.news.naver.com/mnews/article/031/0001079018",
+          "title": "'반도체 잔치'에 날아든 고금리 청구서…대출이자 얼마나 늘까[반도체 호황의 역설②]",
+          "source": "뉴시스",
+          "link": "https://n.news.naver.com/mnews/article/003/0014351059",
           "published": null,
-          "count": 34
+          "count": 36
         },
         {
-          "title": "벤타엑스·스톤브이스튜디오, 영화 '한산' LBVR 콘텐츠 베타 체험전…내년 정식 출시",
-          "source": "데일리안",
-          "link": "https://n.news.naver.com/mnews/article/119/0003160270",
+          "title": "‘5000여 대가 3540만㎞ 달렸다’…현대차그룹, 캘리포니아서 21년째 이어진 혹독한 담금질 [여車저車]",
+          "source": "헤럴드경제",
+          "link": "https://n.news.naver.com/mnews/article/016/0002729908",
           "published": null,
-          "count": 18
+          "count": 27
         },
         {
-          "title": "미래도시 선점… ‘세종스마트시티 엘 수자인’ 견본주택 ‘오픈런’",
-          "source": "디지털타임스",
-          "link": "https://n.news.naver.com/mnews/article/029/0003061511",
+          "title": "증시 조정에 '황제주' 4곳만 남았다…고점 대비 낙폭 확대",
+          "source": "뉴시스",
+          "link": "https://n.news.naver.com/mnews/article/003/0014351716",
           "published": null,
           "count": 14
         }
@@ -45,39 +45,31 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "코스닥 7%대 폭등에 ‘사이드카’…코스피 4%대 급등",
-          "source": "코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBILVZZakRIbmpCbG1mTllMU0RNMVpRenlXbEFkVXBia2NiVmVaREt1SFIxcFBJaGs5SERqejNBSHZUS3ozd3c3NXNB?oc=5",
-          "published": "2026-11-27T15:16+09:00",
-          "count": 13
+          "title": "‘증안펀드·젠슨 황 청문회’ 변수…코스피 5000선 탈환 갈림길 [주간 증시 전망]",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55OHNJZHRyUkRNNmRjTFRlNkZtUGxyZHRNbDh2b3NqTW54MExMNVhrXzV3YWdKMFB4OVhqczZrODZNdmpFNXZZczZTSTR0SzBOZGfSAVNBVV95cUxNcU5tM1F6OUo1clBNMGJrSGVwSnZSdU8ydThESzdiX1paaHVIVE1paVhQUUEyWDdfMmdvQ2xVRUtCREVjVkFOTHVNNHo1djZxLXREdw?oc=5",
+          "published": "2026-11-30T06:00+09:00",
+          "count": 5
         },
         {
-          "title": "코스피, 장 초반 4800선 회복…코스닥 4%대 강세",
-          "source": "블루밍비트",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rM1RBWno0N0IwWFZpWE5VdkdLVWJTeW9Ibm55b1BWRVppai1TVG85aG9qYTVuOVp5MV9XWkpGN2tzNGkzOUFkQ0lBZGt3cG1B?oc=5",
-          "published": "2026-11-27T10:34+09:00",
-          "count": 10
+          "title": "20조 증안펀드 추진·美 반도체지수 4.7% 급등…코스피 5000선 되찾나[오늘 아침 당신이 알아야 할 7가지]",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOVN5MGFubC14RV9OWjVOcFFBSmlPdUc0SF9HR3F2OENpQXFfTi1hbXdUcUNVT2tuMG5GallkZ1JBR2FBMXQ4dFpGX05Yb2JWS2RYbzh6LVdEZw?oc=5",
+          "published": "2026-11-30T07:35+09:00",
+          "count": 3
         },
         {
-          "title": "[위클리오늘] 코스피 4700선 상승 출발···환율 1340원대",
-          "source": "위클리오늘",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mSnhKalAtUGhOLVdqR0g4aG1YN2xyTEI4aUZwTzlBYUV1UUFYblNqZzZrbmtTWEdWUjhRcllFbXhsUmpVMVpZYWpjbWQ1YjRhY0tUOHp2RjNJTG1zV1RnRjBMbm1wUk9sb2pIYkx4Zw?oc=5",
-          "published": "2026-11-27T10:17+09:00",
-          "count": 6
+          "title": "“공매도 금지” 코스피 반토막에 촛불 든 개미들",
+          "source": "문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhRXVWaGZUc2wtS3lPRURHNmxhTVI1c25TdlAtZnJmOEkycmtLSHNrT1FCa3hNNGlfSDE3Q3dzaHA0SjUzM2N5SDh3eU15LVc5?oc=5",
+          "published": "2026-11-29T11:55+09:00",
+          "count": 3
         }
       ]
     },
     {
       "title": "미국 증시",
-      "items": [
-        {
-          "title": "S&P500 선물, 추수감사절 휴장 후 상승세…美 국채금리↑ |",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QcGtxUkdNS1BLNHNZV25DMF80VkJzMk94X3F1cGQyaGF3RGRjc3pXOVZESEVfeFRmMEl1ajhkNWxzaTB1MGdOT2FpZzJseDlST1JCdGIzOTVCOTFQdXVWSUdSaHJZalZibDc3dW5mOWJ6bVp0?oc=5",
-          "published": "2026-11-27T11:51+09:00",
-          "count": 3
-        }
-      ]
+      "items": []
     }
   ]
 }
