@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-11-30T07:50+09:00",
+  "generated_at": "2026-11-30T15:53+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "내년부터 '시총' 상폐 기준 → '시총+이익'으로 개정",
-          "source": "비즈워치",
-          "link": "https://n.news.naver.com/mnews/article/648/0000053078",
+          "title": "금융권, 10조7600억 증안펀드 약정액 납입 결정…\"발동 요건, 재논의\"",
+          "source": "파이낸셜뉴스",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611325",
           "published": null,
-          "count": 60
+          "count": 120
         },
         {
-          "title": "경총 \"민주당 정년연장안, 8년 아닌 4년 만에 65세 정년…청년 채용 위축\"",
-          "source": "노컷뉴스",
-          "link": "https://n.news.naver.com/mnews/article/079/0004214939",
-          "published": null,
-          "count": 51
-        },
-        {
-          "title": "'반도체 잔치'에 날아든 고금리 청구서…대출이자 얼마나 늘까[반도체 호황의 역설②]",
-          "source": "뉴시스",
-          "link": "https://n.news.naver.com/mnews/article/003/0014351059",
-          "published": null,
-          "count": 36
-        },
-        {
-          "title": "‘5000여 대가 3540만㎞ 달렸다’…현대차그룹, 캘리포니아서 21년째 이어진 혹독한 담금질 [여車저車]",
+          "title": "‘2037년 65세 정년’ 입법 본격화…청년고용·임금체계 개편 ‘숙제’",
           "source": "헤럴드경제",
-          "link": "https://n.news.naver.com/mnews/article/016/0002729908",
+          "link": "https://n.news.naver.com/mnews/article/016/0002729912",
+          "published": null,
+          "count": 72
+        },
+        {
+          "title": "반도체·자동차 생산 주춤하자…10월 생산·소비·투자 ‘트리플 감소’",
+          "source": "동아일보",
+          "link": "https://n.news.naver.com/mnews/article/020/0003766165",
+          "published": null,
+          "count": 71
+        },
+        {
+          "title": "중기부, 골목형상점가 지정기준 재정자립도별 차등…조례 완화 폐지",
+          "source": "전자신문",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491298",
           "published": null,
           "count": 27
         },
         {
-          "title": "증시 조정에 '황제주' 4곳만 남았다…고점 대비 낙폭 확대",
-          "source": "뉴시스",
-          "link": "https://n.news.naver.com/mnews/article/003/0014351716",
+          "title": "내일부터 고난도 ELS 낙인 10%P 앞두면 '투자자 알림'",
+          "source": "아시아경제",
+          "link": "https://n.news.naver.com/mnews/article/277/0005849625",
           "published": null,
-          "count": 14
+          "count": 20
         }
       ]
     },
@@ -45,31 +45,39 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "‘증안펀드·젠슨 황 청문회’ 변수…코스피 5000선 탈환 갈림길 [주간 증시 전망]",
-          "source": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55OHNJZHRyUkRNNmRjTFRlNkZtUGxyZHRNbDh2b3NqTW54MExMNVhrXzV3YWdKMFB4OVhqczZrODZNdmpFNXZZczZTSTR0SzBOZGfSAVNBVV95cUxNcU5tM1F6OUo1clBNMGJrSGVwSnZSdU8ydThESzdiX1paaHVIVE1paVhQUUEyWDdfMmdvQ2xVRUtCREVjVkFOTHVNNHo1djZxLXREdw?oc=5",
-          "published": "2026-11-30T06:00+09:00",
+          "title": "코스피 주가 급등…매수 사이드카 발동",
+          "source": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zSV85dlhTU0hzdHNZdnc1OFZaWmduYk53ZFZaT0RUcFNHTEl3eFNMSTNmUEkwZWRpYjVBWmtSV21MVXBMWDhJNTJWXzZVTVN1NDc0?oc=5",
+          "published": "2026-11-30T15:39+09:00",
+          "count": 7
+        },
+        {
+          "title": "코스피, 반도체주 강세·증안펀드 기대감에 3%대 상승 출발···5000선 회복",
+          "source": "서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUUNLLXA3UDNNWURLZjd0b1d5TVFSbHpTTEJLN0l4Mi11TUt1NHZJNTJrMU15QmJGRmRVMXpMZVdiS3VNYkxwTDZ5Q0R0dlJYT1BnUHB6SFJGNW04MS1VMjVmVHpxX01Wc3c?oc=5",
+          "published": "2026-11-30T15:24+09:00",
+          "count": 7
+        },
+        {
+          "title": "코스피, 외국인 매수세·증안펀드 기대감에 5,000선 탈환",
+          "source": "프리진경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvOWh3bm5YWmhNZ0UxbVluRndNZldYQUtvYTBqZXBuSmQ2Y2FvY0I2YUtrc3ZhNkM4c3ZKTTNMajduVWgzZWFURUUwYlN4b1Q4eW0wazgtaTRXT0VJTlNlMnpPZml1TGxJMmpubg?oc=5",
+          "published": "2026-11-30T11:40+09:00",
           "count": 5
-        },
-        {
-          "title": "20조 증안펀드 추진·美 반도체지수 4.7% 급등…코스피 5000선 되찾나[오늘 아침 당신이 알아야 할 7가지]",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOVN5MGFubC14RV9OWjVOcFFBSmlPdUc0SF9HR3F2OENpQXFfTi1hbXdUcUNVT2tuMG5GallkZ1JBR2FBMXQ4dFpGX05Yb2JWS2RYbzh6LVdEZw?oc=5",
-          "published": "2026-11-30T07:35+09:00",
-          "count": 3
-        },
-        {
-          "title": "“공매도 금지” 코스피 반토막에 촛불 든 개미들",
-          "source": "문화일보",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhRXVWaGZUc2wtS3lPRURHNmxhTVI1c25TdlAtZnJmOEkycmtLSHNrT1FCa3hNNGlfSDE3Q3dzaHA0SjUzM2N5SDh3eU15LVc5?oc=5",
-          "published": "2026-11-29T11:55+09:00",
-          "count": 3
         }
       ]
     },
     {
       "title": "미국 증시",
-      "items": []
+      "items": [
+        {
+          "title": "젠슨 황 청문회 앞둔 뉴욕증시…나스닥 지난주 6.7% 반등",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sMTF3LUN4cDJicVBmQWFsSFpMSGpIN0xGdWdNTGtPYzhFeTZsazZ3OXpLVUpkNFJteXdvRXNrbS1VUXhCUGk1Q2NXdE5kcWJHNU5LRktWMUZDblYtN01mREtEV3BfWkE?oc=5",
+          "published": "2026-11-30T15:08+09:00",
+          "count": 3
+        }
+      ]
     }
   ]
 }
