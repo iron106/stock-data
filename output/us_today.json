@@ -1,125 +1,124 @@
 {
-  "generated_at": "2026-11-30T07:50+09:00",
-  "us_session_date": "2026-11-27",
-  "state": "add",
-  "message": "추가 매수 유리 구간: 과거 이런 날 산 경우 20~60일 성과가 평소보다 좋았습니다 (통계적으로는 약함).",
+  "generated_at": "2026-12-01T08:15+09:00",
+  "us_session_date": "2026-11-30",
+  "state": "normal",
+  "message": "보통: 사고 싶은 종목은 기다리지 말고 분할 매수하세요 (기다리면 평균적으로 손해였습니다).",
   "reasons": [
-    "CNN 공포탐욕지수 24.9 (극단적 공포)",
-    "해외 나스닥100 2배(QLD)는 이번 주 현금: 나스닥100이 200일 평균선보다 4.9% 아래입니다. QLD를 갖고 있으면 이번 주 첫 거래일 미국장 시가에 팝니다.",
+    "해외 나스닥100 2배(QLD)는 이번 주 현금: 나스닥100이 200일 평균선보다 4.9% 아래입니다. QLD를 갖고 있으면 이번 주 첫 거래일 미국장 시가에 팝니다. / 이번 달 종목은 현금: S&P500이 200일 평균선 아래라 쉬는 달입니다. 갖고 있던 종목은 이번 달 첫 거래일에 팝니다.",
     "국내 이번 주는 현금: 코스피가 200일 평균선 아래라 쉬는 주입니다. 갖고 있던 종목은 이번 주 첫 거래일 09:00 시가에 팝니다."
   ],
   "indicators": {
-    "vix": 23.81,
-    "vix3m": 23.82,
-    "vix_term": 1.0,
+    "vix": 21.96,
+    "vix3m": 22.63,
+    "vix_term": 0.97,
     "fear_greed": {
-      "score": 24.9,
-      "rating": "extreme fear",
-      "prev_close": 15.6
+      "score": 29.1,
+      "rating": "fear",
+      "prev_close": 24.9
     },
-    "sp500": 7297.49,
-    "sp500_1d_pct": 1.6
+    "sp500": 7344.73,
+    "sp500_1d_pct": 0.65
   },
   "momentum_top20": [
     {
       "ticker": "MRNA",
       "name": "모더나",
-      "mom_12_1_pct": 757.4
+      "mom_12_1_pct": 817.7
     },
     {
       "ticker": "SNDK",
       "name": "샌디스크",
-      "mom_12_1_pct": 543.5
+      "mom_12_1_pct": 518.2
     },
     {
       "ticker": "MU",
       "name": "마이크론 테크놀로지",
-      "mom_12_1_pct": 295.1
+      "mom_12_1_pct": 267.9
     },
     {
       "ticker": "DELL",
       "name": "델 테크놀로지스",
-      "mom_12_1_pct": 256.6
+      "mom_12_1_pct": 221.2
     },
     {
       "ticker": "LITE",
       "name": "루멘텀",
-      "mom_12_1_pct": 182.8
+      "mom_12_1_pct": 164.4
     },
     {
       "ticker": "OKTA",
       "name": "옥타",
-      "mom_12_1_pct": 176.2
+      "mom_12_1_pct": 158.2
     },
     {
       "ticker": "HPE",
       "name": "휴렛팩커드 엔터프라이즈",
-      "mom_12_1_pct": 169.2
-    },
-    {
-      "ticker": "AMD",
-      "name": "AMD",
-      "mom_12_1_pct": 160.4
+      "mom_12_1_pct": 151.1
     },
     {
       "ticker": "STX",
       "name": "씨게이트 테크놀로지",
-      "mom_12_1_pct": 153.2
+      "mom_12_1_pct": 138.6
     },
     {
-      "ticker": "MRVL",
-      "name": "마벨 테크놀로지",
-      "mom_12_1_pct": 144.2
-    },
-    {
-      "ticker": "WDC",
-      "name": "웨스턴 디지털",
-      "mom_12_1_pct": 142.1
-    },
-    {
-      "ticker": "INTC",
-      "name": "인텔",
-      "mom_12_1_pct": 127.0
+      "ticker": "AMD",
+      "name": "AMD",
+      "mom_12_1_pct": 129.7
     },
     {
       "ticker": "MPC",
       "name": "마라톤 페트롤리엄",
-      "mom_12_1_pct": 123.3
+      "mom_12_1_pct": 126.7
     },
     {
-      "ticker": "ILMN",
-      "name": "일루미나",
-      "mom_12_1_pct": 120.7
+      "ticker": "WDC",
+      "name": "웨스턴 디지털",
+      "mom_12_1_pct": 123.9
     },
     {
       "ticker": "VLO",
       "name": "발레로 에너지",
-      "mom_12_1_pct": 117.6
+      "mom_12_1_pct": 121.4
     },
     {
-      "ticker": "CRL",
-      "name": "찰스리버 래버러토리스",
-      "mom_12_1_pct": 111.1
+      "ticker": "MRVL",
+      "name": "마벨 테크놀로지",
+      "mom_12_1_pct": 115.6
     },
     {
       "ticker": "APA",
       "name": "APA",
-      "mom_12_1_pct": 106.3
-    },
-    {
-      "ticker": "CRWD",
-      "name": "크라우드스트라이크",
-      "mom_12_1_pct": 105.2
+      "mom_12_1_pct": 108.9
     },
     {
       "ticker": "BE",
       "name": "블룸 에너지",
-      "mom_12_1_pct": 103.5
+      "mom_12_1_pct": 105.4
+    },
+    {
+      "ticker": "CRL",
+      "name": "찰스리버 래버러토리스",
+      "mom_12_1_pct": 104.1
+    },
+    {
+      "ticker": "PSX",
+      "name": "필립스66",
+      "mom_12_1_pct": 102.4
+    },
+    {
+      "ticker": "CRWD",
+      "name": "크라우드스트라이크",
+      "mom_12_1_pct": 98.7
     },
     {
       "ticker": "PANW",
       "name": "팔로알토 네트웍스",
-      "mom_12_1_pct": 100.2
+      "mom_12_1_pct": 94.9
+    },
+    {
+      "ticker": "ILMN",
+      "name": "일루미나",
+      "mom_12_1_pct": 83.3
     }
   ],
   "note": "모멘텀 목록은 참고용 (60일 +2.6%p, 근거 약함). 추천이 아니라 정보입니다.",
@@ -134,55 +133,14 @@
     "ndx_ma200": 28098.6,
     "ndx_gap_pct": -4.9,
     "ndx_above_200ma": false,
-    "stock_month": "2026-11",
+    "stock_month": "2026-12",
     "stock_rule": "종목 5: 매달 첫 거래일 미국장 시가에 사고, 다음 달 목록에서 빠지면 팖 (동일 비중)",
     "basic": {
       "label": "해외 종목 5 · 3개월 모멘텀 상위 5 (S&P500 200일선 아래면 현금)",
       "backtest": "2004~2026 연 +11.5% (S&P500 +9%), 최대 낙폭 −38%",
-      "picks": [
-        {
-          "rank": 1,
-          "ticker": "MRNA",
-          "name": "모더나",
-          "mom_pct": 233.4,
-          "signal_close": 221.72
-        },
-        {
-          "rank": 2,
-          "ticker": "P",
-          "name": "에버퓨어",
-          "mom_pct": 67.0,
-          "signal_close": 126.98
-        },
-        {
-          "rank": 3,
-          "ticker": "TWLO",
-          "name": "트윌리오",
-          "mom_pct": 51.8,
-          "signal_close": 205.03
-        },
-        {
-          "rank": 4,
-          "ticker": "SMCI",
-          "name": "슈퍼마이크로",
-          "mom_pct": 37.9,
-          "signal_close": 32.95
-        },
-        {
-          "rank": 5,
-          "ticker": "RVTY",
-          "name": "레비티",
-          "mom_pct": 36.0,
-          "signal_close": 157.0
-        }
-      ],
-      "added": [
-        "MRNA",
-        "P",
-        "TWLO",
-        "SMCI",
-        "RVTY"
-      ],
+      "picks": [],
+      "note": "이번 달 종목은 현금: S&P500이 200일 평균선 아래라 쉬는 달입니다. 갖고 있던 종목은 이번 달 첫 거래일에 팝니다.",
+      "added": [],
       "removed": []
     },
     "ndx": {
@@ -196,52 +154,10 @@
     "aggressive": {
       "label": "나스닥100 2배(QLD) · 매주 판단 (200일선 아래면 현금) + 해외 종목 5",
       "backtest": "1986~2026 연 +19% (나스닥100 보유 +14%), 최대 낙폭 −75%, 2000~09년은 0% · 생존편향 없는 지수 검증 (23차)",
-      "picks": [
-        {
-          "rank": 2,
-          "ticker": "MRNA",
-          "name": "모더나",
-          "mom_pct": 233.4,
-          "signal_close": 221.72
-        },
-        {
-          "rank": 3,
-          "ticker": "P",
-          "name": "에버퓨어",
-          "mom_pct": 67.0,
-          "signal_close": 126.98
-        },
-        {
-          "rank": 4,
-          "ticker": "TWLO",
-          "name": "트윌리오",
-          "mom_pct": 51.8,
-          "signal_close": 205.03
-        },
-        {
-          "rank": 5,
-          "ticker": "SMCI",
-          "name": "슈퍼마이크로",
-          "mom_pct": 37.9,
-          "signal_close": 32.95
-        },
-        {
-          "rank": 6,
-          "ticker": "RVTY",
-          "name": "레비티",
-          "mom_pct": 36.0,
-          "signal_close": 157.0
-        }
-      ],
-      "added": [
-        "MRNA",
-        "P",
-        "TWLO",
-        "SMCI",
-        "RVTY"
-      ],
+      "picks": [],
+      "added": [],
       "removed": [],
-      "note": "나스닥100 2배(QLD)는 이번 주 현금: 나스닥100이 200일 평균선보다 4.9% 아래입니다. QLD를 갖고 있으면 이번 주 첫 거래일 미국장 시가에 팝니다."
+      "note": "나스닥100 2배(QLD)는 이번 주 현금: 나스닥100이 200일 평균선보다 4.9% 아래입니다. QLD를 갖고 있으면 이번 주 첫 거래일 미국장 시가에 팝니다. / 이번 달 종목은 현금: S&P500이 200일 평균선 아래라 쉬는 달입니다. 갖고 있던 종목은 이번 달 첫 거래일에 팝니다."
     }
   }
 }
