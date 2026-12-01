@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-01T16:48+09:00",
+  "generated_at": "2026-12-02T08:47+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "70년대생 전면에 내세운 KB…국민은행장에 서기원 부행장",
+          "title": "유진투자증권, 다올증권 품는다…3000억에 지분 50% 취득",
+          "source": "데일리안",
+          "link": "https://n.news.naver.com/mnews/article/119/0003161630",
+          "published": null,
+          "count": 52
+        },
+        {
+          "title": "삼성, 28년간 끊임없는 나눔… 기업 릴레이 모금 시동",
+          "source": "문화일보",
+          "link": "https://n.news.naver.com/mnews/article/021/0002836776",
+          "published": null,
+          "count": 46
+        },
+        {
+          "title": "완성차 5개사, 11월 66만대로 1% 감소…내수 뒷걸음 속 수출로 버텨(종합)",
           "source": "이데일리",
-          "link": "https://n.news.naver.com/mnews/article/018/0006417757",
+          "link": "https://n.news.naver.com/mnews/article/018/0006418439",
           "published": null,
-          "count": 84
+          "count": 36
         },
         {
-          "title": "26조 커버드콜 ETF 열풍…'고분배율' 뒤 원금손실 주의",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005612326",
+          "title": "‘시세 95%’ 은퇴자마을...집 있어도 55세 이상 입주 가능",
+          "source": "서울경제",
+          "link": "https://n.news.naver.com/mnews/article/011/0004688115",
           "published": null,
-          "count": 29
+          "count": 31
         },
         {
-          "title": "수협은행장 선임, 해 넘긴다…5차 회의서도 인선 불발",
-          "source": "이데일리",
-          "link": "https://n.news.naver.com/mnews/article/018/0006418334",
+          "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
+          "source": "한국경제",
+          "link": "https://n.news.naver.com/mnews/article/015/0005360248",
           "published": null,
-          "count": 26
-        },
-        {
-          "title": "내년부터 'AI 에이전트' 시대 열린다..계좌이체부터 차보험 추천·가입까지",
-          "source": "머니투데이",
-          "link": "https://n.news.naver.com/mnews/article/008/0005449063",
-          "published": null,
-          "count": 25
-        },
-        {
-          "title": "계열사 합병가액 '시가→공정가액'…외부평가·공시 강화",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005612451",
-          "published": null,
-          "count": 19
+          "count": 15
         }
       ]
     },
@@ -45,10 +45,24 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "코스피, 외국인 매수에 5280선 회복···4거래일 연속 상승",
-          "source": "스마트비즈",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WcU1icUhVblFfdGR4WE5KRi1MRmJaQ3pMN2p3cWRCMGtFRjBCeWxCbW5BRXRTQkF3ZXB1bkRlUlZjU2VfOEtnbGFCTTJnYTYySHRXdGlLZThBRHMya0xZUjVoYzFVQm81ckMtbA?oc=5",
-          "published": "2026-12-01T16:11+09:00",
+          "title": "[마감시황] 코스피, 외국인 순매수에 5280선 회복...반도체주 강세",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlVzBFZHNZeTc2eE04N3RIN2dzYTJWcWhxa1EtZWFSbnE0NVk5V25hTjJQdVlJY0s0VXFBcUowVWl1UDg3WF83dTNKRzg0WlN2X2tOaFdaQWQ1ZnMwLWtwVFBaczc2SzFabVJmMUJLVkNuUQ?oc=5",
+          "published": "2026-12-01T17:54+09:00",
+          "count": 7
+        },
+        {
+          "title": "[AI MY 증시전망] 美 기술주 훈풍에 코스피 상승 기대",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqUWxqTnhTdUtKTXcwWTREY182dkJSSW9Oc2NubXVCYzk1Q013d3NmRHhoajltWlh2a1M1XzlxclVCci1Va0ZYUVB5V3JQTXU0UXdXMEJEUkl6dm9G?oc=5",
+          "published": "2026-12-02T08:15+09:00",
+          "count": 5
+        },
+        {
+          "title": "[마켓펄스] “외국인이 사면 오른다”...코스피, 3거래일 연속 상승 마감",
+          "source": "투데이신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lYlNybDNnYldyTjdyemVQV2VxV051NjlfNFkyWlJSdFE1cGZjQWp1NGhZbWlSRlpDYnNmcm0wU0NiSWFULVY4VnFiTnJCZHZZeTRrOTkycTZaY2U3UHdjaUZQM3pfZ2RORnln0gFvQVVfeXFMT3hNYVEyTmlFUWYyZllkdWNBMC1TZzI4RTFyTmRRRkNwd1QyRjZhVFo0R2l4eE4yVkRYVW44Vm1XUnRjNGR6VzZIVnRxMFphMzdZNk5tN1pjX0NIdDdrRGNHMmVNdmZZMWg0czVGLUFN?oc=5",
+          "published": "2026-12-01T17:13+09:00",
           "count": 5
         }
       ]
@@ -57,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "美 증시, AI주 반등에 나스닥 1.45% 상승...월간 낙폭은 18년 만에 최대",
-          "source": "더퍼블릭",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52emlqdldsVmhGWktocTFZaUxBYUVhbzd2UzFRaEVtWTg5Y0dpRUhmZUczam5uVWNvU2xaS2FDdEpkcnNFYTI4d2lKT19zRE5pVjNPblNMNTB6NmNQeXBsMWJueFBYbTF0eEUw0gFvQVVfeXFMUFdicHZPeXBncHR5LW9DQ1VaX3NCczZ0QVhCT19BalE2XzBtUkh6a1JoZ1Y5U29FN0JJOFppUXdzQXcwZ3hkZ0pKWFV4ckJqdVRiV1kzcVlCOGt2czJRY1haM0NXSFQxTTVWcWtXSktN?oc=5",
-          "published": "2026-12-01T11:27+09:00",
-          "count": 25
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.31%↑",
+          "source": "블루밍비트",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91bkptR2xXb2ZEc2tVYnU5RWdfVjhMd0VrMERhMHN6dThfWXlJMjJ4Uzl2emtKdm81Qll0Z1R5b3ZxbHBsaWl4SkpuZFRLY3Bh?oc=5",
+          "published": "2026-12-02T08:25+09:00",
+          "count": 41
         },
         {
-          "title": "뉴욕증시, AI·반도체 강세에 일제히 상승 마감…나스닥 1.45%↑",
-          "source": "nbn 시사경제",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50WmtSclZtajBiU3c0cEF5RnBNLXo2THNFMUhaQ0xqUVJGaE5OcEQ3VVNhNC1paDcyZTJvOWtCVnQ0ZlEzOVA4ZHM1dHB6T2xYdl9FR1gwaHY2eHltQ1hLWVpxTF9yM3Z1bnc?oc=5",
-          "published": "2026-12-01T09:24+09:00",
-          "count": 20
+          "title": "[모닝 경제 브리핑] 美 증시, 엔비디아發 AI 투자 낙관론에 반도체 급등…나스닥 1.31%↑, SOX 4.71%↑",
+          "source": "프리진경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tdnFOV0hmaXRxM2w2OU1sSHJnTVpPYm90Z0pxanhkSTkyNmR6SWlUOFh6YlRTbVNob3M0TDBjNm9Ia1N0eVUzWUs3bGZyOWljdDA4aVlSWkc0Tm1GNkIxWDFLRjk0bFN4YXdOdg?oc=5",
+          "published": "2026-12-02T07:57+09:00",
+          "count": 3
         },
         {
-          "title": "반도체주 반등에 나스닥 상승, 11월은 하락 마감",
-          "source": "네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YZWVWU2FsVmhPY0tKNVJva0lvSzBPcUpNLWVkYlU4T2Z6SEFMVkRJSVBPbzR5d0dVbWZKNDhrNDBFcXZUQmZwZXc5UnlBZER5MmxLci1nNmQ?oc=5",
-          "published": "2026-12-01T09:58+09:00",
-          "count": 8
+          "title": "뉴욕증시, AI주 저가 매수세에 나스닥 1.45% 상승…앤트로픽 상장 후 최고가",
+          "source": "직썰",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YMVhnWHo4dm5SN0RLNkd3SVhDc2d5R3MtbmVpemhYdTBMV3FPNkQtVVlUY3B6VDlQaUgyMjU1WDVabVh5RDRxU2N3elpYSjY4dWROVDNPd0trRk1yUTFDZk5ZWXQ1ZUEt0gFsQVVfeXFMTXlVWnBXM29qSldNaXgyQXRzRzA5MVJZdmw2czdYOUxpcVZSdWh3N0xsQVZkS1g0N0gzUWVzdi1yOTg3OFlLRGowOWFPclhIejZMZHRlYW96alF2VUtKcy1rUUs2RFRqSFYyQ2Ru?oc=5",
+          "published": "2026-12-02T07:42+09:00",
+          "count": 3
         }
       ]
     }
