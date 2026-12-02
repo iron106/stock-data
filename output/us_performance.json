@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:14+09:00",
+  "updated_at": "2026-12-02T11:35+09:00",
   "by_state": {
     "add": {
       "days": 8,
@@ -7,7 +7,7 @@
       "sp500_fwd60_avg_pct": null
     },
     "normal": {
-      "days": 4,
+      "days": 5,
       "sp500_fwd20_avg_pct": null,
       "sp500_fwd60_avg_pct": null
     }
@@ -17,37 +17,43 @@
       "months": [
         {
           "month": "2026-11",
-          "status": "보유 중 (다음 달 첫 거래일에 채점)"
+          "return_pct": -6.99,
+          "sp500_pct": -3.18,
+          "beat_sp500": false
         }
       ],
-      "scored_months": 0,
-      "cum_pct": null,
-      "sp500_cum_pct": null,
-      "beat_rate_pct": null
+      "scored_months": 1,
+      "cum_pct": -6.99,
+      "sp500_cum_pct": -3.18,
+      "beat_rate_pct": 0.0
     },
     "basic": {
       "months": [
         {
           "month": "2026-11",
-          "status": "보유 중 (다음 달 첫 거래일에 채점)"
+          "return_pct": -17.16,
+          "sp500_pct": -3.18,
+          "beat_sp500": false
         }
       ],
-      "scored_months": 0,
-      "cum_pct": null,
-      "sp500_cum_pct": null,
-      "beat_rate_pct": null
+      "scored_months": 1,
+      "cum_pct": -17.16,
+      "sp500_cum_pct": -3.18,
+      "beat_rate_pct": 0.0
     },
     "stock5": {
       "months": [
         {
           "month": "2026-11",
-          "status": "보유 중 (다음 달 첫 거래일에 채점)"
+          "return_pct": -9.61,
+          "sp500_pct": -3.18,
+          "beat_sp500": false
         }
       ],
-      "scored_months": 0,
-      "cum_pct": null,
-      "sp500_cum_pct": null,
-      "beat_rate_pct": null
+      "scored_months": 1,
+      "cum_pct": -9.61,
+      "sp500_cum_pct": -3.18,
+      "beat_rate_pct": 0.0
     }
   },
   "weekly": {
