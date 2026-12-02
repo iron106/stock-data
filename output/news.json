@@ -1,43 +1,36 @@
 {
-  "generated_at": "2026-12-02T08:47+09:00",
+  "generated_at": "2026-12-02T16:47+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "유진투자증권, 다올증권 품는다…3000억에 지분 50% 취득",
+          "title": "정부가 벌어준 시간…현대차·기아, 숙제는 中 넘을 '자생력'",
           "source": "데일리안",
-          "link": "https://n.news.naver.com/mnews/article/119/0003161630",
+          "link": "https://n.news.naver.com/mnews/article/119/0003161989",
           "published": null,
-          "count": 52
+          "count": 68
         },
         {
-          "title": "삼성, 28년간 끊임없는 나눔… 기업 릴레이 모금 시동",
-          "source": "문화일보",
-          "link": "https://n.news.naver.com/mnews/article/021/0002836776",
+          "title": "납품대금 선지급 시 이자 떼간 하나로마트에 과징금 42억",
+          "source": "서울신문",
+          "link": "https://n.news.naver.com/mnews/article/081/0003705292",
           "published": null,
-          "count": 46
+          "count": 25
         },
         {
-          "title": "완성차 5개사, 11월 66만대로 1% 감소…내수 뒷걸음 속 수출로 버텨(종합)",
+          "title": "디지털자산기본법, 혁신의 길을 열어 두어야[기고]",
+          "source": "세계일보",
+          "link": "https://n.news.naver.com/mnews/article/022/0004179578",
+          "published": null,
+          "count": 20
+        },
+        {
+          "title": "카드·캐피탈사도 사잇돌대출…한도 최대 3000만원",
           "source": "이데일리",
-          "link": "https://n.news.naver.com/mnews/article/018/0006418439",
+          "link": "https://n.news.naver.com/mnews/article/018/0006418889",
           "published": null,
-          "count": 36
-        },
-        {
-          "title": "‘시세 95%’ 은퇴자마을...집 있어도 55세 이상 입주 가능",
-          "source": "서울경제",
-          "link": "https://n.news.naver.com/mnews/article/011/0004688115",
-          "published": null,
-          "count": 31
-        },
-        {
-          "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
-          "source": "한국경제",
-          "link": "https://n.news.naver.com/mnews/article/015/0005360248",
-          "published": null,
-          "count": 15
+          "count": 19
         }
       ]
     },
@@ -45,25 +38,25 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[마감시황] 코스피, 외국인 순매수에 5280선 회복...반도체주 강세",
-          "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlVzBFZHNZeTc2eE04N3RIN2dzYTJWcWhxa1EtZWFSbnE0NVk5V25hTjJQdVlJY0s0VXFBcUowVWl1UDg3WF83dTNKRzg0WlN2X2tOaFdaQWQ1ZnMwLWtwVFBaczc2SzFabVJmMUJLVkNuUQ?oc=5",
-          "published": "2026-12-01T17:54+09:00",
-          "count": 7
-        },
-        {
-          "title": "[AI MY 증시전망] 美 기술주 훈풍에 코스피 상승 기대",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqUWxqTnhTdUtKTXcwWTREY182dkJSSW9Oc2NubXVCYzk1Q013d3NmRHhoajltWlh2a1M1XzlxclVCci1Va0ZYUVB5V3JQTXU0UXdXMEJEUkl6dm9G?oc=5",
-          "published": "2026-12-02T08:15+09:00",
+          "title": "코스피, 외국인 9570억 순매수에 5일째 상승…5348.86 마감",
+          "source": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdDRBMDJOdG45ajEwZzRWdGhsVkg3Nl9vQWlYc0J5SklCQ3dpcXRwYUMtZElZUjhRclJyQkVUanltSnl2MHNIWTVMRDU0czJLS0M4aDQ3ai0yY2lyS1pRaC04SGRKcDJvT0JiemFmZjPSAXRBVV95cUxOLXFGSFNUWFFaU00xdmJqSTJMclpPMHNHaWdycWJGVVdMZ0N0SFVCLTRKeW4xMExQc1UxS1JrQmdEUXpxb1otY3M1T1JmSUJHbGdNcTdVTS1mNXpNZ3d3MkNkeWRQUzBPM1Z0bkRqN204VHhTNQ?oc=5",
+          "published": "2026-12-02T16:29+09:00",
           "count": 5
         },
         {
-          "title": "[마켓펄스] “외국인이 사면 오른다”...코스피, 3거래일 연속 상승 마감",
-          "source": "투데이신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lYlNybDNnYldyTjdyemVQV2VxV051NjlfNFkyWlJSdFE1cGZjQWp1NGhZbWlSRlpDYnNmcm0wU0NiSWFULVY4VnFiTnJCZHZZeTRrOTkycTZaY2U3UHdjaUZQM3pfZ2RORnln0gFvQVVfeXFMT3hNYVEyTmlFUWYyZllkdWNBMC1TZzI4RTFyTmRRRkNwd1QyRjZhVFo0R2l4eE4yVkRYVW44Vm1XUnRjNGR6VzZIVnRxMFphMzdZNk5tN1pjX0NIdDdrRGNHMmVNdmZZMWg0czVGLUFN?oc=5",
-          "published": "2026-12-01T17:13+09:00",
+          "title": "[증시 레이더] 코스피 5거래일 연속 상승⋯삼성전자 장중 20만원 돌파",
+          "source": "포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ISzZra1FvbEZMbmI0a1RQNlZrZXFRR1h0MFpWSU5UZGdFUzRjUHp3VW5zMlNHazZlOU13cVRmVmhoc2UwbVNCcDdKSGVrdVFLQzhpUkFRZGxnWW5mcVdJ?oc=5",
+          "published": "2026-12-02T15:52+09:00",
           "count": 5
+        },
+        {
+          "title": "[개장시황] 美 증시 기술주 강세·돌아온 외국인…코스피, 2%대 상승",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fM2R6LWxWQmZIM3lOenY3dE5ITEtSbnBVd3BhMDRCcDBWZFdveWdMZXhmZkptblhMLUtLNFkwRU1CMHlHYWtUMkRYLWdXTlUwdEdsNFNMYTFmQdIBWEFVX3lxTE9PYkxZNUNxWURWeWJLaHpCSE5fazgwTEg0R1lQdi1tbnFnSlRaeVBJMVVYOXpmaVVxR00zbDg2NmNfb19hS3NWUTJsZDdaWm4yN2M3RlpSSlM?oc=5",
+          "published": "2026-12-02T09:24+09:00",
+          "count": 3
         }
       ]
     },
@@ -71,25 +64,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.31%↑",
-          "source": "블루밍비트",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91bkptR2xXb2ZEc2tVYnU5RWdfVjhMd0VrMERhMHN6dThfWXlJMjJ4Uzl2emtKdm81Qll0Z1R5b3ZxbHBsaWl4SkpuZFRLY3Bh?oc=5",
-          "published": "2026-12-02T08:25+09:00",
-          "count": 41
+          "title": "[뉴욕증시포커스] 반도체주 강세에 3거래일째 상승…나스닥 1.31%↑",
+          "source": "굿모닝경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1obHFoMWpoU1F1TTFTSTlLQ1NKZS1EZE5pMHhpS2VMZ2phM2ROYWI4anBGU0JzUmdKNEdHVmEtOWVNYThBdF8zTmdYemozcEt1OE5oLXF0Q1pPVDd1cHhaMGdSbEdPaUNBc21DWQ?oc=5",
+          "published": "2026-12-02T10:13+09:00",
+          "count": 35
         },
         {
-          "title": "[모닝 경제 브리핑] 美 증시, 엔비디아發 AI 투자 낙관론에 반도체 급등…나스닥 1.31%↑, SOX 4.71%↑",
-          "source": "프리진경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tdnFOV0hmaXRxM2w2OU1sSHJnTVpPYm90Z0pxanhkSTkyNmR6SWlUOFh6YlRTbVNob3M0TDBjNm9Ia1N0eVUzWUs3bGZyOWljdDA4aVlSWkc0Tm1GNkIxWDFLRjk0bFN4YXdOdg?oc=5",
-          "published": "2026-12-02T07:57+09:00",
-          "count": 3
+          "title": "뉴욕증시 AI 투심 회복에 사흘째 상승...나스닥 1.3%↑",
+          "source": "티제이비",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83SzcwS3JZUlA5djNkYk9sN09hTWd2aUpaazcwOGJwbU4yMW9rR1FQMG9FT3VWd0VnTExWVXpxaWVISVJTWWdSdmJWRUlFdjN0bnNpY0hiM1Awc0Ew?oc=5",
+          "published": "2026-12-02T08:41+09:00",
+          "count": 7
         },
         {
-          "title": "뉴욕증시, AI주 저가 매수세에 나스닥 1.45% 상승…앤트로픽 상장 후 최고가",
-          "source": "직썰",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YMVhnWHo4dm5SN0RLNkd3SVhDc2d5R3MtbmVpemhYdTBMV3FPNkQtVVlUY3B6VDlQaUgyMjU1WDVabVh5RDRxU2N3elpYSjY4dWROVDNPd0trRk1yUTFDZk5ZWXQ1ZUEt0gFsQVVfeXFMTXlVWnBXM29qSldNaXgyQXRzRzA5MVJZdmw2czdYOUxpcVZSdWh3N0xsQVZkS1g0N0gzUWVzdi1yOTg3OFlLRGowOWFPclhIejZMZHRlYW96alF2VUtKcy1rUUs2RFRqSFYyQ2Ru?oc=5",
-          "published": "2026-12-02T07:42+09:00",
-          "count": 3
+          "title": "[뉴욕 증시] 美 국채금리 5%도 못 막아 … AI 기술주 강세에 3대 지수 상승 마감",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5bmtPZ2thR05HWDlsS3Q0a2xXNVlUWTNKcGNPZTNab2ZPSVpsWFNJRzBTVlhFcEk4dVlVLWIyRFZtR1ZkZF9IYm5uXzE2TlZsYVpXMlh6empsYlFKaHJ5V0hIYnZCTmplaXh5VnpYSnI0UQ?oc=5",
+          "published": "2026-12-02T09:54+09:00",
+          "count": 5
         }
       ]
     }
