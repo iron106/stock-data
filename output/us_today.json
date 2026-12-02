@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T08:46+09:00",
-  "us_session_date": "2026-12-01",
+  "generated_at": "2026-12-03T08:57+09:00",
+  "us_session_date": "2026-12-02",
   "state": "normal",
   "message": "보통: 사고 싶은 종목은 기다리지 말고 분할 매수하세요 (기다리면 평균적으로 손해였습니다).",
   "reasons": [
@@ -8,117 +8,117 @@
     "국내 이번 주는 현금: 코스피가 200일 평균선 아래라 쉬는 주입니다. 갖고 있던 종목은 이번 주 첫 거래일 09:00 시가에 팝니다."
   ],
   "indicators": {
-    "vix": 19.26,
-    "vix3m": 20.78,
-    "vix_term": 0.927,
+    "vix": 18.38,
+    "vix3m": 20.25,
+    "vix_term": 0.908,
     "fear_greed": {
-      "score": 35.0,
+      "score": 32.4,
       "rating": "fear",
-      "prev_close": 29.1
+      "prev_close": 35.0
     },
-    "sp500": 7404.2,
-    "sp500_1d_pct": 0.81
+    "sp500": 7401.26,
+    "sp500_1d_pct": -0.04
   },
   "momentum_top20": [
     {
       "ticker": "MRNA",
       "name": "모더나",
-      "mom_12_1_pct": 817.8
+      "mom_12_1_pct": 807.2
     },
     {
       "ticker": "SNDK",
       "name": "샌디스크",
-      "mom_12_1_pct": 518.2
+      "mom_12_1_pct": 479.5
     },
     {
       "ticker": "MU",
       "name": "마이크론 테크놀로지",
-      "mom_12_1_pct": 248.1
+      "mom_12_1_pct": 265.2
     },
     {
       "ticker": "DELL",
       "name": "델 테크놀로지스",
-      "mom_12_1_pct": 188.9
+      "mom_12_1_pct": 205.6
     },
     {
       "ticker": "HPE",
       "name": "휴렛팩커드 엔터프라이즈",
-      "mom_12_1_pct": 133.5
-    },
-    {
-      "ticker": "LITE",
-      "name": "루멘텀",
-      "mom_12_1_pct": 126.0
-    },
-    {
-      "ticker": "OKTA",
-      "name": "옥타",
-      "mom_12_1_pct": 125.8
-    },
-    {
-      "ticker": "MPC",
-      "name": "마라톤 페트롤리엄",
-      "mom_12_1_pct": 123.3
+      "mom_12_1_pct": 138.5
     },
     {
       "ticker": "STX",
       "name": "씨게이트 테크놀로지",
-      "mom_12_1_pct": 122.5
+      "mom_12_1_pct": 134.4
     },
     {
-      "ticker": "AMD",
-      "name": "AMD",
-      "mom_12_1_pct": 116.9
+      "ticker": "MPC",
+      "name": "마라톤 페트롤리엄",
+      "mom_12_1_pct": 125.6
     },
     {
-      "ticker": "VLO",
-      "name": "발레로 에너지",
-      "mom_12_1_pct": 113.7
+      "ticker": "LITE",
+      "name": "루멘텀",
+      "mom_12_1_pct": 124.5
     },
     {
       "ticker": "WDC",
       "name": "웨스턴 디지털",
-      "mom_12_1_pct": 111.6
+      "mom_12_1_pct": 123.2
     },
     {
-      "ticker": "PSX",
-      "name": "필립스66",
-      "mom_12_1_pct": 99.9
+      "ticker": "AMD",
+      "name": "AMD",
+      "mom_12_1_pct": 122.4
     },
     {
-      "ticker": "CRL",
-      "name": "찰스리버 래버러토리스",
-      "mom_12_1_pct": 93.7
+      "ticker": "OKTA",
+      "name": "옥타",
+      "mom_12_1_pct": 119.7
     },
     {
-      "ticker": "APA",
-      "name": "APA",
-      "mom_12_1_pct": 91.8
-    },
-    {
-      "ticker": "CRWD",
-      "name": "크라우드스트라이크",
-      "mom_12_1_pct": 87.3
+      "ticker": "VLO",
+      "name": "발레로 에너지",
+      "mom_12_1_pct": 118.9
     },
     {
       "ticker": "BE",
       "name": "블룸 에너지",
-      "mom_12_1_pct": 86.9
+      "mom_12_1_pct": 108.8
     },
     {
-      "ticker": "PANW",
-      "name": "팔로알토 네트웍스",
-      "mom_12_1_pct": 85.2
+      "ticker": "PSX",
+      "name": "필립스66",
+      "mom_12_1_pct": 94.5
     },
     {
-      "ticker": "MRVL",
-      "name": "마벨 테크놀로지",
-      "mom_12_1_pct": 84.5
+      "ticker": "CRL",
+      "name": "찰스리버 래버러토리스",
+      "mom_12_1_pct": 90.5
+    },
+    {
+      "ticker": "CRWD",
+      "name": "크라우드스트라이크",
+      "mom_12_1_pct": 86.7
     },
     {
       "ticker": "ILMN",
       "name": "일루미나",
-      "mom_12_1_pct": 77.6
+      "mom_12_1_pct": 86.2
+    },
+    {
+      "ticker": "PANW",
+      "name": "팔로알토 네트웍스",
+      "mom_12_1_pct": 80.9
+    },
+    {
+      "ticker": "APA",
+      "name": "APA",
+      "mom_12_1_pct": 77.3
+    },
+    {
+      "ticker": "VTRS",
+      "name": "비아트리스",
+      "mom_12_1_pct": 74.5
     }
   ],
   "note": "모멘텀 목록은 참고용 (60일 +2.6%p, 근거 약함). 추천이 아니라 정보입니다.",
