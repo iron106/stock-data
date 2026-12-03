@@ -1,36 +1,43 @@
 {
-  "generated_at": "2026-12-03T08:57+09:00",
+  "generated_at": "2026-12-03T16:50+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "전기차 국내생산세액공제 국회 통과…KAMA \"경쟁력 회복 발판\"",
+          "title": "신한라이프, 지배구조 평가서 보험사 유일 A+…최우수기업 선정",
+          "source": "전자신문",
+          "link": "https://n.news.naver.com/mnews/article/030/0003492682",
+          "published": null,
+          "count": 30
+        },
+        {
+          "title": "SK AX, 제조AI·고객사 AI 전환 전담조직 신설…자율형 공장 사업 강화",
+          "source": "이데일리",
+          "link": "https://n.news.naver.com/mnews/article/018/0006419657",
+          "published": null,
+          "count": 29
+        },
+        {
+          "title": "현대카드·카카오뱅크 이어 토스뱅크도 애플페이 도입",
+          "source": "조선비즈",
+          "link": "https://n.news.naver.com/mnews/article/366/0001209150",
+          "published": null,
+          "count": 25
+        },
+        {
+          "title": "중기부 2027년 예산 첫 18조대…메가프로젝트·소상공인 지원 총력",
           "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005613530",
+          "link": "https://n.news.naver.com/mnews/article/014/0005613540",
           "published": null,
-          "count": 96
+          "count": 23
         },
         {
-          "title": "공공이 기존 주택 사들여 무주택자에 임대…전월세 공급 늘린다",
-          "source": "SBS",
-          "link": "https://n.news.naver.com/mnews/article/055/0001407453",
+          "title": "고물가·내수 부진에… 소상공인 5명 중 1명은 \"폐업 고민\"",
+          "source": "대전일보",
+          "link": "https://n.news.naver.com/mnews/article/656/0000194389",
           "published": null,
-          "count": 80
-        },
-        {
-          "title": "‘집값 띄우기’ 의심 1518건 조사… 李 “과태료 3000만원 약해”",
-          "source": "서울신문",
-          "link": "https://n.news.naver.com/mnews/article/081/0003705507",
-          "published": null,
-          "count": 80
-        },
-        {
-          "title": "반등하는 한국경제 기초체력…한은, 잠재성장률 2.3→2.4% 추정",
-          "source": "연합뉴스",
-          "link": "https://n.news.naver.com/mnews/article/001/0016476111",
-          "published": null,
-          "count": 45
+          "count": 20
         }
       ]
     },
@@ -38,18 +45,18 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[증시전망대] 코스피 5거래일 연속 상승…美 기술주 흔들림에 반도체 경계",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fTFRSN3ZVYlQxaVRLX0plNC1mcG5DOTVzY2Y4Z1A2enJLMEFocVRSVUJ0TzV0Nm5GNURsVXhuaEw1emlTenRLal9GV0xObUNKODRROW9WQnVlTGN2a2xRZW5ITmdvdDlPdFhn0gFvQVVfeXFMUGJVWkdIYzBQZkdLaGlrOHJleXBveGZxS0twdDRhU1loT1lORkVaSlhic2V1cGlNUzVHMEpZV2tSbl9YUGRoR3g3X29Ka2RuSE9TOHlxMDlubnhXYUFxallRVnpJamxPVFdXRWtlR2FN?oc=5",
-          "published": "2026-12-03T08:30+09:00",
-          "count": 10
+          "title": "[오늘증시] 코스피, 6거래일 연속 상승하며 5500선 회복…외국인·기관 쌍끌이 매수",
+          "source": "Queen 이코노미퀸",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1OVZldUtZeEVnX0FXYVN2YzE4OHlKZk9jR1hXMTNRZTl0Vi1GbTNPVGt3NHFrdUhua1I5b0lOSFVNZkpZd2k1VElPSlVFZUliRWZ1dmtyMlIxdTktVkhFV2pidV9FS0Jj?oc=5",
+          "published": "2026-12-03T16:39+09:00",
+          "count": 4
         },
         {
-          "title": "[1202마감체크] 코스피, 외국인 매수에 상승…14거래일 만에 5300선 회복",
-          "source": "인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OT2VUZHU5ZnJxN0xQWm5XT2poWVBBbkFjdW10S24zYzJRcVJ1RjJlYlFxcElpOXB2MnQ4Yk1iWko1Rm8xNndEZG05NkhFX1hBUEh2dmV2WE9sY0FFY202VlFDenNtX1lCWGtscXItZDhJbEoxWmc?oc=5",
-          "published": "2026-12-02T17:16+09:00",
-          "count": 6
+          "title": "[MD증시] 코스피 한 달 만에 5500선 탈환…삼성전자 20만원 돌파",
+          "source": "마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4REYyVHcyX29jd3AySUdMbzRzUjFJbUpFdXVId25NbGl6Q2NicW1ka3FudTViNlFKdUdrSUU4RVVDYVl5TUtZQnEwZnJ3eHNCUG9KVWNuay1jLXBDN2VRS2g3bmVQQQ?oc=5",
+          "published": "2026-12-03T15:58+09:00",
+          "count": 3
         }
       ]
     },
@@ -57,25 +64,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "[해외시황] 뉴욕증시, 엔비디아發 기술주 약세에 '혼조'…나스닥 0.45%↓",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wTkx4ZFB1cjUydlZ3Tm1yNmlURnFzUU5uZUc0UUctemV3YW1CRFBZcUQ5b0huT1FZblI3eHM2MGhka1FrUHAyOF9GWUxCQXBjYjhKdDBCaG9QQ3gxZmNObA?oc=5",
-          "published": "2026-12-03T08:48+09:00",
-          "count": 27
+          "title": "뉴욕증시, AI주 약세에 혼조…다우 7거래일 연속 상승",
+          "source": "센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93b3ozWGVzd2lHallKUC1XMWM2U25HOHoxTEU2RDlWaHVYSlpDbU5PdFFOMURuWjZXX0lVdVRBRGRtNHZmNkhZb2MzaDBLRWdDTzBCcU0xWTZsZDMySzN4MFlxbW4tR21SYlJORw?oc=5",
+          "published": "2026-12-03T10:52+09:00",
+          "count": 22
         },
         {
-          "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 약세 속 혼조 양상 마감",
-          "source": "오피니언뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TVndOZFV4TkRhR2tVNDdNTGFfcngwZEZobUg2WFJQeUxvUVprUzdmSUd3UzhDNjcwWk80NUxhdUVlelMwQ0ZIdVM3ajQwM0dwX3N1b1l6TTRhNVVLU3JKdXg3bXJXbWMyU2EzNjJZOF9PZw?oc=5",
-          "published": "2026-12-03T08:14+09:00",
-          "count": 8
+          "title": "[굿모닝 美 증시] 뉴욕증시 혼조 마감…엔비디아 3% 급락에 나스닥 하락",
+          "source": "아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVZ3FkSHhfTUhLb0x3b1pFYmFfNXB5VkxZbHVzV2g5T1A2NlhHeG1ERGwxRmdET1FHYzdFS2tkTUtwUktjb1ZpWWpqdV9pNXk5YkZFamZBR0htS0Zkc2VpS2dfM3phTklMSkpmcXR3?oc=5",
+          "published": "2026-12-03T08:29+09:00",
+          "count": 16
         },
         {
-          "title": "속보 | 뉴욕증시 3대 지수 상승 마감...나스닥 1.31% 올라",
-          "source": "CoinNess",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12VjFhdmRyRmJrVm10ZC0wcHRzR0JURThGd3c1SXNyMHZfNGpielBvU2VqWlZ4Smt5VHlydkQxejZGcWlpdXlzUEdUcXN3UlU?oc=5",
-          "published": "2026-12-02T11:07+09:00",
-          "count": 5
+          "title": "뉴욕증시, 혼조세 다우 0.63%↑·나스닥 0.45%↓...국제유가 WTI 0.7%↑",
+          "source": "퍼블릭타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MRkJkQ0NZU2VQbG1xbTVLZEFhOGJaRzhmSjZJc09XbV9ncGk2Z2prbmF0eUlSN3dyRE9YTEltZG51Z0NTUVFqOS1jNTZTT1pFeFZtMVVUdmhtaFRKODRoZUd5NEFNc1pXbWfSAW5BVV95cUxPU2h5UWVxM3lITkxBWHl6N0RPbnVUSnIyRzdDUXBDNFpTN2dfTVBwY0laYXZWdV9KWTdjTzlRbHNqSmQ4Y09UN3U4Z3pCR2tLQl9nTkN1N09CMGJvQU42MUdtWUlxN0VobzNWYnI5UQ?oc=5",
+          "published": "2026-12-03T07:08+09:00",
+          "count": 3
         }
       ]
     }
