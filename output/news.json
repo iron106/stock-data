@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-03T16:50+09:00",
+  "generated_at": "2026-12-04T08:49+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "신한라이프, 지배구조 평가서 보험사 유일 A+…최우수기업 선정",
+          "title": "가구 평균소득 7587만 원…연소득 1억 이상 가구 '4집 중 1집'",
+          "source": "뉴스1",
+          "link": "https://n.news.naver.com/mnews/article/421/0009324895",
+          "published": null,
+          "count": 75
+        },
+        {
+          "title": "차기 하나은행장 후보 강성묵 내정",
+          "source": "세계일보",
+          "link": "https://n.news.naver.com/mnews/article/022/0004180046",
+          "published": null,
+          "count": 46
+        },
+        {
+          "title": "삼성SDI, 美서 LFP ESS 'SBB 2.0' 출하",
           "source": "전자신문",
-          "link": "https://n.news.naver.com/mnews/article/030/0003492682",
+          "link": "https://n.news.naver.com/mnews/article/030/0003492685",
           "published": null,
-          "count": 30
+          "count": 31
         },
         {
-          "title": "SK AX, 제조AI·고객사 AI 전환 전담조직 신설…자율형 공장 사업 강화",
-          "source": "이데일리",
-          "link": "https://n.news.naver.com/mnews/article/018/0006419657",
+          "title": "HD현대 LNG운반선 3척 수주…한달새 가스운반선 수주 2.2조 돌파(종합)",
+          "source": "뉴스1",
+          "link": "https://n.news.naver.com/mnews/article/421/0009326029",
           "published": null,
-          "count": 29
+          "count": 26
         },
         {
-          "title": "현대카드·카카오뱅크 이어 토스뱅크도 애플페이 도입",
-          "source": "조선비즈",
-          "link": "https://n.news.naver.com/mnews/article/366/0001209150",
+          "title": "“먹으면 젊어져” 연예인 영양제로 뜬 NMN, 함량 0㎎도…효능도 ‘글쎄’",
+          "source": "헤럴드경제",
+          "link": "https://n.news.naver.com/mnews/article/016/0002732228",
           "published": null,
-          "count": 25
-        },
-        {
-          "title": "중기부 2027년 예산 첫 18조대…메가프로젝트·소상공인 지원 총력",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005613540",
-          "published": null,
-          "count": 23
-        },
-        {
-          "title": "고물가·내수 부진에… 소상공인 5명 중 1명은 \"폐업 고민\"",
-          "source": "대전일보",
-          "link": "https://n.news.naver.com/mnews/article/656/0000194389",
-          "published": null,
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -45,18 +45,25 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[오늘증시] 코스피, 6거래일 연속 상승하며 5500선 회복…외국인·기관 쌍끌이 매수",
-          "source": "Queen 이코노미퀸",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1OVZldUtZeEVnX0FXYVN2YzE4OHlKZk9jR1hXMTNRZTl0Vi1GbTNPVGt3NHFrdUhua1I5b0lOSFVNZkpZd2k1VElPSlVFZUliRWZ1dmtyMlIxdTktVkhFV2pidV9FS0Jj?oc=5",
-          "published": "2026-12-03T16:39+09:00",
-          "count": 4
+          "title": "[마켓뷰] 5,500선 탈환한 코스피, 7거래일 연속 상승 시도하나",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaTNWRVl4RmhxZWY3bmRNQ1pDTDNqT2l2U0pZRVFlamU1VmM0eXpxUHBuMDN0OU1zNmpGTkhCaGpyZlVKMjZuSmZvMFVobk5FSzIxOFVqNFBiSG_SAWBBVV95cUxObHQ5TVZtaFN3VkJxRGxYV2dWaVlxUm5QNk5ESFNBaUF3dFlXbWF5T1BDNV91TEVkUVVhbWMwV1VRdTZYZ0thY1l4djRWUWl3WkI1WjBWR2M0T1BnSUdpRFo?oc=5",
+          "published": "2026-12-04T08:09+09:00",
+          "count": 6
         },
         {
-          "title": "[MD증시] 코스피 한 달 만에 5500선 탈환…삼성전자 20만원 돌파",
-          "source": "마이데일리",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4REYyVHcyX29jd3AySUdMbzRzUjFJbUpFdXVId25NbGl6Q2NicW1ka3FudTViNlFKdUdrSUU4RVVDYVl5TUtZQnEwZnJ3eHNCUG9KVWNuay1jLXBDN2VRS2g3bmVQQQ?oc=5",
-          "published": "2026-12-03T15:58+09:00",
-          "count": 3
+          "title": "[1203마감체크] 코스피, 외국인·기관 쌍끌이 매수에 5500선 탈환...6거래일 연속 상승",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUERoTktnSHhVdTdxa3hPbFozRXdKOWozR2wwM0hVN21DWDN5b0JUOW8yTlZrV3dsVFQtN21lMmlnTloxdHk1NEZORmRRcEtZRTY0U085WWczY01HX3UtOFFHWEdqRUZjOWJqd0RoRGhoaEs1aXc?oc=5",
+          "published": "2026-12-03T17:11+09:00",
+          "count": 5
+        },
+        {
+          "title": "[마감시황] 코스피 3.17% 급등…방산·전력기기주 강세",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFdkpEWXRuLWNaVU1ZSk9PTFhKX250MEZtWDRkZDROODk5RnRPaDVtUW5jQ25yN2UzN004SW40NmdiRnpVSUVWbEpMaGNDRGJIRlZhWEZldXY2am13czhwb0ROUFdkQmc?oc=5",
+          "published": "2026-12-03T17:30+09:00",
+          "count": 4
         }
       ]
     },
@@ -64,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시, AI주 약세에 혼조…다우 7거래일 연속 상승",
-          "source": "센머니",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93b3ozWGVzd2lHallKUC1XMWM2U25HOHoxTEU2RDlWaHVYSlpDbU5PdFFOMURuWjZXX0lVdVRBRGRtNHZmNkhZb2MzaDBLRWdDTzBCcU0xWTZsZDMySzN4MFlxbW4tR21SYlJORw?oc=5",
-          "published": "2026-12-03T10:52+09:00",
+          "title": "[해외시황] 뉴욕증시, AI發 보안 위협 우려에 '혼조'…나스닥 0.34%↑",
+          "source": "프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yYnBDYk4yWjZWazU1Ry1hSFFvN053QjVUVldUcGQtNUJ4Zm5GWEZHQU4xazRRcm40b2I2MVA0RW13c0FFaURLTEdMZVN0TWNLb0YtcVhfMWJDdW1IWFBBaw?oc=5",
+          "published": "2026-12-04T08:42+09:00",
           "count": 22
         },
         {
-          "title": "[굿모닝 美 증시] 뉴욕증시 혼조 마감…엔비디아 3% 급락에 나스닥 하락",
-          "source": "아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVZ3FkSHhfTUhLb0x3b1pFYmFfNXB5VkxZbHVzV2g5T1A2NlhHeG1ERGwxRmdET1FHYzdFS2tkTUtwUktjb1ZpWWpqdV9pNXk5YkZFamZBR0htS0Zkc2VpS2dfM3phTklMSkpmcXR3?oc=5",
-          "published": "2026-12-03T08:29+09:00",
-          "count": 16
+          "title": "뉴욕증시 혼조…다우 8거래일 만에 하락",
+          "source": "경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VbW40c0xUQ2pqU1ZqbFI0c1dodlZxczF2WU94cFFCem0tME85RFk2YVF0eGxwemJncTVvZlNOYnVrTXBjck8wQ2tfa0I5SFhkQkhsalgzc0M4Zw?oc=5",
+          "published": "2026-12-04T06:58+09:00",
+          "count": 5
         },
         {
-          "title": "뉴욕증시, 혼조세 다우 0.63%↑·나스닥 0.45%↓...국제유가 WTI 0.7%↑",
-          "source": "퍼블릭타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MRkJkQ0NZU2VQbG1xbTVLZEFhOGJaRzhmSjZJc09XbV9ncGk2Z2prbmF0eUlSN3dyRE9YTEltZG51Z0NTUVFqOS1jNTZTT1pFeFZtMVVUdmhtaFRKODRoZUd5NEFNc1pXbWfSAW5BVV95cUxPU2h5UWVxM3lITkxBWHl6N0RPbnVUSnIyRzdDUXBDNFpTN2dfTVBwY0laYXZWdV9KWTdjTzlRbHNqSmQ4Y09UN3U4Z3pCR2tLQl9nTkN1N09CMGJvQU42MUdtWUlxN0VobzNWYnI5UQ?oc=5",
-          "published": "2026-12-03T07:08+09:00",
-          "count": 3
+          "title": "반도체·보안주 강세에 나스닥 0.34%↑...다우는 하락 [뉴욕증시]",
+          "source": "매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2blA0N1pINlI1Y3QzY0dEbHRQTmRHc1Zjb3ZmTENxYnNMTksxbGpsQUphMTJoc0xaNDEwNTFleHQ5Xy1VeFFXbUVMdlM3RXhON3lNT0NQU1RrTmF6UWtuUjB6ODg?oc=5",
+          "published": "2026-12-04T08:22+09:00",
+          "count": 4
         }
       ]
     }
