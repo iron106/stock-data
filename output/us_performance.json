@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:48+09:00",
+  "updated_at": "2026-12-04T11:40+09:00",
   "by_state": {
     "add": {
       "days": 8,
@@ -7,7 +7,7 @@
       "sp500_fwd60_avg_pct": null
     },
     "normal": {
-      "days": 6,
+      "days": 7,
       "sp500_fwd20_avg_pct": null,
       "sp500_fwd60_avg_pct": null
     }
@@ -31,13 +31,13 @@
       "months": [
         {
           "month": "2026-11",
-          "return_pct": -17.16,
+          "return_pct": -14.8,
           "sp500_pct": -3.18,
           "beat_sp500": false
         }
       ],
       "scored_months": 1,
-      "cum_pct": -17.16,
+      "cum_pct": -14.8,
       "sp500_cum_pct": -3.18,
       "beat_rate_pct": 0.0
     },
