@@ -1,95 +1,73 @@
 {
-  "generated_at": "2026-12-04T08:49+09:00",
+  "generated_at": "2026-12-04T15:35+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "가구 평균소득 7587만 원…연소득 1억 이상 가구 '4집 중 1집'",
-          "source": "뉴스1",
-          "link": "https://n.news.naver.com/mnews/article/421/0009324895",
+          "title": "부행장 안 거친 김정남, 신한은행장 발탁",
+          "source": "국민일보",
+          "link": "https://n.news.naver.com/mnews/article/005/0001889195",
           "published": null,
-          "count": 75
+          "count": 93
         },
         {
-          "title": "차기 하나은행장 후보 강성묵 내정",
-          "source": "세계일보",
-          "link": "https://n.news.naver.com/mnews/article/022/0004180046",
+          "title": "AI·양자컴의 대습격… 비트코인 15% 폭락",
+          "source": "문화일보",
+          "link": "https://n.news.naver.com/mnews/article/021/0002837729",
           "published": null,
-          "count": 46
+          "count": 69
         },
         {
-          "title": "삼성SDI, 美서 LFP ESS 'SBB 2.0' 출하",
-          "source": "전자신문",
-          "link": "https://n.news.naver.com/mnews/article/030/0003492685",
+          "title": "\"양자내성암호 전환 서두르자\"…구글·MS·애플·오픈AI 등 공동성명",
+          "source": "디지털데일리",
+          "link": "https://n.news.naver.com/mnews/article/138/0002250870",
           "published": null,
-          "count": 31
+          "count": 40
         },
         {
-          "title": "HD현대 LNG운반선 3척 수주…한달새 가스운반선 수주 2.2조 돌파(종합)",
-          "source": "뉴스1",
-          "link": "https://n.news.naver.com/mnews/article/421/0009326029",
+          "title": "코스피 오후 들어 급락…4%대 떨어져 매도 사이드카",
+          "source": "동아일보",
+          "link": "https://n.news.naver.com/mnews/article/020/0003767472",
           "published": null,
-          "count": 26
+          "count": 38
         },
         {
-          "title": "“먹으면 젊어져” 연예인 영양제로 뜬 NMN, 함량 0㎎도…효능도 ‘글쎄’",
-          "source": "헤럴드경제",
-          "link": "https://n.news.naver.com/mnews/article/016/0002732228",
+          "title": "SK해운, ‘K-LNG’로 사명 변경… “아시아 최대 LNG 선사 목표”",
+          "source": "서울경제",
+          "link": "https://n.news.naver.com/mnews/article/011/0004689370",
           "published": null,
-          "count": 21
+          "count": 15
         }
       ]
     },
     {
       "title": "국내 증시",
-      "items": [
-        {
-          "title": "[마켓뷰] 5,500선 탈환한 코스피, 7거래일 연속 상승 시도하나",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaTNWRVl4RmhxZWY3bmRNQ1pDTDNqT2l2U0pZRVFlamU1VmM0eXpxUHBuMDN0OU1zNmpGTkhCaGpyZlVKMjZuSmZvMFVobk5FSzIxOFVqNFBiSG_SAWBBVV95cUxObHQ5TVZtaFN3VkJxRGxYV2dWaVlxUm5QNk5ESFNBaUF3dFlXbWF5T1BDNV91TEVkUVVhbWMwV1VRdTZYZ0thY1l4djRWUWl3WkI1WjBWR2M0T1BnSUdpRFo?oc=5",
-          "published": "2026-12-04T08:09+09:00",
-          "count": 6
-        },
-        {
-          "title": "[1203마감체크] 코스피, 외국인·기관 쌍끌이 매수에 5500선 탈환...6거래일 연속 상승",
-          "source": "인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUERoTktnSHhVdTdxa3hPbFozRXdKOWozR2wwM0hVN21DWDN5b0JUOW8yTlZrV3dsVFQtN21lMmlnTloxdHk1NEZORmRRcEtZRTY0U085WWczY01HX3UtOFFHWEdqRUZjOWJqd0RoRGhoaEs1aXc?oc=5",
-          "published": "2026-12-03T17:11+09:00",
-          "count": 5
-        },
-        {
-          "title": "[마감시황] 코스피 3.17% 급등…방산·전력기기주 강세",
-          "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFdkpEWXRuLWNaVU1ZSk9PTFhKX250MEZtWDRkZDROODk5RnRPaDVtUW5jQ25yN2UzN004SW40NmdiRnpVSUVWbEpMaGNDRGJIRlZhWEZldXY2am13czhwb0ROUFdkQmc?oc=5",
-          "published": "2026-12-03T17:30+09:00",
-          "count": 4
-        }
-      ]
+      "items": []
     },
     {
       "title": "미국 증시",
       "items": [
         {
-          "title": "[해외시황] 뉴욕증시, AI發 보안 위협 우려에 '혼조'…나스닥 0.34%↑",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yYnBDYk4yWjZWazU1Ry1hSFFvN053QjVUVldUcGQtNUJ4Zm5GWEZHQU4xazRRcm40b2I2MVA0RW13c0FFaURLTEdMZVN0TWNLb0YtcVhfMWJDdW1IWFBBaw?oc=5",
-          "published": "2026-12-04T08:42+09:00",
-          "count": 22
+          "title": "뉴욕증시, 혼조 마감…다우 8거래일 만에 하락·나스닥 반등",
+          "source": "우리경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91QUh4bkgwOU05bGlBUzRMdHZudG5ZbUI4dUVuWnZYRHFGUWZrMV81UjFzamFhdVdEU1pnVmhHTklQYTRmWlh4T3BRcXlhQXY1UVBDWFBra2Y?oc=5",
+          "published": "2026-12-04T09:44+09:00",
+          "count": 12
         },
         {
-          "title": "뉴욕증시 혼조…다우 8거래일 만에 하락",
-          "source": "경북매일",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VbW40c0xUQ2pqU1ZqbFI0c1dodlZxczF2WU94cFFCem0tME85RFk2YVF0eGxwemJncTVvZlNOYnVrTXBjck8wQ2tfa0I5SFhkQkhsalgzc0M4Zw?oc=5",
-          "published": "2026-12-04T06:58+09:00",
+          "title": "뉴욕증시, AI 보안 위협에 업종별 희비…다우 0.20%↓·나스닥 0.34%↑",
+          "source": "더퍼블릭",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13M09mRVZ4ZmRrVmZXcldjMEx5Qy1ZMTBNRS0wQ0c0YmEyaGtOemtpR1Q0c3p2UmcyLUEtcVJHOWd0NVh1Nkk5QU9GWVZiVmVxQmZhTGxudjFaMWhNX2lRRGZCamVUeWlVaWln0gFvQVVfeXFMTXg5Sk91UjdvSDNOUEdhYndjemZOUUJrMGZZQjB6c3lZYTdLNnpWckxEYk1uLUpJN2I2QjVtYmt6RXdLU2FIMkdQTmlYYkJwRWl4QmlQNFNCaVVxM3JxYjVrMlhNaWNRZ1lYaGNzOWxN?oc=5",
+          "published": "2026-12-04T10:54+09:00",
+          "count": 10
+        },
+        {
+          "title": "한국투자증권, 미국 주식 '나스닥 토탈뷰' 주간거래까지 전면 확대",
+          "source": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBabWVSS3ZEOW16T2tycjZUNHZ1RVVBQ0EtNmtqMGppMTFuWDhMbzRRWlFQWWVIQUMzdFJxVWg0VDBYZzlidl9MUVhObklPM1pERllzaA?oc=5",
+          "published": "2026-12-04T11:16+09:00",
           "count": 5
-        },
-        {
-          "title": "반도체·보안주 강세에 나스닥 0.34%↑...다우는 하락 [뉴욕증시]",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2blA0N1pINlI1Y3QzY0dEbHRQTmRHc1Zjb3ZmTENxYnNMTksxbGpsQUphMTJoc0xaNDEwNTFleHQ5Xy1VeFFXbUVMdlM3RXhON3lNT0NQU1RrTmF6UWtuUjB6ODg?oc=5",
-          "published": "2026-12-04T08:22+09:00",
-          "count": 4
         }
       ]
     }
