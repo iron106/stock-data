@@ -1,43 +1,36 @@
 {
-  "generated_at": "2026-12-07T15:54+09:00",
+  "generated_at": "2026-12-08T08:08+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "비트코인, 6000만 원 선 붕괴…보안 우려에 66% 폭락",
-          "source": "TV조선",
-          "link": "https://n.news.naver.com/mnews/article/448/0000655625",
+          "title": "‘증권사 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
+          "source": "KBS",
+          "link": "https://n.news.naver.com/mnews/article/056/0012308290",
           "published": null,
-          "count": 93
+          "count": 44
         },
         {
-          "title": "빅테크 몰리는 중남미…韓 AI 기업, 현지 공략 시동",
-          "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005852534",
+          "title": "관세 체납액 1조5000억원 돌파…고액 체납자 13명이 전체의 78% 차지",
+          "source": "중앙일보",
+          "link": "https://n.news.naver.com/mnews/article/025/0003570608",
           "published": null,
-          "count": 24
+          "count": 33
         },
         {
-          "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
-          "source": "매일경제",
-          "link": "https://n.news.naver.com/mnews/article/009/0005774262",
+          "title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\"",
+          "source": "MBC",
+          "link": "https://n.news.naver.com/mnews/article/214/0001540538",
           "published": null,
-          "count": 23
+          "count": 29
         },
         {
-          "title": "해외수주 1500억불 넘긴 80살 현대건설 \"다음은 에너지\"",
-          "source": "비즈워치",
-          "link": "https://n.news.naver.com/mnews/article/648/0000053324",
+          "title": "방한객 3000만명 목표 2028년으로 앞당겨…지방공항 5곳 키운다",
+          "source": "파이낸셜뉴스",
+          "link": "https://n.news.naver.com/mnews/article/014/0005615435",
           "published": null,
-          "count": 21
-        },
-        {
-          "title": "산업은행, 해킹 확인…주민번호·계좌 유출",
-          "source": "전자신문",
-          "link": "https://n.news.naver.com/mnews/article/030/0003493865",
-          "published": null,
-          "count": 14
+          "count": 29
         }
       ]
     },
@@ -45,18 +38,25 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "코스피, 1.9% 상승 출발 뒤 하락…외국인 매도에 반등 제동",
-          "source": "엠에스투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vblNYR2hTajNGVk00SkFMa0NFNlFLUnFCdndQbnRpUTNBYUkyaG1vdi1wQWY5TmFOU2RsMjRlclk3aHY3ZUJyUGNzQm1WWnRUV3dTMURnS0g5WlcyTkotSlUzWG1SVkZDMHNXU9IBcEFVX3lxTFBMUDduMUt1VlhpYlN2MEItUkFFdjFHZWhZTHBuWEM3NWlPckNucmVKM2RQUjJ3cW94S2U4WFhkd3BsY3VIajBrOWNnMG44dWY3SW1pb184QlZNMGJDV1Y5NWpIVUZNbDNoM0FMZmh2TTM?oc=5",
-          "published": "2026-12-07T10:07+09:00",
-          "count": 6
+          "title": "[증시 마감] 코스피 0.34% 내린 5,223.94 마감… 2거래일 연속 하락",
+          "source": "CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKQnNuX3NTRmNUcEw2OWtRWWtHcjVRQlozbjZiZDU1V0tyc21xYi1jYnB6SEJDNEdpbFJvU3FOb1g2dFBSaEQ2dzVQS3B3UFVOWDJwQUl4QVNtWmY4V2UwMjVRMA?oc=5",
+          "published": "2026-12-08T04:19+09:00",
+          "count": 7
         },
         {
-          "title": "[오늘증시] 코스피 5000선 위태위태…오픈AI·엔비디아 '겹악재'",
-          "source": "오늘경제",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wNHA4QkJfdTJwcUNFTkpfRXdVTXA5Y2RRdElDeGc2Vl9zUURsdXBOaTBPVy1abkNocFV5SV8wN0E0XzVOVzE2a09RNTYzOGd2Q1hKMzBxZ20yRXRWRm5LUFRsWXk2cVA4RURfVUxmR2ktS2s?oc=5",
-          "published": "2026-12-07T10:33+09:00",
+          "title": "[AI MY 증시전망] 메모리 고점론 재부상…코스피 하락 출발 전망",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XM1hHS0ZvOEVleWFVc3RQc3BYVFZsUXp1S1d1eFZULUI1ZkZWVmVzVzBaMXczSGJ0TDl3S2xxenZ4ekVQekZ5OHdjTnYtYVlNYkUtQk9HU3hYMElu?oc=5",
+          "published": "2026-12-08T07:38+09:00",
           "count": 4
+        },
+        {
+          "title": "[증시분석] 코스피 5,200대 하락 마감…장 초반 1.9% 상승분 반납",
+          "source": "강릉뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RY3YzU21rLWtsWUF3NmtjX3ZmZHpLTU5ka2xmV2dxenZMWlVqTk9RR294OG03UEh4YzNqc29tbThLM2xHd0o3dW1aRHdLYTlsTlpRRnhIbkR5UGJMNGpIa2gyZEUtUmJXc3dSbkxqaw?oc=5",
+          "published": "2026-12-07T16:58+09:00",
+          "count": 3
         }
       ]
     },
@@ -64,25 +64,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시, 하루 23시간 거래 시대 개막…한국 낮에도 미국 주식 거래",
-          "source": "싱글리스트",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XTENzZTRlYjhQYmExVHU0TEJzazlmbnRjVGJfVlhCaU9yZlBaWVRDbTNQb0Y2V1JFM0NkQTlLa2p3WE9INVA5TXd4eEZ1b2hPYjdlVHhtQl9PZXJZaEFJYktWTGZVUQ?oc=5",
-          "published": "2026-12-07T15:29+09:00",
-          "count": 11
+          "title": "테슬라·엔비디아 동반 급락에 뉴욕증시 휘청…나스닥 1.49% 하락",
+          "source": "뉴스로드",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IUGFOWDZCaUR6bk1UMnFCT1cteGN2b1ZTXzdtT1BCTEpsQWpXdkhGek5raGk2MHFpbGpvaGZtZXVGVGFxc3NfZmdOMTViemltNThYY1puT1VBb0dDclhYR1NQM1V3NFlYOWhZ0gFvQVVfeXFMTUI5aURXMExTeHhsSy0zZ0NVLVNvdWVXRk04TElBOGZTN3hsUzJwRlJ6LVgxOEozN3lQRGpnVnI4RXNqVDZRT2FVd2EyUEh5eVZGSkNzQTVLRDVtNUpXb0pYNEFFb1NqZUgtbXYzaG1N?oc=5",
+          "published": "2026-12-08T07:48+09:00",
+          "count": 16
         },
         {
-          "title": "美, 증시 하루 23시간 열린다… 서학개미 주의할 점은?",
-          "source": "IT조선",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PbDlwUU9ucWc0RG1SVjNYaUlnelBJYVI1UVJpMzg3V295SE1xTDlSYnAtTUY5SWZ2a28tVzA3dnBOSjBQZmJkNUhMUXFyeUFQZWlWdDY4elJfamdGc0IzMjJOc3ZZQzdSUXlEdEhZUVDSAXRBVV95cUxPNl9uSkhOc2I5SXI2N25ieDU4NmRaM3N1aUtQTEhmM0l4RTlwdDVZRldvcTF1dllwSzZhdlN1TmI2QUlTdkMtb3hnQnFtcXM1dktnUkVHbTdfYUV2cjJRczg2eHRDSzRjUE5BbHByV2NEX2tuUw?oc=5",
-          "published": "2026-12-07T13:47+09:00",
-          "count": 5
+          "title": "테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스새벽배송]",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGFybmxPTE5ScGsyalkweS01UTQ1UlVWYjlBS1dtcFQwYk1qUE9MeWdNRDU2aU45T0RZQzZwbFVuQWlrNGFteDkxWFV3NGtRRFBnWFF6VmN3Q2lPZzlJY0plS0h4TTlsaXlzQVlfbWs5dXhHcUtRTFlsa3llaGNNQg?oc=5",
+          "published": "2026-12-08T07:54+09:00",
+          "count": 7
         },
         {
-          "title": "나스닥 '종일 거래' 시작‥국내 증시 변수되나",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxSGZndjlJeFVQczE2bGNscTNJeE5lSnhyd2JNa09hSXJkZmZiOXFDZTQ4UUcxOERtdXNzZWZVcUc3WEFWM20zcUNlbFB1YmpfSTZKTE5DR200azQxMlZObjZEcHRzek8tZGpBNHM3V1YzaURLV1MzdtIBeEFVX3lxTE52R1ZJUjY3SWZTZHFYaFNVdEhTQ2lSRWFHdmRGVVRaTk8zMEdKWTJrTEJzeEJFNnp6UkF6QVdyT252SjZTWUNVMkUzOU9iVjlxeDdDX19YdFRSNmhrVU0tbUc3MnluejBfY29fNmM0S1lqdEpqTjNBcQ?oc=5",
-          "published": "2026-12-07T12:11+09:00",
-          "count": 5
+          "title": "테슬라 10.37% 폭락·엔비디아 5.72% 하락에 나스닥 이틀째 약세",
+          "source": "국제뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zRTIzTi1SNDRvLVBoYjg5d3N6ZVFRang1YnNKYzNBY2dsaXIycEh0M1hJeXRMTTBMeXl6MDZMNklyNWtldVRXQUQ1WUUwNTNKd3QwZTBTczNkRGhZT3FSZWJNQWNCRTZ0b2hrVlVB?oc=5",
+          "published": "2026-12-08T07:50+09:00",
+          "count": 7
         }
       ]
     }
