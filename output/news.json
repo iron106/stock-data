@@ -1,22 +1,43 @@
 {
-  "generated_at": "2026-12-07T07:51+09:00",
+  "generated_at": "2026-12-07T15:54+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "신한금융 \"부서장 노하우 AI에 전수\"",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005614946",
+          "title": "비트코인, 6000만 원 선 붕괴…보안 우려에 66% 폭락",
+          "source": "TV조선",
+          "link": "https://n.news.naver.com/mnews/article/448/0000655625",
           "published": null,
-          "count": 20
+          "count": 93
         },
         {
-          "title": "증안펀드 1조 납입 완료…금융권 부담에 규제완화 '고심'",
-          "source": "SBS Biz",
-          "link": "https://n.news.naver.com/mnews/article/374/0000547829",
+          "title": "빅테크 몰리는 중남미…韓 AI 기업, 현지 공략 시동",
+          "source": "아시아경제",
+          "link": "https://n.news.naver.com/mnews/article/277/0005852534",
           "published": null,
-          "count": 10
+          "count": 24
+        },
+        {
+          "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
+          "source": "매일경제",
+          "link": "https://n.news.naver.com/mnews/article/009/0005774262",
+          "published": null,
+          "count": 23
+        },
+        {
+          "title": "해외수주 1500억불 넘긴 80살 현대건설 \"다음은 에너지\"",
+          "source": "비즈워치",
+          "link": "https://n.news.naver.com/mnews/article/648/0000053324",
+          "published": null,
+          "count": 21
+        },
+        {
+          "title": "산업은행, 해킹 확인…주민번호·계좌 유출",
+          "source": "전자신문",
+          "link": "https://n.news.naver.com/mnews/article/030/0003493865",
+          "published": null,
+          "count": 14
         }
       ]
     },
@@ -24,11 +45,18 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "오픈AI發 충격에 다시 흔들린 코스피…이번주 FOMC '촉각'",
-          "source": "MTN 머니투데이방송",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzLWxxakVlMTlfMGdRXzJXWk0yQUxzVks5bkkyZUhpdHhILUVvNzFuNVJYVkJubTNlTlVGU3phY05oTXZPdmwwS0l0N0tIZldCNUwwR3RoNDRMUlEzaWFJ?oc=5",
-          "published": "2026-12-07T06:00+09:00",
-          "count": 3
+          "title": "코스피, 1.9% 상승 출발 뒤 하락…외국인 매도에 반등 제동",
+          "source": "엠에스투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vblNYR2hTajNGVk00SkFMa0NFNlFLUnFCdndQbnRpUTNBYUkyaG1vdi1wQWY5TmFOU2RsMjRlclk3aHY3ZUJyUGNzQm1WWnRUV3dTMURnS0g5WlcyTkotSlUzWG1SVkZDMHNXU9IBcEFVX3lxTFBMUDduMUt1VlhpYlN2MEItUkFFdjFHZWhZTHBuWEM3NWlPckNucmVKM2RQUjJ3cW94S2U4WFhkd3BsY3VIajBrOWNnMG44dWY3SW1pb184QlZNMGJDV1Y5NWpIVUZNbDNoM0FMZmh2TTM?oc=5",
+          "published": "2026-12-07T10:07+09:00",
+          "count": 6
+        },
+        {
+          "title": "[오늘증시] 코스피 5000선 위태위태…오픈AI·엔비디아 '겹악재'",
+          "source": "오늘경제",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wNHA4QkJfdTJwcUNFTkpfRXdVTXA5Y2RRdElDeGc2Vl9zUURsdXBOaTBPVy1abkNocFV5SV8wN0E0XzVOVzE2a09RNTYzOGd2Q1hKMzBxZ20yRXRWRm5LUFRsWXk2cVA4RURfVUxmR2ktS2s?oc=5",
+          "published": "2026-12-07T10:33+09:00",
+          "count": 4
         }
       ]
     },
@@ -36,25 +64,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "美뉴욕증시, 오늘부터 23시간 거래…오전 10~11시만 제외",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXBHVG5RckIycy1XYTR3YWhuMnVhRlMwcVVXMUZxY0lIQ21fUmFPUmtJNG5XeDRubVR4U1UzRE05NWlycVZfZFEwWThqazVncHNDN1RUV0tSSzd3TG41bW8tQTJERGw2ME5UQ1lqb0JLdmE5cHFtNXNBMDNZXzhoZg?oc=5",
-          "published": "2026-12-07T07:40+09:00",
-          "count": 3
+          "title": "뉴욕증시, 하루 23시간 거래 시대 개막…한국 낮에도 미국 주식 거래",
+          "source": "싱글리스트",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XTENzZTRlYjhQYmExVHU0TEJzazlmbnRjVGJfVlhCaU9yZlBaWVRDbTNQb0Y2V1JFM0NkQTlLa2p3WE9INVA5TXd4eEZ1b2hPYjdlVHhtQl9PZXJZaEFJYktWTGZVUQ?oc=5",
+          "published": "2026-12-07T15:29+09:00",
+          "count": 11
         },
         {
-          "title": "美나스닥, 하루 23시간 거래…서학개미 자금 이동 빨라지나",
-          "source": "뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YYmF0bXhONUZfazVUNWo5SlJZdnZpdDdpb0h0VHpXOEJVSHY2TVctcGJ6Y0Rma0RYZ2k4S0JibGlaYnZ1SUxwbTZvcU82Z1VyRGRlbWotS1E5VmJ1cC1XUmtsX2xuTEViR2xkLQ?oc=5",
-          "published": "2026-12-07T06:51+09:00",
-          "count": 3
+          "title": "美, 증시 하루 23시간 열린다… 서학개미 주의할 점은?",
+          "source": "IT조선",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PbDlwUU9ucWc0RG1SVjNYaUlnelBJYVI1UVJpMzg3V295SE1xTDlSYnAtTUY5SWZ2a28tVzA3dnBOSjBQZmJkNUhMUXFyeUFQZWlWdDY4elJfamdGc0IzMjJOc3ZZQzdSUXlEdEhZUVDSAXRBVV95cUxPNl9uSkhOc2I5SXI2N25ieDU4NmRaM3N1aUtQTEhmM0l4RTlwdDVZRldvcTF1dllwSzZhdlN1TmI2QUlTdkMtb3hnQnFtcXM1dktnUkVHbTdfYUV2cjJRczg2eHRDSzRjUE5BbHByV2NEX2tuUw?oc=5",
+          "published": "2026-12-07T13:47+09:00",
+          "count": 5
         },
         {
-          "title": "23시간 문 여는 美증시, 서학개미 쏠림 주의보",
-          "source": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KaWh2djJZaGpXQUxROXNsUEVSaXcwM24xU21ZNzdPYkk5RjdiZGhRYUd2UXF3UlpEWmlBajRmUUZjbmhDYWhaeVA0SnM1bVNIVzZKRHpWMktLblJDbWdYQVkwQ192SHd4V004SmdDQVgwN1p5bEHSAWZBVV95cUxPU3FUZzVUYzRDeFBWTlB3QlNxZzJIa0RvRW1faWR4a2YtTzJOQnhVcTlDeGNTNEpWaDlwSi05YTVNV1ltNXgwZUFPTC1UM21ZQTR3MVIzNkprR1ZEbjJFZC1aUEhDTkE?oc=5",
-          "published": "2026-12-07T00:30+09:00",
-          "count": 3
+          "title": "나스닥 '종일 거래' 시작‥국내 증시 변수되나",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxSGZndjlJeFVQczE2bGNscTNJeE5lSnhyd2JNa09hSXJkZmZiOXFDZTQ4UUcxOERtdXNzZWZVcUc3WEFWM20zcUNlbFB1YmpfSTZKTE5DR200azQxMlZObjZEcHRzek8tZGpBNHM3V1YzaURLV1MzdtIBeEFVX3lxTE52R1ZJUjY3SWZTZHFYaFNVdEhTQ2lSRWFHdmRGVVRaTk8zMEdKWTJrTEJzeEJFNnp6UkF6QVdyT252SjZTWUNVMkUzOU9iVjlxeDdDX19YdFRSNmhrVU0tbUc3MnluejBfY29fNmM0S1lqdEpqTjNBcQ?oc=5",
+          "published": "2026-12-07T12:11+09:00",
+          "count": 5
         }
       ]
     }
