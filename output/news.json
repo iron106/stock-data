@@ -1,42 +1,56 @@
 {
-  "generated_at": "2026-12-08T08:08+09:00",
+  "generated_at": "2026-12-08T15:32+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "‘증권사 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
-          "source": "KBS",
-          "link": "https://n.news.naver.com/mnews/article/056/0012308290",
+          "title": "LG엔솔 정상화 '속도'…사이버 공격 하루 만에 7곳 재가동",
+          "source": "시사저널",
+          "link": "https://n.news.naver.com/mnews/article/586/0000143810",
           "published": null,
-          "count": 44
+          "count": 141
         },
         {
-          "title": "관세 체납액 1조5000억원 돌파…고액 체납자 13명이 전체의 78% 차지",
-          "source": "중앙일보",
-          "link": "https://n.news.naver.com/mnews/article/025/0003570608",
+          "title": "10월 503.6억달러 ‘역대 2위’ “경상흑자 年5000억달러 간다”",
+          "source": "헤럴드경제",
+          "link": "https://n.news.naver.com/mnews/article/016/0002734031",
           "published": null,
-          "count": 33
+          "count": 58
         },
         {
-          "title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\"",
-          "source": "MBC",
-          "link": "https://n.news.naver.com/mnews/article/214/0001540538",
+          "title": "대한항공, 자기주도형 비행 리뷰 플랫폼 도입…\"운항 안전 강화\"",
+          "source": "연합뉴스",
+          "link": "https://n.news.naver.com/mnews/article/001/0016485505",
           "published": null,
-          "count": 29
+          "count": 22
         },
         {
-          "title": "방한객 3000만명 목표 2028년으로 앞당겨…지방공항 5곳 키운다",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005615435",
+          "title": "토지대장·지적도 한 장으로… 국토부, 내년 3월 ‘지적통합증명부’ 도입",
+          "source": "조선비즈",
+          "link": "https://n.news.naver.com/mnews/article/366/0001210134",
           "published": null,
-          "count": 29
+          "count": 19
+        },
+        {
+          "title": "보험사 금리·주가 변동 취약도 공개⋯경영공시 강화",
+          "source": "아이뉴스24",
+          "link": "https://n.news.naver.com/mnews/article/031/0001082182",
+          "published": null,
+          "count": 17
         }
       ]
     },
     {
       "title": "국내 증시",
       "items": [
+        {
+          "title": "“코스피 연말 종가 맞혀라”…한양증권, ‘하이 시그널’ 이벤트",
+          "source": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53YkpPcV9lR2VGTGdyaGExakFkUUlKS2Q4bVJlVjF3bGpNUGN2b2N4VS1icFNoZ0hWNTlsVHlTb1M0MkV0QTF2TE1Yc3p1OWxNYTJPR0RGeE5CcGxYN2wxVE1B?oc=5",
+          "published": "2026-12-08T15:00+09:00",
+          "count": 8
+        },
         {
           "title": "[증시 마감] 코스피 0.34% 내린 5,223.94 마감… 2거래일 연속 하락",
           "source": "CEO Economy",
@@ -45,18 +59,11 @@
           "count": 7
         },
         {
-          "title": "[AI MY 증시전망] 메모리 고점론 재부상…코스피 하락 출발 전망",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XM1hHS0ZvOEVleWFVc3RQc3BYVFZsUXp1S1d1eFZULUI1ZkZWVmVzVzBaMXczSGJ0TDl3S2xxenZ4ekVQekZ5OHdjTnYtYVlNYkUtQk9HU3hYMElu?oc=5",
-          "published": "2026-12-08T07:38+09:00",
-          "count": 4
-        },
-        {
-          "title": "[증시분석] 코스피 5,200대 하락 마감…장 초반 1.9% 상승분 반납",
-          "source": "강릉뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RY3YzU21rLWtsWUF3NmtjX3ZmZHpLTU5ka2xmV2dxenZMWlVqTk9RR294OG03UEh4YzNqc29tbThLM2xHd0o3dW1aRHdLYTlsTlpRRnhIbkR5UGJMNGpIa2gyZEUtUmJXc3dSbkxqaw?oc=5",
-          "published": "2026-12-07T16:58+09:00",
-          "count": 3
+          "title": "코스피, 미국발 AI 쇼크에 1.4% 하락 출발…반도체주 줄줄이 약세",
+          "source": "강원도민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qRm1LLUxyTWR4Zjg3eW9IOVp1MWJEeDE2VzdUWHVRanBLR2dRa1lLWmwxbXUwVEJ3RWZIQlBaZXNyUmJEUkxaOFRTZHVoa0VBb1dsMlJJMTg0MFpEMHhuTDZLc29KTVk?oc=5",
+          "published": "2026-12-08T09:45+09:00",
+          "count": 5
         }
       ]
     },
@@ -64,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "테슬라·엔비디아 동반 급락에 뉴욕증시 휘청…나스닥 1.49% 하락",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IUGFOWDZCaUR6bk1UMnFCT1cteGN2b1ZTXzdtT1BCTEpsQWpXdkhGek5raGk2MHFpbGpvaGZtZXVGVGFxc3NfZmdOMTViemltNThYY1puT1VBb0dDclhYR1NQM1V3NFlYOWhZ0gFvQVVfeXFMTUI5aURXMExTeHhsSy0zZ0NVLVNvdWVXRk04TElBOGZTN3hsUzJwRlJ6LVgxOEozN3lQRGpnVnI4RXNqVDZRT2FVd2EyUEh5eVZGSkNzQTVLRDVtNUpXb0pYNEFFb1NqZUgtbXYzaG1N?oc=5",
-          "published": "2026-12-08T07:48+09:00",
-          "count": 16
+          "title": "[뉴욕증시포커스] 테슬라 10%·엔비디아 6% 급락…나스닥 1.49%↓",
+          "source": "굿모닝경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MM0dfR0p3a2lFS2FxRHktNGNMTU9wRFdDZW9Wam91SWlsSEFJZ1d4a01kUzJKNllJaHZXNGczbzE5QWVLTmFvMmVyVklBX2NZdDNKdHFTd1diN1NUOXlNcmlkUlNsLVltWm1nTQ?oc=5",
+          "published": "2026-12-08T09:25+09:00",
+          "count": 21
         },
         {
-          "title": "테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스새벽배송]",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGFybmxPTE5ScGsyalkweS01UTQ1UlVWYjlBS1dtcFQwYk1qUE9MeWdNRDU2aU45T0RZQzZwbFVuQWlrNGFteDkxWFV3NGtRRFBnWFF6VmN3Q2lPZzlJY0plS0h4TTlsaXlzQVlfbWs5dXhHcUtRTFlsa3llaGNNQg?oc=5",
-          "published": "2026-12-08T07:54+09:00",
-          "count": 7
+          "title": "테슬라·엔비디아 악재에 투자심리 위축…뉴욕증시, 3대 지수 동반 하락",
+          "source": "더퍼블릭",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aV1pDNk5zUDFqRjV0WW42cGt6eHRITnZ6aWVjdGdtQTAtUE43eG1UVDNrc0hPVzl5dG1EWWpDMktudEhYdVJPVGt6eUNtZVU5ZHktZjIyS2d3ZTFfTTFzQTh4NkY5d2Q4YkxaVWVLQdIBb0FVX3lxTE9aV1pDNk5zUDFqRjV0WW42cGt6eHRITnZ6aWVjdGdtQTAtUE43eG1UVDNrc0hPVzl5dG1EWWpDMktudEhYdVJPVGt6eUNtZVU5ZHktZjIyS2d3ZTFfTTFzQTh4NkY5d2Q4YkxaVWVLQQ?oc=5",
+          "published": "2026-12-08T11:22+09:00",
+          "count": 18
         },
         {
-          "title": "테슬라 10.37% 폭락·엔비디아 5.72% 하락에 나스닥 이틀째 약세",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zRTIzTi1SNDRvLVBoYjg5d3N6ZVFRang1YnNKYzNBY2dsaXIycEh0M1hJeXRMTTBMeXl6MDZMNklyNWtldVRXQUQ1WUUwNTNKd3QwZTBTczNkRGhZT3FSZWJNQWNCRTZ0b2hrVlVB?oc=5",
-          "published": "2026-12-08T07:50+09:00",
-          "count": 7
+          "title": "테슬라·엔비디아 급락에 뉴욕증시 하락…스페이스X 합병 무산·금리 부담 겹쳐",
+          "source": "한국공공정책신문",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE81cG9pdnF4WHo5UDdtVV81Qm85V29MZERyYXVKTWhsNDdiLTQxQ0h2dlVQYkxRQXkxYXJyaGJTdC0zSjA?oc=5",
+          "published": "2026-12-08T10:11+09:00",
+          "count": 10
         }
       ]
     }
