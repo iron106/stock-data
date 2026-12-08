@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:40+09:00",
+  "updated_at": "2026-12-08T10:39+09:00",
   "by_state": {
     "add": {
       "days": 8,
@@ -7,7 +7,7 @@
       "sp500_fwd60_avg_pct": null
     },
     "normal": {
-      "days": 8,
+      "days": 9,
       "sp500_fwd20_avg_pct": null,
       "sp500_fwd60_avg_pct": null
     }
@@ -67,8 +67,10 @@
       },
       {
         "week": "2026-11-30",
-        "status": "보유 중 (다음 주 첫 거래일에 채점)",
-        "picks": 0
+        "return_pct": 0.0,
+        "kospi_pct": -1.21,
+        "cash": true,
+        "beat_kospi": true
       },
       {
         "week": "2026-12-07",
@@ -76,9 +78,9 @@
         "picks": 0
       }
     ],
-    "scored_weeks": 1,
+    "scored_weeks": 2,
     "cum_pct": 0.0,
-    "kospi_cum_pct": 0.01,
-    "beat_rate_pct": 0.0
+    "kospi_cum_pct": -1.2,
+    "beat_rate_pct": 50.0
   }
 }
