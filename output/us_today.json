@@ -1,124 +1,126 @@
 {
-  "generated_at": "2026-12-10T08:14+09:00",
-  "us_session_date": "2026-12-09",
-  "state": "normal",
-  "message": "보통: 사고 싶은 종목은 기다리지 말고 분할 매수하세요 (기다리면 평균적으로 손해였습니다).",
+  "generated_at": "2026-12-11T08:25+09:00",
+  "us_session_date": "2026-12-10",
+  "state": "add",
+  "message": "추가 매수 유리 구간: 과거 이런 날 산 경우 20~60일 성과가 평소보다 좋았습니다 (통계적으로는 약함).",
   "reasons": [
+    "VIX 역전: 단기 공포(VIX 26.2)가 3개월 공포보다 큼 (비율 1.02)",
+    "CNN 공포탐욕지수 24.1 (극단적 공포)",
     "해외 나스닥100 2배(QLD)는 이번 주 현금: 나스닥100이 200일 평균선보다 4.5% 아래입니다. QLD를 갖고 있으면 이번 주 첫 거래일 미국장 시가에 팝니다. / 이번 달 종목은 현금: S&P500이 200일 평균선 아래라 쉬는 달입니다. 갖고 있던 종목은 이번 달 첫 거래일에 팝니다.",
     "국내 이번 주는 현금: 코스피가 200일 평균선 아래라 쉬는 주입니다. 갖고 있던 종목은 이번 주 첫 거래일 09:00 시가에 팝니다."
   ],
   "indicators": {
-    "vix": 20.73,
-    "vix3m": 22.08,
-    "vix_term": 0.939,
+    "vix": 26.23,
+    "vix3m": 25.83,
+    "vix_term": 1.015,
     "fear_greed": {
-      "score": 28.8,
-      "rating": "fear",
-      "prev_close": 30.7
+      "score": 24.1,
+      "rating": "extreme fear",
+      "prev_close": 28.8
     },
-    "sp500": 7258.07,
-    "sp500_1d_pct": 0.01
+    "sp500": 7046.57,
+    "sp500_1d_pct": -2.91
   },
   "momentum_top20": [
     {
       "ticker": "MRNA",
       "name": "모더나",
-      "mom_12_1_pct": 764.0
+      "mom_12_1_pct": 739.3
     },
     {
       "ticker": "SNDK",
       "name": "샌디스크",
-      "mom_12_1_pct": 269.3
+      "mom_12_1_pct": 304.7
     },
     {
       "ticker": "MU",
       "name": "마이크론 테크놀로지",
-      "mom_12_1_pct": 175.0
+      "mom_12_1_pct": 213.9
     },
     {
       "ticker": "DELL",
       "name": "델 테크놀로지스",
-      "mom_12_1_pct": 137.8
+      "mom_12_1_pct": 169.6
     },
     {
       "ticker": "AMD",
       "name": "AMD",
-      "mom_12_1_pct": 132.7
+      "mom_12_1_pct": 149.7
     },
     {
       "ticker": "MPC",
       "name": "마라톤 페트롤리엄",
-      "mom_12_1_pct": 103.6
+      "mom_12_1_pct": 115.3
     },
     {
       "ticker": "VLO",
       "name": "발레로 에너지",
-      "mom_12_1_pct": 99.3
-    },
-    {
-      "ticker": "OKTA",
-      "name": "옥타",
-      "mom_12_1_pct": 98.5
+      "mom_12_1_pct": 111.6
     },
     {
       "ticker": "HPE",
       "name": "휴렛팩커드 엔터프라이즈",
-      "mom_12_1_pct": 89.7
+      "mom_12_1_pct": 104.8
+    },
+    {
+      "ticker": "OKTA",
+      "name": "옥타",
+      "mom_12_1_pct": 101.2
     },
     {
       "ticker": "BE",
       "name": "블룸 에너지",
-      "mom_12_1_pct": 83.1
+      "mom_12_1_pct": 92.2
     },
     {
-      "ticker": "CNC",
-      "name": "센틴",
-      "mom_12_1_pct": 81.5
+      "ticker": "MRVL",
+      "name": "마벨 테크놀로지",
+      "mom_12_1_pct": 88.8
     },
     {
       "ticker": "VTRS",
       "name": "비아트리스",
-      "mom_12_1_pct": 79.7
-    },
-    {
-      "ticker": "CRL",
-      "name": "찰스리버 래버러토리스",
-      "mom_12_1_pct": 77.5
+      "mom_12_1_pct": 81.7
     },
     {
       "ticker": "PSX",
       "name": "필립스66",
-      "mom_12_1_pct": 74.3
-    },
-    {
-      "ticker": "CRWD",
-      "name": "크라우드스트라이크",
-      "mom_12_1_pct": 73.8
+      "mom_12_1_pct": 80.4
     },
     {
       "ticker": "APA",
       "name": "APA",
-      "mom_12_1_pct": 71.4
-    },
-    {
-      "ticker": "TGT",
-      "name": "타깃",
-      "mom_12_1_pct": 71.0
-    },
-    {
-      "ticker": "HUM",
-      "name": "휴마나",
-      "mom_12_1_pct": 70.7
-    },
-    {
-      "ticker": "PANW",
-      "name": "팔로알토 네트웍스",
-      "mom_12_1_pct": 69.1
+      "mom_12_1_pct": 80.1
     },
     {
       "ticker": "STX",
       "name": "씨게이트 테크놀로지",
-      "mom_12_1_pct": 67.8
+      "mom_12_1_pct": 79.2
+    },
+    {
+      "ticker": "CRWD",
+      "name": "크라우드스트라이크",
+      "mom_12_1_pct": 77.0
+    },
+    {
+      "ticker": "CRL",
+      "name": "찰스리버 래버러토리스",
+      "mom_12_1_pct": 76.3
+    },
+    {
+      "ticker": "PANW",
+      "name": "팔로알토 네트웍스",
+      "mom_12_1_pct": 75.7
+    },
+    {
+      "ticker": "CNC",
+      "name": "센틴",
+      "mom_12_1_pct": 74.2
+    },
+    {
+      "ticker": "LITE",
+      "name": "루멘텀",
+      "mom_12_1_pct": 74.2
     }
   ],
   "note": "모멘텀 목록은 참고용 (60일 +2.6%p, 근거 약함). 추천이 아니라 정보입니다.",

@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-10T16:19+09:00",
+  "generated_at": "2026-12-11T08:25+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "“2075년 총인구 3,691만 명…중위연령이 62.5세”",
-          "source": "KBS",
-          "link": "https://n.news.naver.com/mnews/article/056/0012310636",
+          "title": "KB금융, 계열사 3곳 CEO 교체...KB손보 차기 대표에 오병주",
+          "source": "조선일보",
+          "link": "https://n.news.naver.com/mnews/article/023/0004014592",
           "published": null,
-          "count": 43
+          "count": 48
         },
         {
-          "title": "국민성장펀드, 해외 창업기업·광산에도 투자한다",
-          "source": "한국경제",
-          "link": "https://n.news.naver.com/mnews/article/015/0005364134",
+          "title": "“북극항로 상업 운항 가능성 확인”…해수부, 시범운항 결과 발표",
+          "source": "한겨레",
+          "link": "https://n.news.naver.com/mnews/article/028/0002836291",
           "published": null,
-          "count": 30
+          "count": 41
         },
         {
-          "title": "아디다스, 대리점 '등급제 갑질'…과징금 2억5500만원",
-          "source": "더팩트",
-          "link": "https://n.news.naver.com/mnews/article/629/0000560379",
+          "title": "\"사전등록 IP만 가맹점 연결\"...전자금융업 보안 가이드라인",
+          "source": "YTN",
+          "link": "https://n.news.naver.com/mnews/article/052/0002444913",
           "published": null,
-          "count": 29
+          "count": 41
         },
         {
-          "title": "AMRO, 韓 경제 내년 4.0% 성장 전망…반도체 호황의 온기 확산 주목",
-          "source": "노컷뉴스",
-          "link": "https://n.news.naver.com/mnews/article/079/0004219006",
+          "title": "美시민권 포기하고 해군 장교 된 이재용 장남…이번엔 중동 파병 자원",
+          "source": "매일경제",
+          "link": "https://n.news.naver.com/mnews/article/009/0005776406",
           "published": null,
-          "count": 16
+          "count": 23
         },
         {
-          "title": "국세청, 손택스 전면 개편한 '홈택스 앱' 개통…AI 검색·맞춤형 안내 도입",
-          "source": "한국경제TV",
-          "link": "https://n.news.naver.com/mnews/article/215/0001275711",
+          "title": "김정관 장관 \"용납할 수 없는 일\"…배터리협회, 14억원대 비위 의혹 적발(종합)",
+          "source": "아시아경제",
+          "link": "https://n.news.naver.com/mnews/article/277/0005854928",
           "published": null,
-          "count": 14
+          "count": 21
         }
       ]
     },
@@ -45,25 +45,25 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "코스피, '슈퍼 목요일' 경계에 1.27% 하락…5,260선 마감",
-          "source": "공감신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UeGUwQ1BnbUJFQkh2LWg2VGhVcTQ2ZmJ3d3pXNzAwS0FsM3dIQVMwZjdLcEgyNVhGSnRnaGR2V3JST3p3dlAzc0hrNXkwNWsyZklpenVheHRpZ3BoSFNOSWdOQnY4ZWxU?oc=5",
-          "published": "2026-12-09T18:31+09:00",
-          "count": 8
+          "title": "코스피, 반도체株 강세에 5,350선 '회복'…원·달러 환율은 소폭 상승",
+          "source": "청년일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55YXFkcXVYZ0hweTluZDJYXzZXNVNmZ3FIcDZNRkRVUVl6SEY4amItSVltcm1MdkVpM2VUYVhVY21aR1phaml3TjE1YkpudmV2TjdLZ3I4VzctVVJaUkV2V1dxYnZjSW8?oc=5",
+          "published": "2026-12-10T17:31+09:00",
+          "count": 7
         },
         {
-          "title": "[증시 레이더] 코스피 1.71% 상승⋯美 반도체주 강세에 5,350선 회복",
-          "source": "포커스온경제",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjV0xFNUFGTGd1UHpTWnQ5WmNNT1p6c0Y5QWZrX3dpUHlXMjFzb25lZk1CNjNnRGI0OUJRZkhqaC1meVM1Zi1GRVg2bkFlNUdUSVZkR0hkYnBTWVFmLUFn?oc=5",
-          "published": "2026-12-10T15:54+09:00",
-          "count": 4
+          "title": "美증시 급락에 코스피 주가 약세 출발 전망",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aSWp5dV9hVUtFUHNUVTgzTXJnVXV4VllITDFpWnh0LUNFY05qYlFmd0p1SDBHR0xoSGJ3eEVwRU9CbGxZeDVPTjdxZw?oc=5",
+          "published": "2026-12-11T08:14+09:00",
+          "count": 5
         },
         {
-          "title": "코스피, 반도체 상승에 5300선 마감",
-          "source": "천지일보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObG5zQ3cyZ1R2VnFSZ3A4TjlCUC0yVmZYRzRvcnpEM3J6ek5GQzhLUVJqNE5JaUxCSDNrOW15aHFCZkp2QkRmRHAtRTdZMGVrRnNodlhDbi1ZSUpxc1RwWUhxdkd0bzUxUnc?oc=5",
-          "published": "2026-12-10T15:52+09:00",
-          "count": 4
+          "title": "[마감시황] 코스피, 美 반도체주 강세에 5351.09 마감…외국인 5거래일 연속 순매도",
+          "source": "폴리뉴스 Polinews",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaVB5VXFyZ0NNdDV5ZnpEQXRFUGpxS2ttelYtVC1nRFcwMnBWaUNoMndqRzBVaFBfYkZibEJYWXY3OGFzVmluRWpWd1VzUUNMZ29fUlc3ZVNYSDdpc0FOcWRYdldWRDVpRE5pVGd3?oc=5",
+          "published": "2026-12-10T19:30+09:00",
+          "count": 5
         }
       ]
     },
@@ -71,24 +71,24 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "美 연준 금리 0.25%p 인상에도 뉴욕증시 혼조 마감…반도체지수 3.29% 급등",
-          "source": "스페셜타임스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UZHlKY18yS2hFNXpmbEMxM2p4Z01DZ2s4SFhQWW1jOTMteHF4Wi1FZU1mTzNta2VnVFZNcHlya0FVbzR6Q21fQXNIMXJCU2VLMmptNDR4OWN4VEQzQWlFYjF6NkNuX3dnOXp6MU5YMVpVQQ?oc=5",
-          "published": "2026-12-10T09:03+09:00",
-          "count": 11
+          "title": "뉴욕증시 3%대 급락, 美 물가·AI 데이터센터 투자 불안",
+          "source": "이코노미블록",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iVl9kSHdwcUk5cERHdFFtNE9lZF9jVk5qV1g2VHZ5WmdvMUM2NjdVeFhVRGowa0lSZFJVUjBiYXVqVlV3LVdjVUpvMUR6YzZP?oc=5",
+          "published": "2026-12-11T08:05+09:00",
+          "count": 20
         },
         {
-          "title": "[뉴욕 증시] 美 연준 0.25bp 금리 인상 … 3대 지수 보합권 마감",
-          "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2V0ZhbF9IbHJaa2pfN1lEeW9DMnNTTy1XNkR5M0o1alR0WG4zWmp0ekxpdnFPM1pMcDNacnhCTzlwZ2l6QVNQUnh3UURYUWVfRWN0dk56cEpibWl1MHBoR0JfZG0yZUNVNHBjeUhLTldPQQ?oc=5",
-          "published": "2026-12-10T09:42+09:00",
-          "count": 7
+          "title": "뉴욕증시, AI 자금난·추가 긴축 우려에 급락…다우 3.13%↓",
+          "source": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YVzJiZHd5cmlCd0lKaVE1ZUFyZXRUTkJHbGctcnlvc1JXbEltNU9nUXVyd0RxRnljMzc1LUhvQnFKbU9FR3BwZDlkRUZhOG8ybDR3R21yWE5wOUJJUmdoeUZEWGhvdHByNVVjbmlHZUrSAXRBVV95cUxQLTlud1hCV25zajBxdDh6YTRQWXZhSlZicHdoN2NiUFl2eG41dzlfQzR5dU45WXB1aXVrUjRld3Utdkl2WWVkck8waEluSHpHTGc4ai1aVlhpcGkwSlpVZnNfMGxtTjhac2Y0bnQ2Z3BHalRHQg?oc=5",
+          "published": "2026-12-11T08:01+09:00",
+          "count": 10
         },
         {
-          "title": "美 연준 추가 긴축 예고 뉴욕증시 선물 하락…기술주 부담 확대",
-          "source": "더페어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15UHMwaDBPa01lcmdudFk5ZnVRUnFEdW80Y2RuNXZxWjEyVlRMT0ltbi16b0UtazNWY29QS29zNWJjZDFFYVpUZmdod1d6aURMYzcyUWkxZVpZbW9MM0lHSWczanltVjViQUt3blNjb23SAXRBVV95cUxQNkZqS1FEX2lkYkV1M1lMZ2NpS1VXRjFKZ3JEQzFWUkdnZ0p1dElTeGlrUkM0cFB1Y3ktelNVcWlJN0hvM3NfMHU1RHpRV2twbzM2emVRQTBBcmhGdlF5M1dHMGFOZnNLdk5aQ0d6cUhEa1YtTw?oc=5",
-          "published": "2026-12-10T16:01+09:00",
+          "title": "AI 자금 불안에 뉴욕증시 하락…나스닥 3%↓",
+          "source": "중소기업신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lc2NWSml1cGJySkJsbWJDLUZMR01XSU9XSi1sQXBvODE2cGI3clVGV2dJaDZJQ25zT2w3eE9rMGQyX0IySXRNNC1OaGRjWXowN2lMejRaaWljalFPdW5ZTkIwQnRta2dUVWpEZA?oc=5",
+          "published": "2026-12-11T08:01+09:00",
           "count": 5
         }
       ]
