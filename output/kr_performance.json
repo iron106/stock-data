@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-10T11:03+09:00",
+  "updated_at": "2026-12-11T11:00+09:00",
   "rule_followed (매수일만, 상위3)": {
-    "trades": 54,
-    "days": 18,
-    "avg_net_pct": -0.137,
-    "hit_rate_pct": 42.6,
-    "avg_vs_random_pctp": 0.323,
-    "sum_net_pct": -7.37
+    "trades": 57,
+    "days": 19,
+    "avg_net_pct": -0.325,
+    "hit_rate_pct": 40.4,
+    "avg_vs_random_pctp": 0.233,
+    "sum_net_pct": -18.53
   },
   "rule_followed_top1": {
-    "trades": 18,
-    "days": 18,
-    "avg_net_pct": -0.474,
-    "hit_rate_pct": 38.9,
-    "avg_vs_random_pctp": -0.014,
-    "sum_net_pct": -8.52
+    "trades": 19,
+    "days": 19,
+    "avg_net_pct": -0.582,
+    "hit_rate_pct": 36.8,
+    "avg_vs_random_pctp": -0.024,
+    "sum_net_pct": -11.06
   },
   "all_days (쉬는 날 포함, 상위3)": {
-    "trades": 54,
-    "days": 18,
-    "avg_net_pct": -0.137,
-    "hit_rate_pct": 42.6,
-    "avg_vs_random_pctp": 0.323,
-    "sum_net_pct": -7.37
+    "trades": 57,
+    "days": 19,
+    "avg_net_pct": -0.325,
+    "hit_rate_pct": 40.4,
+    "avg_vs_random_pctp": 0.233,
+    "sum_net_pct": -18.53
   },
   "skip_days_only (쉬는 날 성과 확인용)": null,
   "backtest_reference": "개발 +0.06~0.12% / 검증 +0.34~0.65%, 적중률 49~60% (RESULTS.md 4차)",
