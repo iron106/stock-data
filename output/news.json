@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-11T08:25+09:00",
+  "generated_at": "2026-12-11T16:13+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "KB금융, 계열사 3곳 CEO 교체...KB손보 차기 대표에 오병주",
-          "source": "조선일보",
-          "link": "https://n.news.naver.com/mnews/article/023/0004014592",
-          "published": null,
-          "count": 48
-        },
-        {
-          "title": "“북극항로 상업 운항 가능성 확인”…해수부, 시범운항 결과 발표",
-          "source": "한겨레",
-          "link": "https://n.news.naver.com/mnews/article/028/0002836291",
-          "published": null,
-          "count": 41
-        },
-        {
-          "title": "\"사전등록 IP만 가맹점 연결\"...전자금융업 보안 가이드라인",
+          "title": "이재용 회장 장남 이지호, 지원자 줄어든 중동 파병 자원",
           "source": "YTN",
-          "link": "https://n.news.naver.com/mnews/article/052/0002444913",
+          "link": "https://n.news.naver.com/mnews/article/052/0002445288",
           "published": null,
-          "count": 41
+          "count": 66
         },
         {
-          "title": "美시민권 포기하고 해군 장교 된 이재용 장남…이번엔 중동 파병 자원",
-          "source": "매일경제",
-          "link": "https://n.news.naver.com/mnews/article/009/0005776406",
+          "title": "작년 일자리 24만개 증가…건설업은 집계 이래 최대 감소",
+          "source": "연합뉴스",
+          "link": "https://n.news.naver.com/mnews/article/001/0016493834",
           "published": null,
-          "count": 23
+          "count": 33
         },
         {
-          "title": "김정관 장관 \"용납할 수 없는 일\"…배터리협회, 14억원대 비위 의혹 적발(종합)",
-          "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005854928",
+          "title": "양자위협에 비트코인 하드포크?…美의회, ETF 투자자 보호 나섰다",
+          "source": "이데일리",
+          "link": "https://n.news.naver.com/mnews/article/018/0006423721",
           "published": null,
-          "count": 21
+          "count": 26
+        },
+        {
+          "title": "한국투자금융지주, 카디프생명 인수 계약 체결… 보험업 진출",
+          "source": "조선비즈",
+          "link": "https://n.news.naver.com/mnews/article/366/0001211081",
+          "published": null,
+          "count": 26
+        },
+        {
+          "title": "보령, 건국대와 우주 생명과학 실증 협력…연구 수탁사업 확대 추진",
+          "source": "서울경제",
+          "link": "https://n.news.naver.com/mnews/article/011/0004691833",
+          "published": null,
+          "count": 10
         }
       ]
     },
@@ -45,25 +45,25 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "코스피, 반도체株 강세에 5,350선 '회복'…원·달러 환율은 소폭 상승",
+          "title": "미 증시·반도체 지수 하락…'매도 사이드카' 속 코스피 5%대 약세",
           "source": "청년일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55YXFkcXVYZ0hweTluZDJYXzZXNVNmZ3FIcDZNRkRVUVl6SEY4amItSVltcm1MdkVpM2VUYVhVY21aR1phaml3TjE1YkpudmV2TjdLZ3I4VzctVVJaUkV2V1dxYnZjSW8?oc=5",
-          "published": "2026-12-10T17:31+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMElfVmVjZ2VfZEZOSjlqZE9zZl9uQXpUOU1ETndJS2RXdzNCVm90bm5WYVhaSDJBMHppWktHXzFaNkwxV204Z2RyNjg5UFI5S24xdVVOT1FBTldFVkRCbEtRUmlrazg?oc=5",
+          "published": "2026-12-11T16:07+09:00",
+          "count": 34
+        },
+        {
+          "title": "[MD증시] 美 AI 자금난 우려에 코스피 4%대 급락…매도 사이드카 발동",
+          "source": "마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1Z1c3c2NqVE5kZUQyRWRmRnJ5aF93c09pd3RJMXlldTBsMFg3NmJiZE96VHBsMGpyQ2V3OWdJVFExTVZPaUlXTjVheTBJRk5LbUlRZFVFSEItUFRqbkhyQjNNVGNVZw?oc=5",
+          "published": "2026-12-11T11:17+09:00",
           "count": 7
         },
         {
-          "title": "美증시 급락에 코스피 주가 약세 출발 전망",
-          "source": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aSWp5dV9hVUtFUHNUVTgzTXJnVXV4VllITDFpWnh0LUNFY05qYlFmd0p1SDBHR0xoSGJ3eEVwRU9CbGxZeDVPTjdxZw?oc=5",
-          "published": "2026-12-11T08:14+09:00",
-          "count": 5
-        },
-        {
-          "title": "[마감시황] 코스피, 美 반도체주 강세에 5351.09 마감…외국인 5거래일 연속 순매도",
-          "source": "폴리뉴스 Polinews",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaVB5VXFyZ0NNdDV5ZnpEQXRFUGpxS2ttelYtVC1nRFcwMnBWaUNoMndqRzBVaFBfYkZibEJYWXY3OGFzVmluRWpWd1VzUUNMZ29fUlc3ZVNYSDdpc0FOcWRYdldWRDVpRE5pVGd3?oc=5",
-          "published": "2026-12-10T19:30+09:00",
-          "count": 5
+          "title": "[증시 레이더] 코스피 5.36% 급락⋯美 긴축·AI 자금난에 아시아 '검은 금요일'",
+          "source": "포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ldGR2MU5hVzMtSWk2Y0NZVm1LdE9GSFdEbmVQaE5fMmhJc2I2RGFlbVNvVWFfUEJrRWtRWDR5c2dDdjdVbExab01LaHAwak9KY1gwenZnU29wMDVWVVI0?oc=5",
+          "published": "2026-12-11T15:57+09:00",
+          "count": 4
         }
       ]
     },
@@ -71,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시 3%대 급락, 美 물가·AI 데이터센터 투자 불안",
-          "source": "이코노미블록",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iVl9kSHdwcUk5cERHdFFtNE9lZF9jVk5qV1g2VHZ5WmdvMUM2NjdVeFhVRGowa0lSZFJVUjBiYXVqVlV3LVdjVUpvMUR6YzZP?oc=5",
-          "published": "2026-12-11T08:05+09:00",
-          "count": 20
+          "title": "엔스케일 자금난에 뉴욕증시 급락…나스닥 3% 하락…AI 데이터센터 공사 중단 충격",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84c1NKRERyanAyOUVKcV9hakdwT3FpVTRCTHZxbzJLZ25LMndpNkNIb015Wk15YXFfbGxzYnJHdlFhYjBwRTlPeVEwQQ?oc=5",
+          "published": "2026-12-11T10:21+09:00",
+          "count": 16
         },
         {
-          "title": "뉴욕증시, AI 자금난·추가 긴축 우려에 급락…다우 3.13%↓",
-          "source": "산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YVzJiZHd5cmlCd0lKaVE1ZUFyZXRUTkJHbGctcnlvc1JXbEltNU9nUXVyd0RxRnljMzc1LUhvQnFKbU9FR3BwZDlkRUZhOG8ybDR3R21yWE5wOUJJUmdoeUZEWGhvdHByNVVjbmlHZUrSAXRBVV95cUxQLTlud1hCV25zajBxdDh6YTRQWXZhSlZicHdoN2NiUFl2eG41dzlfQzR5dU45WXB1aXVrUjRld3Utdkl2WWVkck8waEluSHpHTGc4ai1aVlhpcGkwSlpVZnNfMGxtTjhac2Y0bnQ2Z3BHalRHQg?oc=5",
-          "published": "2026-12-11T08:01+09:00",
+          "title": "[미장 브리핑] 뉴욕증시, 다우 3%대 급락... S&P 500 긴축 우려 속 하락",
+          "source": "센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51ZTdaNERPSXJrdEZhM3Rqdm5LMkc5TlpaN09uM0pxWDVZYmhoY3pnS0pVSnpubk5qTUxyN1RRb1lvWVVJd05SczlxLWp6Ni1hNWRVMS1YYmpvLWNSSGtqbXhvMXVBb1V3azduMA?oc=5",
+          "published": "2026-12-11T09:10+09:00",
           "count": 10
         },
         {
-          "title": "AI 자금 불안에 뉴욕증시 하락…나스닥 3%↓",
-          "source": "중소기업신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lc2NWSml1cGJySkJsbWJDLUZMR01XSU9XSi1sQXBvODE2cGI3clVGV2dJaDZJQ25zT2w3eE9rMGQyX0IySXRNNC1OaGRjWXowN2lMejRaaWljalFPdW5ZTkIwQnRta2dUVWpEZA?oc=5",
-          "published": "2026-12-11T08:01+09:00",
-          "count": 5
+          "title": "[개장] 뉴욕증시, AI 자금 조달 우려에 급락..나스닥 3%↓ By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FSkN0TTg4WTEzcWNTTTBaTWdTTGNZX2dnSUZraG4zdzdyLXhfcmIzTnVuODJjYjJMWUtidmdYSk1xSlQyanBmZF9wQlROTUVrMndoU1A1NWkzRGtCd3AzYWlIY3ItaHZzSTZZVDctQXM?oc=5",
+          "published": "2026-12-11T09:12+09:00",
+          "count": 8
         }
       ]
     }
