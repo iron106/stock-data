@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:02+09:00",
+  "updated_at": "2026-12-16T04:37+09:00",
   "rule_followed (매수일만, 상위3)": {
     "trades": 60,
     "days": 20,
@@ -60,8 +60,10 @@
       },
       {
         "week": "2026-12-07",
-        "status": "보유 중 (다음 주 첫 거래일에 채점)",
-        "picks": 0
+        "return_pct": 0.0,
+        "kospi_pct": -3.34,
+        "cash": true,
+        "beat_kospi": true
       },
       {
         "week": "2026-12-14",
@@ -69,9 +71,9 @@
         "picks": 0
       }
     ],
-    "scored_weeks": 2,
+    "scored_weeks": 3,
     "cum_pct": 0.0,
-    "kospi_cum_pct": 12.8,
-    "beat_rate_pct": 0.0
+    "kospi_cum_pct": 9.04,
+    "beat_rate_pct": 33.3
   }
 }
