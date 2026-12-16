@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-16T18:47+09:00",
+  "generated_at": "2026-12-17T01:17+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "주말부부 월세부터 초등생 학원비까지…연말정산 혜택 확대",
-          "source": "연합뉴스",
-          "link": "https://n.news.naver.com/mnews/article/001/0016502434",
+          "title": "LNG로 바꾼다는데… 2050년 탄소중립 땐 그마저 폐쇄 우려",
+          "source": "조선일보",
+          "link": "https://n.news.naver.com/mnews/article/023/0004015851",
           "published": null,
-          "count": 42
+          "count": 54
         },
         {
-          "title": "전기차 충전기 15배 늘리는 현대차그룹…2035년까지 25만기 구축",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005619870",
+          "title": "저축은행의 주식 보유한도 2배로 늘린다…레버리지 ETF는 예외",
+          "source": "매일경제",
+          "link": "https://n.news.naver.com/mnews/article/009/0005778505",
           "published": null,
-          "count": 28
+          "count": 31
         },
         {
-          "title": "산단공, 데이터 품질·활용 역량 인정받아",
-          "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005857196",
+          "title": "“서울 20억 집 10년 살다 팔 때까지 낸 세금, 해외 도시 절반도 안 돼”",
+          "source": "한겨레",
+          "link": "https://n.news.naver.com/mnews/article/028/0002837153",
           "published": null,
           "count": 26
         },
         {
-          "title": "2030년까지 최대 전국 5곳에 거점 바이오 클러스터 지정",
-          "source": "연합뉴스",
-          "link": "https://n.news.naver.com/mnews/article/001/0016503035",
+          "title": "이억원 \"생산적·포용금융 강화…내년 정책에 현장 목소리 반영\"",
+          "source": "아시아경제",
+          "link": "https://n.news.naver.com/mnews/article/277/0005857417",
           "published": null,
-          "count": 18
+          "count": 13
         },
         {
-          "title": "이억원 \"내년 금융정책, 양극화 심화·고금리 장기화·AX 대응해야\"",
-          "source": "이데일리",
-          "link": "https://n.news.naver.com/mnews/article/018/0006426570",
+          "title": "\"12조원 GPU 인프라 계약…네이버 재무 부담 제한적\"",
+          "source": "매일경제",
+          "link": "https://n.news.naver.com/mnews/article/009/0005778856",
           "published": null,
           "count": 12
         }
@@ -45,24 +45,24 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[개장시황] 美 증시 한파에 코스피 2%대 하락 출발…삼전·닉스 약세",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CRmIyeHNfNUJLcTNlQ2pjdDdrLWJRdkJ2T1I5RWNCbk81cm13S2JTVjZsOHJ2N3l2azFYVWZBc0FnWndoaGp2aU5IYjVZZmU4VURkYmc4WmRkd9IBWEFVX3lxTE9jS2puX1RpenpxdGEtdnFQTDU0bjhqbkFxMkFPQjgtbl9jN0FEUC1wVXlvMnJ6blMwY3dURjh6LVpHQ2lGcXZ0QlZqSEFsdWpZd0N6ZFNtUUk?oc=5",
-          "published": "2026-12-16T09:26+09:00",
-          "count": 6
+          "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
+          "published": "2026-12-16T21:16+09:00",
+          "count": 13
         },
         {
-          "title": "코스피 2.7% 급락, 4,800선 후퇴…외국인 9거래일째 매도",
-          "source": "산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3OWd6WFZlVnhXdVRDOU9WR18xa2oxelU4Zk5SVXc3cHJqd2NUb1VRM2dxeEN6WDZPa1hmdHA5MXNtcWFxa1lHbzJmVExURDdYNHZJRUluUFRBcHY4R3NNT2lwY3VUSUxibnp6cGZqUFXSAXRBVV95cUxPeUJ2VjRfMkF0M003ODJjMmYybzZmNTd5UlZkbmJORVE2WFZpRWhKMGVKYm43a0pjTnZXYWYzbjluekpVdy1vOEZxQ0o1cUE2TlJEb1dQNXE2WHBBcGV6b3Z0WWI5ZTRfZmZDLV9iSklCTzJrbw?oc=5",
-          "published": "2026-12-16T14:04+09:00",
-          "count": 5
+          "title": "코스피 2%대 하락 출발...장중 5천선 무너져",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBueXptWk5DblFPQllHVFVFLWNrVkJBSjktZy1ZREsySXMtTnl3UzVWS29lOHgwQU1QUmJlOWNUWHJTZlc5aWtreWFkd29GeTVyYlVwTUZkNFBMZE5GdFE?oc=5",
+          "published": "2026-12-16T09:54+09:00",
+          "count": 8
         },
         {
-          "title": "[포토] 코스피 5,039.69 마감",
-          "source": "천지일보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTlpUUHdKa3lSZmNCX2oyRWdmYlYtcFplWllIOWpCLUxrX2tmNXNBRUdlNml6TXpuRHRHN3pHV3NQQlEzeFJ6b0lqTlVTU0Q1REhvRmJXLVM2TXVDOGt2c2FmSGFsekZEOXc?oc=5",
-          "published": "2026-12-16T16:19+09:00",
+          "title": "[증시in&put] 코스피, 미중 반도체 협력 소식에 반등···5030선 마감",
+          "source": "현대경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUlFEWXI1YzhKRXFlM0NNbmdGYUdqYUxwQVNILXk1YjFMc2NxUEpwMTFwbktxVlNZRlpLVF83M1NkVWY2RkNjeTBVVmluVldPQ2QyWFBJVzVOaUVMRjJnbFRCOHBsNjNH0gFrQVVfeXFMTTY3Sndsem5tTlhRX19pQlJ2Und3OEdleUZlVmJpaVpRWGt5SmNfaXdOcU4weDZsRGRucU83VVFqaGdYNmV4RmFJcS1ZSGlRWno3ZmJBcTI5d2cxUDE1ZnJCMkhNcldwV0loZnM?oc=5",
+          "published": "2026-12-16T16:54+09:00",
           "count": 4
         }
       ]
@@ -71,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
+          "title": "뉴욕증시 3대 지수 주간 하락…다우 3.48%↓",
+          "source": "베타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wVmo5dkxSSHBGZW1sUkotc1NSMUlYLWROb2ZHQ3ZOcE9NRXg2QnlWTkdWb21QUEpSbEZmQUNQSmlGMXlEVW1RYVlWNG83dFJ2Q0dMNzVQSzU1ZnNUN3pfd3lmcU8?oc=5",
+          "published": "2026-12-16T20:30+09:00",
+          "count": 8
+        },
+        {
           "title": "[뉴욕증시] 추가 긴축·AI 투자 우려에 3대지수 일제히 하락",
           "source": "비즈트리뷴",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUWRSMnpzaEN5V1d6Z01ScktNOU5LMnAtMWdpSEtHc29OcjVEWi1sVWtxX3BjTFFRRVN6UlF2QzdfSFROMTNPQzdhTDU3OFdOZHkzS1VDNkh1bUtZMnl0QlZpVVo2eHBDbkZXZGE3MTg?oc=5",
           "published": "2026-12-16T11:10+09:00",
-          "count": 12
+          "count": 8
         },
         {
           "title": "다우·나스닥 지수, 올해 상승분 다 토해냈다…연말 증시 급랭",
           "source": "뉴시스",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CSE9YOGZJeGN4X0NtMFVtWnpyRHhReHlldjVYaDVZemtTVVp3bW9rY0gyY01EaDBka2tOV1dzUGdXVzJWSDFUSGJuTGlCTG1mY2dXcUZ2a0JuTjZQQ3libNIBeEFVX3lxTE9lSWRBWjZ4cUl0WmR5UzRwMXhfc1hDMmh1Yi1wbW43VWJMUGtjXzh6QkwwRmpWcXZOT3gxc0ItWkFTS3dtU0t2R1FLRGNPWHExemtnbW90ZFVtMUF2eE1PLVF2aG9Wd2x1NmZCZUVGVVg1bExyVzRUMQ?oc=5",
           "published": "2026-12-16T09:45+09:00",
-          "count": 7
-        },
-        {
-          "title": "나스닥100, 20개월 만에 데드크로스…美 기술주 조정 경고등",
-          "source": "쿠키뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YWl9rTEk4OW5OaGlsZ0NPaVAyQzFZM3Rab044TTM4czRqYUhjS0xmM2hvWDFPVU1iXzlIdnVmRlI5NVZSY2NtNk9ycEtEU0lQRS14bUhhLTNSR0UtdkRKbVYzZw?oc=5",
-          "published": "2026-12-16T11:11+09:00",
-          "count": 4
+          "count": 6
         }
       ]
     }
