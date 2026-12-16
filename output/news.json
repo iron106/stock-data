@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-16T01:00+09:00",
+  "generated_at": "2026-12-16T10:30+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "\"미래기금 일부, 국민연금에 넣자\"…김성주 국고 지원 제안",
-          "source": "한국경제",
-          "link": "https://n.news.naver.com/mnews/article/015/0005365926",
+          "title": "[속보] 한은 “물가상승률 상당 기간 2% 웃돌것…내년 수요압력 확대”",
+          "source": "매일경제",
+          "link": "https://n.news.naver.com/mnews/article/009/0005778083",
           "published": null,
-          "count": 70
+          "count": 83
         },
         {
-          "title": "이스타항공, 20년 만에 CI 바꾸고 새 도약…중국 공략·고객 서비스로 승부",
+          "title": "전국 11월 취업자 9만3000명↑…5개월 만에 최소폭 증가",
+          "source": "국제신문",
+          "link": "https://n.news.naver.com/mnews/article/658/0000164089",
+          "published": null,
+          "count": 48
+        },
+        {
+          "title": "올리브영, K-뷰티 '글로벌 유통 허브'로 도약…중소 브랜드 해외 판로 넓힌다",
+          "source": "조세일보",
+          "link": "https://n.news.naver.com/mnews/article/123/0002396168",
+          "published": null,
+          "count": 27
+        },
+        {
+          "title": "코스피 2%대 하락, 장중 또 5천피 아래로…코스닥 1%대↓(종합)",
+          "source": "연합뉴스",
+          "link": "https://n.news.naver.com/mnews/article/001/0016501756",
+          "published": null,
+          "count": 20
+        },
+        {
+          "title": "올 3분기 파생결합증권·사채 잔액 100조 근접…2022년 이후 처음",
           "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005856592",
-          "published": null,
-          "count": 43
-        },
-        {
-          "title": "“대당 최대 1억원” 한달간 주가 26% 오른 에이피알 ‘신무기’…40만원 재돌파 발판될까",
-          "source": "헤럴드경제",
-          "link": "https://n.news.naver.com/mnews/article/016/0002737368",
-          "published": null,
-          "count": 42
-        },
-        {
-          "title": "고려아연, 세계 최대 의결권 자문기관서 15개월 연속 최고 등급",
-          "source": "노컷뉴스",
-          "link": "https://n.news.naver.com/mnews/article/079/0004220583",
-          "published": null,
-          "count": 33
-        },
-        {
-          "title": "주총장 안 가도 수정안 제안·표결까지…미리 본 전자주총 현장",
-          "source": "서울경제",
-          "link": "https://n.news.naver.com/mnews/article/011/0004693155",
+          "link": "https://n.news.naver.com/mnews/article/277/0005856915",
           "published": null,
           "count": 12
         }
@@ -45,25 +45,25 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[증시 인싸잇] 외국인 2.8조 매도 폭탄… 코스피 5000선 간신히 방어",
-          "source": "미디어워치",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTa3prTWY4bmxuSmM4TzFZS0dxUFRpcFdqWUVfb1pRVkR0bXZHNGs1YjdLWFVBSFFpQUJlUk1kZ1JDdTJYV3V5N0xlbUtnU0d6cHA1QWd0SVNxWnhNUGllaVJVQQ?oc=5",
-          "published": "2026-12-15T17:37+09:00",
-          "count": 11
+          "title": "외국인 2.8조 투매에 코스피 5000선 '턱걸이'…금융주 급락",
+          "source": "내외뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81MHBXZDhaaERpVFVDdlg3RGgwOW5uQ3E1cElPbXJiYzhkSGU5OUZlODRrRXo2UmRZbURBRlB6eU1zWXFTSzRwbnR6WUZlNzAteWtSVXI0aTJESlB1RGFlSFVuajY0ZUszR2xZX9IBcEFVX3lxTE5ZUnRuWGhFVkJRQXJtNUtub0wtZ2V5bXMydjFta0E4VnNVeng0WGNoaC14ekV5RmZyTkNyZm03d1ZTRkhUNW1mbWFxWl90QWpCcC1SQUNpZUFqb1N3aF9MdDJNbjJ2UDVxYl9BSlNvSkU?oc=5",
+          "published": "2026-12-16T09:36+09:00",
+          "count": 15
         },
         {
-          "title": "[증시 오늘] 코스피 2%대 하락 5000 턱걸이",
-          "source": "빅터뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlQTdWR1pfTHNObzJ4S3RFQVRGMmxmTUt3UmU4OHp1dGlGU2JGcGE3WlI5ejJLbGNUSlpqZzdJNXg2YUJUTkFuTGhsQzRNdVl1RFgxRUdISEFUV1dDSWZOUVdmdHRNX1U?oc=5",
-          "published": "2026-12-15T16:41+09:00",
+          "title": "코스피 2%대 하락 출발...장중 5천선 무너져",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBueXptWk5DblFPQllHVFVFLWNrVkJBSjktZy1ZREsySXMtTnl3UzVWS29lOHgwQU1QUmJlOWNUWHJTZlc5aWtreWFkd29GeTVyYlVwTUZkNFBMZE5GdFE?oc=5",
+          "published": "2026-12-16T09:54+09:00",
           "count": 10
         },
         {
-          "title": "[증시분석] 코스피 장중 4,900선도 붕괴…외국인 10조원 매도, 5,000선 지킬까",
-          "source": "강릉뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9weG95UUduTm95QlVDT2RqdHlCX3NhWllodFpyaEd2R2txRzVfcTZoT2ZBcklkUEw2VG1EQ2tPbElTcmM3WElqRmVfV3JsX3p3ZUVrVlhFZTZaQWtrR0Q1UW9ETW5QcHBiNDJVaU9Xaw?oc=5",
-          "published": "2026-12-15T17:24+09:00",
-          "count": 6
+          "title": "AI 투자·美 소비 둔화 우려...코스피, 5000선 붕괴 출발",
+          "source": "스마트투데이",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMUpFRHN2RUYyNklfM3VpaVlYR3phV0pCTHZWczVjYk9VYVdQT0tsTnp0WjVWLWRabHlnU1BEM2dhY0FmNnJ3STRMaF82R2ZVMGdqdWw2ckg3blN6RjdF?oc=5",
+          "published": "2026-12-16T09:29+09:00",
+          "count": 5
         }
       ]
     },
@@ -71,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "[뉴욕증시] AI 투자·고금리 우려에 3대지수 1%대 하락",
-          "source": "비즈트리뷴",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0UEJCbEFfdFR1OW11dFd6aS1oamYzSVVseWdGNWw3ZlR0VlJyUVdSb1d0SUt1RUlNU1U4a080bjhsSXJMLUp3bmRtVVJ5T2pXNTRYU3o2X3owX1ZCc19VV3V1T21YR2tNY2VSYW1lNmE?oc=5",
-          "published": "2026-12-15T10:39+09:00",
-          "count": 14
-        },
-        {
-          "title": "[뉴욕 증시] AI 투자·사이버 공격 불안감↑… 3대 지수 일제히 하락 마감",
+          "title": "[뉴욕 증시] 추가 긴축 우려에 3대 지수 이틀 연속 하락 마감…엔비디아 반토막",
           "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4cURtMTlqdnZCVHZIMUVJNVU3bFZ3YW1HWE1ocENJYWh3b195LXVYWVhDd2QyVi1IYmFEanEwWTlKWXk3UmdBMFk5WGhoMFVmWWt3OHRUMVdCWGVhdEQ5ZkxBV09XaGVfeXI1QTRQMGNmdw?oc=5",
-          "published": "2026-12-15T10:18+09:00",
-          "count": 7
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0cW5HT2lpLVo4NTQ1RHlLbjAxbzBndmtCcnR1WVdBZVRZZnk5OVhkS1UyU2hLM2hnZC1pcGJpdXNPRVcyd3FPZHJxTVRjZzJKQWp2cHJyYXUxMWRaVWNZQi0xN1NXaERWUW5mRDNCYW9FZw?oc=5",
+          "published": "2026-12-16T09:58+09:00",
+          "count": 8
         },
         {
-          "title": "[미장 브리핑] 뉴욕증시, 다우존스 하락... S&P 500 약세",
-          "source": "센머니",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUeHdjcTB6ZXpSSDVacndFTkhvWTJyWHIzamFoVkRCTlpQTW9MSUJCSlFJUVBlMVBkbzEtWktsTGl0V25NSTJOWlpTbVFpa1hLUUx4aWt0a3BKWDZza1JIMGVwVk96b29tenRyNA?oc=5",
-          "published": "2026-12-15T09:10+09:00",
-          "count": 7
+          "title": "다우·나스닥 지수, 올해 상승분 다 토해냈다…연말 증시 급랭",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CSE9YOGZJeGN4X0NtMFVtWnpyRHhReHlldjVYaDVZemtTVVp3bW9rY0gyY01EaDBka2tOV1dzUGdXVzJWSDFUSGJuTGlCTG1mY2dXcUZ2a0JuTjZQQ3libNIBeEFVX3lxTE9lSWRBWjZ4cUl0WmR5UzRwMXhfc1hDMmh1Yi1wbW43VWJMUGtjXzh6QkwwRmpWcXZOT3gxc0ItWkFTS3dtU0t2R1FLRGNPWHExemtnbW90ZFVtMUF2eE1PLVF2aG9Wd2x1NmZCZUVGVVg1bExyVzRUMQ?oc=5",
+          "published": "2026-12-16T09:45+09:00",
+          "count": 6
+        },
+        {
+          "title": "美나스닥100 '데드크로스'…기술주 추가 하락 경고등",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jbGsyVXExbTlrRm5rNFN0cm51OTNpX2V3SExTbWYyd0JON2NZVmdCNzUzVW9WU0c0dW1mSURNUnNSaWRxV0pXU1ZKRDFLZ3g4ZGdlMHZBcDFBeGp0RFpRR9IBeEFVX3lxTFBZeF94cHRnV05sUlpES0lBM010SGNwR2I1LURDS1dlX3N1NFJxeXRGQW9ObjJhWEItd2NZWWZZWFk0NXZwamU3VWlqcGN4WGlTMG1maXo4MkFXbnd3R3paUTlHWnY4VENmR1A3UFJWbDBIbmtDOVc3ZA?oc=5",
+          "published": "2026-12-16T10:14+09:00",
+          "count": 3
         }
       ]
     }
