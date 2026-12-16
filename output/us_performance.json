@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T04:37+09:00",
+  "updated_at": "2026-12-16T20:47+09:00",
   "by_state": {
     "add": {
-      "days": 11,
+      "days": 12,
       "sp500_fwd20_avg_pct": null,
       "sp500_fwd60_avg_pct": null
     },
     "normal": {
       "days": 11,
-      "sp500_fwd20_avg_pct": -6.98,
+      "sp500_fwd20_avg_pct": -7.28,
       "sp500_fwd60_avg_pct": null
     }
   },
