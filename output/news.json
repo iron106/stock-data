@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-17T01:17+09:00",
+  "generated_at": "2026-12-17T11:17+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "LNG로 바꾼다는데… 2050년 탄소중립 땐 그마저 폐쇄 우려",
-          "source": "조선일보",
-          "link": "https://n.news.naver.com/mnews/article/023/0004015851",
+          "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
+          "source": "중앙일보",
+          "link": "https://n.news.naver.com/mnews/article/025/0003573021",
           "published": null,
-          "count": 54
+          "count": 125
         },
         {
-          "title": "저축은행의 주식 보유한도 2배로 늘린다…레버리지 ETF는 예외",
-          "source": "매일경제",
-          "link": "https://n.news.naver.com/mnews/article/009/0005778505",
+          "title": "오늘부터 대한항공·아시아나 하나로…6년 만에 통합",
+          "source": "MBN",
+          "link": "https://n.news.naver.com/mnews/article/057/0001983019",
           "published": null,
-          "count": 31
+          "count": 117
         },
         {
-          "title": "“서울 20억 집 10년 살다 팔 때까지 낸 세금, 해외 도시 절반도 안 돼”",
-          "source": "한겨레",
-          "link": "https://n.news.naver.com/mnews/article/028/0002837153",
+          "title": "삼성전자, 美 텍사스 투자 1330억달러로 확대…공장 3곳 추가",
+          "source": "파이낸셜뉴스",
+          "link": "https://n.news.naver.com/mnews/article/014/0005620484",
           "published": null,
-          "count": 26
+          "count": 58
         },
         {
-          "title": "이억원 \"생산적·포용금융 강화…내년 정책에 현장 목소리 반영\"",
-          "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005857417",
+          "title": "작년보다 승진인사 늘린 현대차그룹, 기술·품질 챙기고 경영 안정",
+          "source": "파이낸셜뉴스",
+          "link": "https://n.news.naver.com/mnews/article/014/0005620672",
           "published": null,
-          "count": 13
+          "count": 27
         },
         {
-          "title": "\"12조원 GPU 인프라 계약…네이버 재무 부담 제한적\"",
-          "source": "매일경제",
-          "link": "https://n.news.naver.com/mnews/article/009/0005778856",
+          "title": "러트닉 만난 김정관, 15% 관세 유지 강조…대미투자 후속 협의",
+          "source": "서울경제",
+          "link": "https://n.news.naver.com/mnews/article/011/0004693739",
           "published": null,
-          "count": 12
+          "count": 16
         }
       ]
     },
@@ -45,24 +45,24 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+          "title": "[1216마감체크] 코스피, 장중 2%대 하락 딛고 5000선 회복... 코스닥은 하락",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZEd6TllPZExTV0w2bnd0c2lRbjQzZnRfSEpQd2VPUHBvWE56ZkQ5bG9ldGtKQUFCRFBxdU9rS2RaRGlNS1AwQjZ2N29HZlE2NDlBR0c0dV80bU1xbVNONEhaZ21uUzdfZUpSUEVwaHpTRkhhVHc?oc=5",
+          "published": "2026-12-16T17:08+09:00",
+          "count": 10
+        },
+        {
+          "title": "코스피, 4800대 추락 딛고 5000선 탈환…삼성전자·SK하이닉스 반등 견인",
+          "source": "https://www.ppss.kr/",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wa2UtV1pUMmkxWnAxTlJ0R2NtUWRXY2doaVROdmJWWHNKVVduUUxKX3pfSFVQb1JkT0xSWUYwemRDelBpTEV3dk11RENsWHkwNlh5QkFaTklIbWZMOG5jWWxPNzg?oc=5",
+          "published": "2026-12-16T22:25+09:00",
+          "count": 5
+        },
+        {
+          "title": "[개장시황] 반도체지수 급등에…코스피 5100선 회복",
           "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
-          "published": "2026-12-16T21:16+09:00",
-          "count": 13
-        },
-        {
-          "title": "코스피 2%대 하락 출발...장중 5천선 무너져",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBueXptWk5DblFPQllHVFVFLWNrVkJBSjktZy1ZREsySXMtTnl3UzVWS29lOHgwQU1QUmJlOWNUWHJTZlc5aWtreWFkd29GeTVyYlVwTUZkNFBMZE5GdFE?oc=5",
-          "published": "2026-12-16T09:54+09:00",
-          "count": 8
-        },
-        {
-          "title": "[증시in&put] 코스피, 미중 반도체 협력 소식에 반등···5030선 마감",
-          "source": "현대경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUlFEWXI1YzhKRXFlM0NNbmdGYUdqYUxwQVNILXk1YjFMc2NxUEpwMTFwbktxVlNZRlpLVF83M1NkVWY2RkNjeTBVVmluVldPQ2QyWFBJVzVOaUVMRjJnbFRCOHBsNjNH0gFrQVVfeXFMTTY3Sndsem5tTlhRX19pQlJ2Und3OEdleUZlVmJpaVpRWGt5SmNfaXdOcU4weDZsRGRucU83VVFqaGdYNmV4RmFJcS1ZSGlRWno3ZmJBcTI5d2cxUDE1ZnJCMkhNcldwV0loZnM?oc=5",
-          "published": "2026-12-16T16:54+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSWGQ1WXQ2Z2FaUWtYVXRKellYSzdQVFhaOFZCMU5EbHhORVRfTEkyd3UzYWFoaGRha3Z3N2w4SWFwVGZJOUx0SUZTS0JQVDY3dTBJMUR6a3hkWENlR2FQNGhwakVFa0Zw?oc=5",
+          "published": "2026-12-17T10:01+09:00",
           "count": 4
         }
       ]
@@ -71,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시 3대 지수 주간 하락…다우 3.48%↓",
-          "source": "베타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wVmo5dkxSSHBGZW1sUkotc1NSMUlYLWROb2ZHQ3ZOcE9NRXg2QnlWTkdWb21QUEpSbEZmQUNQSmlGMXlEVW1RYVlWNG83dFJ2Q0dMNzVQSzU1ZnNUN3pfd3lmcU8?oc=5",
-          "published": "2026-12-16T20:30+09:00",
-          "count": 8
+          "title": "뉴욕증시, AI 반도체주 급반등에 일제히 상승…나스닥 1.48%↑",
+          "source": "미디어파인",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZZmVIXzV4eXY2dHFQcGdKcnUxXzZzaWpINlJ6RW1SaFZ5Rnlac2Rhb3ZWbGVQY2F5aUNYeHRxRUtua2NjcW9ucGxLbmVxdnZSSV8xWkxIcWVVZnVRRDNqQzU3YUg0a0hFOVlaR3pB?oc=5",
+          "published": "2026-12-17T10:38+09:00",
+          "count": 42
         },
         {
-          "title": "[뉴욕증시] 추가 긴축·AI 투자 우려에 3대지수 일제히 하락",
-          "source": "비즈트리뷴",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUWRSMnpzaEN5V1d6Z01ScktNOU5LMnAtMWdpSEtHc29OcjVEWi1sVWtxX3BjTFFRRVN6UlF2QzdfSFROMTNPQzdhTDU3OFdOZHkzS1VDNkh1bUtZMnl0QlZpVVo2eHBDbkZXZGE3MTg?oc=5",
-          "published": "2026-12-16T11:10+09:00",
-          "count": 8
-        },
-        {
-          "title": "다우·나스닥 지수, 올해 상승분 다 토해냈다…연말 증시 급랭",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CSE9YOGZJeGN4X0NtMFVtWnpyRHhReHlldjVYaDVZemtTVVp3bW9rY0gyY01EaDBka2tOV1dzUGdXVzJWSDFUSGJuTGlCTG1mY2dXcUZ2a0JuTjZQQ3libNIBeEFVX3lxTE9lSWRBWjZ4cUl0WmR5UzRwMXhfc1hDMmh1Yi1wbW43VWJMUGtjXzh6QkwwRmpWcXZOT3gxc0ItWkFTS3dtU0t2R1FLRGNPWHExemtnbW90ZFVtMUF2eE1PLVF2aG9Wd2x1NmZCZUVGVVg1bExyVzRUMQ?oc=5",
-          "published": "2026-12-16T09:45+09:00",
+          "title": "[미장 브리핑] 뉴욕증시, 다우 강보합... S&P 500·나스닥 반도체 강세",
+          "source": "센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zLW0tY21FdUJ6QktUTmNOZE5VR2RtZkJaQXhMSmJxak1DeVR0QUE4U0Y5TGM3a21zbWNyRHpWaElkeU92TkYtZDZMREhpWkctZUp6STUwQkczUFExcjdodFR2UVNRemRaWjdubw?oc=5",
+          "published": "2026-12-17T09:10+09:00",
           "count": 6
+        },
+        {
+          "title": "나스닥 1.5% 급등…애플 85억 달러 투자에 마이크론 7.9% 치솟아",
+          "source": "nbn 시사경제",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lWGg1RlczblVockkxT0d1YXFod1Q2ZTVIQ2UwSDBIdmgyWF9RZ0xJeE5tM0FhVElZa18xd3dqVzZKOUppMzZjYUtkNm94U0lDUXA0aXpJTkM3MUxKTDZud05xT0Z2V1dVUnc?oc=5",
+          "published": "2026-12-17T09:20+09:00",
+          "count": 5
         }
       ]
     }
