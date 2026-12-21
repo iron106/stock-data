@@ -1,47 +1,75 @@
 {
-  "generated_at": "2026-12-21T10:11+09:00",
+  "generated_at": "2026-12-21T22:28+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "4년째 '5원' 전기요금 연료비 조정단가 현실화 논의",
-          "source": "연합뉴스",
-          "link": "https://n.news.naver.com/mnews/article/001/0016509330",
+          "title": "취약계층에 ‘월 50만원 신용카드’ 발급 추진...금융사기·질병 대비 무료 보험도",
+          "source": "조선일보",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016606",
           "published": null,
-          "count": 43
+          "count": 44
         },
         {
-          "title": "하나證 \"현대모비스, 1.6조 부담에도 램프 매각 추진\"…목표가 55만원",
-          "source": "뉴스1",
-          "link": "https://n.news.naver.com/mnews/article/421/0009355696",
+          "title": "1기 신도시 내년 정비구역 9.9만가구까지 지정…기본계획의 4.4배",
+          "source": "파이낸셜뉴스",
+          "link": "https://n.news.naver.com/mnews/article/014/0005622327",
           "published": null,
-          "count": 15
+          "count": 34
         },
         {
-          "title": "“노후자금 4억, 불리려고 투자했다간”…연금박사가 경고한 은퇴자산 관리법 [잘살아보세]",
-          "source": "세계일보",
-          "link": "https://n.news.naver.com/mnews/article/022/0004184536",
+          "title": "동천안 일반산단, 충남경제자유구역 지정…2029년 준공 목표",
+          "source": "뉴시스",
+          "link": "https://n.news.naver.com/mnews/article/003/0014397368",
           "published": null,
-          "count": 10
+          "count": 32
+        },
+        {
+          "title": "코스피, 美 증시 강세에 1% 가까이 상승…외인 매도세는 지속",
+          "source": "뉴시스",
+          "link": "https://n.news.naver.com/mnews/article/003/0014395713",
+          "published": null,
+          "count": 28
+        },
+        {
+          "title": "이찬진 “금감원 지방이전은 기존입장”",
+          "source": "서울경제",
+          "link": "https://n.news.naver.com/mnews/article/011/0004695089",
+          "published": null,
+          "count": 18
         }
       ]
     },
     {
       "title": "국내 증시",
-      "items": []
+      "items": [
+        {
+          "title": "코스피, 반도체·자동차주 강세에 2.72% 상승…5,290선 회복",
+          "source": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZnVyUFppMWdEb0VsUkZCWkdFeFIzX0RUdGt0YWZ4bGpEaFpIMzZzcmx4QVluamtHc0EyRzk0RkMyLTJpVHZ0UE9mb0dJQk1mTUhrdVNfdDA4eTJRcWtqTmxOa0k4a2hVeFdNcHZwdVLSAXRBVV95cUxOalBGOThQOTVCLVJHdnVBQWFodmk5ZWJ2ejZ2ekFlQ0hsU1VvdXlNdjdIbDdhcF96YUxOb1d1NjFaOEJDRmFLbzhXOXZoQVdlc3ZaWVlLcUNZa1VSeXVTaXcwbk9ISzItTFU1MHljeXBka2syQw?oc=5",
+          "published": "2026-12-21T16:49+09:00",
+          "count": 9
+        },
+        {
+          "title": "코스피 2.7% 급등…기관 1.3조원 순매수",
+          "source": "코리아리포트",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCQVF4Z1EtQW5uZTZfVWNsa2hpY0x1akozTFVnMTk1X1dYLW93SElKdklISHNBb1Y0RGRVeVg4cVhpc3hyZXE3WjktaERkQ3NlT3RxWUxJVzBsblZoQ3J4V1lLNkFYWllFdVFFdjRmdFA?oc=5",
+          "published": "2026-12-21T19:27+09:00",
+          "count": 8
+        },
+        {
+          "title": "[마감시황] 코스피 5290.34…현대차 15.23% 급등",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuR191azZHaXVKeXlGYWlDZmU4b2hMLU9INTZfbmNzdTJmYkhFb0k0Rk5HVnZubHFhenl5cFdfMnZ6MWU5cFNiVHRiOGQtMWVwSFlxcWI0X0twVTI0dlFXUFlQcG5GYmhz?oc=5",
+          "published": "2026-12-21T21:26+09:00",
+          "count": 5
+        }
+      ]
     },
     {
       "title": "미국 증시",
-      "items": [
-        {
-          "title": "주간경제일정, 미국 11월 PCE 물가·3분기 GDP 확정치 발표…앤트로픽 나스닥100 편입",
-          "source": "이코노미블록",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lTFRiNW83WFRSWDljUGFVeHhjUDRnVEx0MHV0MzdzRVFpOVhQaTlHV0M5VDJzRkdPWTdFX2EzWHU3R1dEQkRWZXlZZ0VPSGR5?oc=5",
-          "published": "2026-12-21T10:04+09:00",
-          "count": 4
-        }
-      ]
+      "items": []
     }
   ]
 }
