@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T14:31+09:00",
+  "updated_at": "2026-12-21T14:50+09:00",
   "by_state": {
     "add": {
       "days": 13,
-      "sp500_fwd20_avg_pct": -3.36,
+      "sp500_fwd20_avg_pct": -1.66,
       "sp500_fwd60_avg_pct": null
     },
     "normal": {
-      "days": 12,
+      "days": 13,
       "sp500_fwd20_avg_pct": -7.2,
       "sp500_fwd60_avg_pct": null
     }
@@ -81,6 +81,11 @@
       },
       {
         "week": "2026-12-14",
+        "status": "보유 중 (다음 주 첫 거래일에 채점)",
+        "picks": 0
+      },
+      {
+        "week": "2026-12-21",
         "status": "보유 중 (다음 주 첫 거래일에 채점)",
         "picks": 0
       }
