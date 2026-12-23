@@ -1,36 +1,43 @@
 {
-  "generated_at": "2026-12-23T11:11+09:00",
+  "generated_at": "2026-12-23T21:38+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "2차 공공기관 이전 확정...한국은행 세종으로 배치",
-          "source": "YTN",
-          "link": "https://n.news.naver.com/mnews/article/052/0002450793",
+          "title": "174개 이전기관 시도별 세부계획[2차 공공기관 지방이전]",
+          "source": "강원도민일보",
+          "link": "https://n.news.naver.com/mnews/article/654/0000218749",
           "published": null,
-          "count": 84
+          "count": 49
         },
         {
-          "title": "내년 4월 산업용 지역요금제…“실효성 의문”",
-          "source": "KBS",
-          "link": "https://n.news.naver.com/mnews/article/056/0012318708",
+          "title": "의료용 대마 규제 풀린다…경북 헴프특구 사업화 탄력",
+          "source": "중앙일보",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574758",
           "published": null,
-          "count": 71
+          "count": 31
         },
         {
-          "title": "뉴욕증시, 美 반도체 수출 규제에 일제히 하락 마감",
-          "source": "조선비즈",
-          "link": "https://n.news.naver.com/mnews/article/366/0001213441",
+          "title": "일본, 한국 다시 앞섰다…\"작년 1인당 GDP 6달러 차 역전\"",
+          "source": "파이낸셜뉴스",
+          "link": "https://n.news.naver.com/mnews/article/014/0005623400",
           "published": null,
-          "count": 24
+          "count": 30
         },
         {
-          "title": "최종현학술원 \"메모리 반도체, 고객과 공동설계로 HBM 한계 넘어야\"",
-          "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005859980",
+          "title": "\"그 비싼 패딩 꼭 사야겠니?\"…가장 싼 제품이 보온성 1위, 어디?",
+          "source": "아이뉴스24",
+          "link": "https://n.news.naver.com/mnews/article/031/0001086759",
           "published": null,
-          "count": 10
+          "count": 27
+        },
+        {
+          "title": "하나금융, '미래·생산적금융·시너지' 3총괄 체제…포용금융·AX 조직 강화",
+          "source": "뉴스1",
+          "link": "https://n.news.naver.com/mnews/article/421/0009362578",
+          "published": null,
+          "count": 16
         }
       ]
     },
@@ -38,24 +45,24 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "코스피, 美 반도체 수출규제 충격에 2.21% 급락…외국인 1조원대 매도",
-          "source": "프리진경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VaEQydTl4OEZaendyOVlVUTIzNnloZ3kzZzhxeThLR2pYb25VQmg1UnZiXzdMYmRmVjI2WldQMXdQM2NPQzhCb0lYSng4UG1rTVJEOXU4d1FGNGZmS3hLd3dieGxHaUxNT3k3Tw?oc=5",
-          "published": "2026-12-22T18:31+09:00",
-          "count": 10
+          "title": "코스피 1% 반등 5200선 회복…기관 1조 육박 순매수 [투자360]",
+          "source": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zdVl3dEk1M2NzUzFBU0Y1TVMzNmUzblBTdVFkcjA2MXgyWG1pT3dFOF9GMGVPODNYb25vZndJbWhuWDBfZ0FWSDJtcmxiRFBwUGVMWWdn?oc=5",
+          "published": "2026-12-23T16:39+09:00",
+          "count": 8
         },
         {
-          "title": "[개장시황] 엔비디아 급락 딛고…코스피 5200선 회복",
-          "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQkZZaW5RTjRmTlZWQW9DMl8tRUVTZU5Vc0l0WDdpb1FEV2JHMW1ibklUblZoSjJlbGpyRlk4NVVpbGJ6UktvTi1Tc3ZBVGtfSDZ5R0VGX2ZnUkpnajdVNUlIMjk4cFNj?oc=5",
-          "published": "2026-12-23T09:57+09:00",
-          "count": 4
+          "title": "[마감시황] 코스피, 기관 매수에 0.97% 상승...코스닥은 하락",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iRlJybmJIaWhrOFRnVVBuamIycG1WWG5XeXFENjNyLUFGWWE4bEdoZmwxWmVoT0ItOGowUHB4MEk0OUJoLVVMbm4xZkZxLTVHWW5zazFnRlpWa3kxSUwxWlB6X0JrelozXzNQNV94VTdvQQ?oc=5",
+          "published": "2026-12-23T16:29+09:00",
+          "count": 5
         },
         {
-          "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복",
-          "source": "뉴스토마토",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
-          "published": "2026-12-23T09:52+09:00",
+          "title": "코스피, 美반도체 충격에도 0.97% 올라...외국인, 14거래일 만에 ‘사자’",
+          "source": "딜라이트닷넷",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTNlY4SGQ0Z2VhOEVwajhqZ0tBMFc5UWlTdE5uTkxHYWhpNGNvS1lsRU01TWtRbVQyRGhHc3FoZlROMjR0R3d4Q1Bubk9nOEpTd0pWMTZJbEN5NEhqaXpKWUZRMWNyT25od09OcXBn?oc=5",
+          "published": "2026-12-23T17:17+09:00",
           "count": 4
         }
       ]
@@ -64,25 +71,25 @@
       "title": "미국 증시",
       "items": [
         {
+          "title": "뉴욕증시, 5거래일 만에 하락…반도체주 급락에 나스닥 1.08%↓",
+          "source": "우리경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IUElyLUVpUk5lQkJGTUZyRk8tNnR1ZFAzeHp5c1NQWVd2bU01UTdGVU1hRldVUmV4dk5mc2duWDRHVHAzdUtiUVgyUVp3Q18wbnEzMFJ0NVE?oc=5",
+          "published": "2026-12-23T11:43+09:00",
+          "count": 24
+        },
+        {
           "title": "[뉴욕증시포커스] 美 대중 반도체 수출 규제 강화에 일제히 하락…나스닥 1.08%↓",
           "source": "굿모닝경제",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuX0JaMWEwa00wUkJWZGNNQzBEZUtodHBLWmFnYmhqRTRncTN1RzF1bUlZUmktUkZJQ3czdkxLUUZQaVlMTnlocUw2V2ZESUdjUDdNYkw1TlV4Yk9lWU5hZHo4LWQzSGsyRll6OQ?oc=5",
           "published": "2026-12-23T10:38+09:00",
-          "count": 21
+          "count": 14
         },
         {
           "title": "[모닝 경제 브리핑] 美 증시, 엔비디아 신용등급 강등에 반도체 지수 -4.57% 급락…나스닥 -1.08%",
           "source": "프리진경제",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3bzBEZDlFeVpqVkp1cm5pOGcyVUcyYW1PVEVYbUlsR0lvVUVNQ0ViV05aRC1JLS1aQ1Bsam8zQVpFVWtpUFU1RjRVVjhFTnRtdGZkNFhlNUt3OFR1YXd5dTFlcnozV0tfT3NEag?oc=5",
           "published": "2026-12-23T08:56+09:00",
-          "count": 9
-        },
-        {
-          "title": "반도체통제법 등에 뉴욕증시 하락…나스닥 1%↓",
-          "source": "중소기업신문",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0TUVQR0xrbmgwVmdGMVUyUWdlRmJ5UVluZmc4dE1oVGJVaEhFQnJWd1RjdVB4Q0VGQzNacFNjNnk2eXUyb1FrVHpRX185NXNOeVFKWi1tRkdDbC1veGc5RnctVVZKODRlT3JIQ0xB?oc=5",
-          "published": "2026-12-23T08:07+09:00",
-          "count": 7
+          "count": 8
         }
       ]
     }
