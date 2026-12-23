@@ -1,43 +1,36 @@
 {
-  "generated_at": "2026-12-22T21:56+09:00",
+  "generated_at": "2026-12-23T11:11+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "100만원 빌려 월 1만원 갚으면 은행대출 연계…李대통령은 \"부족하다\"",
-          "source": "머니투데이",
-          "link": "https://n.news.naver.com/mnews/article/008/0005458913",
+          "title": "2차 공공기관 이전 확정...한국은행 세종으로 배치",
+          "source": "YTN",
+          "link": "https://n.news.naver.com/mnews/article/052/0002450793",
           "published": null,
-          "count": 42
+          "count": 84
         },
         {
-          "title": "LG디스플레이, CES서 세계 최대 97인치 OLED 패널 공개...화면 밝기 140% 개선",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005622817",
+          "title": "내년 4월 산업용 지역요금제…“실효성 의문”",
+          "source": "KBS",
+          "link": "https://n.news.naver.com/mnews/article/056/0012318708",
           "published": null,
-          "count": 29
+          "count": 71
         },
         {
-          "title": "CJ대한통운 \"2029년까지 연평균 10∼15% 성장 목표\"",
-          "source": "연합뉴스",
-          "link": "https://n.news.naver.com/mnews/article/001/0016514196",
+          "title": "뉴욕증시, 美 반도체 수출 규제에 일제히 하락 마감",
+          "source": "조선비즈",
+          "link": "https://n.news.naver.com/mnews/article/366/0001213441",
           "published": null,
           "count": 24
         },
         {
-          "title": "셀트리온, 4중 작용 비만약 내달 美 FDA에 임상 신청",
-          "source": "한국경제",
-          "link": "https://n.news.naver.com/mnews/article/015/0005368693",
+          "title": "최종현학술원 \"메모리 반도체, 고객과 공동설계로 HBM 한계 넘어야\"",
+          "source": "아시아경제",
+          "link": "https://n.news.naver.com/mnews/article/277/0005859980",
           "published": null,
-          "count": 24
-        },
-        {
-          "title": "결국 ‘매치법’ 미 의회 통과…中 추격 늦춰도 한국 반도체엔 ‘경고등’",
-          "source": "중앙일보",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574438",
-          "published": null,
-          "count": 17
+          "count": 10
         }
       ]
     },
@@ -45,25 +38,25 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[증시분석] 미국 반도체 규제 충격에 코스피 2.21% 급락…한국 반도체 위기인가 기회인가",
-          "source": "강릉뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fODhZd2ZIbklkWmFxeVFWMlFicXBId2JLSWR1MkVzWUIwUmkydkJTeExYVlBzTU14Q1liRnh3d3BuVk1mY0dCUVd0SlZUWGx4dGI3RHNYbFMzUXVlZVdZVFNRQUVkWFlsWXhRU3JmYw?oc=5",
-          "published": "2026-12-22T18:03+09:00",
-          "count": 8
+          "title": "코스피, 美 반도체 수출규제 충격에 2.21% 급락…외국인 1조원대 매도",
+          "source": "프리진경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VaEQydTl4OEZaendyOVlVUTIzNnloZ3kzZzhxeThLR2pYb25VQmg1UnZiXzdMYmRmVjI2WldQMXdQM2NPQzhCb0lYSng4UG1rTVJEOXU4d1FGNGZmS3hLd3dieGxHaUxNT3k3Tw?oc=5",
+          "published": "2026-12-22T18:31+09:00",
+          "count": 10
         },
         {
-          "title": "美증시 훈풍에도 코스피 1%대 하락…칩 규제 충격",
-          "source": "엠에스투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WOXhkMGpPdUhZQWJGbFNaU2hjOTBuZkJJNGFtZkJsT3g0ckxUQkFlU2RyQUZGRW9CSnhiYVpELU1CSlR5cmpCZUZTamw4WjNYMFBRTEtqUGV1ZjU0QkFFS2lreUtfQkd4QU9NQ9IBcEFVX3lxTE5Xb05ZMGczQ0RtQVI5MW9VYWdicjNlUE1fcVg1b0FHTjgxTlBLT1F4ZDR1d3lhM3phbkVETzFpcldOd3FTZHN4SjRiUFYyV0JFb1duX09XajZ3bjlIcVJsVlpLXzllNmh2ZlZWY04wMFk?oc=5",
-          "published": "2026-12-22T11:01+09:00",
+          "title": "[개장시황] 엔비디아 급락 딛고…코스피 5200선 회복",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQkZZaW5RTjRmTlZWQW9DMl8tRUVTZU5Vc0l0WDdpb1FEV2JHMW1ibklUblZoSjJlbGpyRlk4NVVpbGJ6UktvTi1Tc3ZBVGtfSDZ5R0VGX2ZnUkpnajdVNUlIMjk4cFNj?oc=5",
+          "published": "2026-12-23T09:57+09:00",
           "count": 4
         },
         {
-          "title": "美 증시 올라도 힘 못받은 코스피…반도체 지수가 더 큰 영향",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44UTBqcm85VmxsZmM2RVd0aXAycmhmcU5CY3RhZ0V3NlZSbV9MalgwN2Z1S3VwU2oxTTRQdXBidzUxQThPLWN0S3hIQlFaSEU4Q01ybFVtLVl1UQ?oc=5",
-          "published": "2026-12-22T16:30+09:00",
-          "count": 3
+          "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복",
+          "source": "뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
+          "published": "2026-12-23T09:52+09:00",
+          "count": 4
         }
       ]
     },
@@ -71,25 +64,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시, 기술주 반등에 나흘 연속 상승…S&P500 0.66%↑",
-          "source": "공감신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45TjlkVXlxVVJUY19yYTRPV2tuWDZzUHdOX1pfZ2hsZmFVWTUtaXphdzB0ZEY3M1RiSWFTcjZmR082UjF2RUxsdFUxMVltanhMZDhDdzJvekZtaDFPNWtHeHFqOGt5R05Q?oc=5",
-          "published": "2026-12-22T10:50+09:00",
-          "count": 29
+          "title": "[뉴욕증시포커스] 美 대중 반도체 수출 규제 강화에 일제히 하락…나스닥 1.08%↓",
+          "source": "굿모닝경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuX0JaMWEwa00wUkJWZGNNQzBEZUtodHBLWmFnYmhqRTRncTN1RzF1bUlZUmktUkZJQ3czdkxLUUZQaVlMTnlocUw2V2ZESUdjUDdNYkw1TlV4Yk9lWU5hZHo4LWQzSGsyRll6OQ?oc=5",
+          "published": "2026-12-23T10:38+09:00",
+          "count": 21
         },
         {
-          "title": "앤트로픽, 나스닥100 편입 첫날 장중 12% 급락…’디클로드’ 반발",
-          "source": "이뉴스코리아",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lbmVsdEhBMjVZaDM2TFFwVEJxZWlObVAwQzZFdHU2TkVDdVNOSzFLZU8xMml1eEVxRVZtNzJUNjMtNmxETk1jSlJZLXFucUE?oc=5",
-          "published": "2026-12-22T20:27+09:00",
+          "title": "[모닝 경제 브리핑] 美 증시, 엔비디아 신용등급 강등에 반도체 지수 -4.57% 급락…나스닥 -1.08%",
+          "source": "프리진경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3bzBEZDlFeVpqVkp1cm5pOGcyVUcyYW1PVEVYbUlsR0lvVUVNQ0ViV05aRC1JLS1aQ1Bsam8zQVpFVWtpUFU1RjRVVjhFTnRtdGZkNFhlNUt3OFR1YXd5dTFlcnozV0tfT3NEag?oc=5",
+          "published": "2026-12-23T08:56+09:00",
           "count": 9
         },
         {
-          "title": "뉴욕증시, 3대 지수 동반 상승…알파벳·메타가 상승 주도",
-          "source": "우리경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92SVhNQlEyb1VEdHoxMVBLYmxtWkxjd3Y5RHlPSHpBbDlFa1dTQW0yQTdDMWhTN25ER0xSem1mdWVSWVpOeS1jakNlc2s5RXVROXpUem5xbzc?oc=5",
-          "published": "2026-12-22T11:10+09:00",
-          "count": 5
+          "title": "반도체통제법 등에 뉴욕증시 하락…나스닥 1%↓",
+          "source": "중소기업신문",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0TUVQR0xrbmgwVmdGMVUyUWdlRmJ5UVluZmc4dE1oVGJVaEhFQnJWd1RjdVB4Q0VGQzNacFNjNnk2eXUyb1FrVHpRX185NXNOeVFKWi1tRkdDbC1veGc5RnctVVZKODRlT3JIQ0xB?oc=5",
+          "published": "2026-12-23T08:07+09:00",
+          "count": 7
         }
       ]
     }

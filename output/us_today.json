@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T12:16+09:00",
-  "us_session_date": "2026-12-21",
+  "generated_at": "2026-12-23T11:10+09:00",
+  "us_session_date": "2026-12-22",
   "state": "normal",
   "message": "보통: 사고 싶은 종목은 기다리지 말고 분할 매수하세요 (기다리면 평균적으로 손해였습니다).",
   "reasons": [
@@ -8,16 +8,16 @@
     "국내 이번 주는 현금: 코스피가 200일 평균선 아래라 쉬는 주입니다. 갖고 있던 종목은 이번 주 첫 거래일 09:00 시가에 팝니다."
   ],
   "indicators": {
-    "vix": 17.0,
-    "vix3m": 19.89,
-    "vix_term": 0.855,
+    "vix": 17.35,
+    "vix3m": 20.13,
+    "vix_term": 0.862,
     "fear_greed": {
-      "score": 40.1,
+      "score": 44.1,
       "rating": "fear",
-      "prev_close": 38.6
+      "prev_close": 40.1
     },
-    "sp500": 7349.16,
-    "sp500_1d_pct": 0.66
+    "sp500": 7318.07,
+    "sp500_1d_pct": -0.42
   },
   "momentum_top20": [
     {
