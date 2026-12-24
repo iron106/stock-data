@@ -1,29 +1,36 @@
 {
-  "generated_at": "2026-12-24T11:28+09:00",
+  "generated_at": "2026-12-24T21:45+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "NH농협금융 차기 회장 이세훈 금감원 수석부원장 내정",
-          "source": "아이뉴스24",
-          "link": "https://n.news.naver.com/mnews/article/031/0001086795",
+          "title": "‘최대 실적’ 강태영 NH농협은행장 연임 성공…역대 두 번째",
+          "source": "디지털타임스",
+          "link": "https://n.news.naver.com/mnews/article/029/0003066159",
           "published": null,
-          "count": 44
+          "count": 65
         },
         {
-          "title": "대원제약, 위식도역류질환 치료제 허가 신청…펠루비 후 새 도전",
-          "source": "뉴스1",
-          "link": "https://n.news.naver.com/mnews/article/421/0009363216",
+          "title": "은행연합회도 뚫렸다…대출모집인 5만9000명 개인정보 유출",
+          "source": "매일경제",
+          "link": "https://n.news.naver.com/mnews/article/009/0005782251",
           "published": null,
-          "count": 15
+          "count": 48
         },
         {
-          "title": "3분기 건설계약 77.1조원, 28% 증가…반도체·주택이 견인",
-          "source": "파이낸셜뉴스",
-          "link": "https://n.news.naver.com/mnews/article/014/0005624057",
+          "title": "DL이앤씨, 안전·플랜트 강화…임원인사 단행",
+          "source": "비즈워치",
+          "link": "https://n.news.naver.com/mnews/article/648/0000053777",
           "published": null,
-          "count": 13
+          "count": 47
+        },
+        {
+          "title": "한국신용카드결제 해킹으로 고객 카드번호 유출‥병원도 피해",
+          "source": "MBC",
+          "link": "https://n.news.naver.com/mnews/article/214/0001544064",
+          "published": null,
+          "count": 14
         }
       ]
     },
@@ -31,24 +38,24 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "외국인 14거래일 만에 순매수…코스피 5223선 회복",
-          "source": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LZXd2OWszWXB4SHR2SmZvdFFFOXk0bE1zSGlWWjEwUG4yRnU1dDFpS1MyM0JFZmp6QTNnLW9tbGpIUTNmdmdGQWJkVllQQTl2WTd3NzFwRFc2SUVRdzRqVkJEazg1eTJQMHow?oc=5",
-          "published": "2026-12-23T23:46+09:00",
-          "count": 6
+          "title": "코스피, 미·중 무역휴전 연장에 소폭 상승",
+          "source": "데일리굿뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJenUyQ2pJblB0TFcwc2V2OU1VVGNYeDFRbU5Vc08yYURfby1VMEZMQ3E1azVPdWRYazE1bkY3a2NiX1F4WW9lQ3oyelBPdFRWS2RULVl0eTd5anBJVFlSbmFDZ0cxcHJaTWN1Z9IBcEFVX3lxTE8wbzZ0RFlpYUtZQUFRMmVpaXNsVHZTODkzbkF5TmwtSURnbVotZGo3S2E4Z0tnU2thNG9NVEthYTVHNmptNnQtZzhucU82TkI0WjNzSl9oaExaY2xVekxjVl9OcFNveDhuUW1qVGtPNlI?oc=5",
+          "published": "2026-12-24T17:36+09:00",
+          "count": 9
         },
         {
-          "title": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZEhYWTE3Rno0M0JkY19zNGNmWnpkaUtUTVhtaHN0X2didUJtNTk2M0cxYWNDa1Bwd2ZlNWFBS3ZXSHRUeGZPblliUWZfc2hGRmc?oc=5",
-          "published": "2026-12-24T09:47+09:00",
-          "count": 4
+          "title": "[마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaF8zTUJUdURWX08tMk5wV0JOcDFwamZIUUd3Y083VnR3NXdXZmZRcElOc0tfd0xWTTE1VUo0cXQ1R3FidjNTbzl2VERDLVBRcGdhOEV2NGJxbjRsa1FoRG1uOGdXNERW?oc=5",
+          "published": "2026-12-24T19:25+09:00",
+          "count": 8
         },
         {
-          "title": "[마켓펄스] 美 반도체 훈풍에 코스피 1%대 상승 출발",
-          "source": "투데이신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52U0VZUFNlNFk4Qy1IVmxHcU80ZUxiZS1SUzZVSm9jYjFpMmE4NnVFSjMzYVRBVmF3TnU2NndTcnhzUkpsUm9rVG9oT0dYTTByeUJCbTlTM0NtQzZ3OVNTNmJqVF9WaEJhWFhj0gFvQVVfeXFMTjlSYnpQWHJUZEg3Z3NrRU1hampPTzl3ZHlPV25DUHVqN0VhYmxLU0ZUQ2lMa0xxWXpXQjByWFBVcGljU1dOcUpOcTlmWnNtOFhacmJGb2lnUUx4cU0tWC1faTlrVXk5Z2s5RzBObzc0?oc=5",
-          "published": "2026-12-24T09:38+09:00",
+          "title": "[증시분석] 코스피 5,246선 상승, 기관 1.5조원 매수…산타랠리 이어질까",
+          "source": "강릉뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qM2Z2eVRwdGpJdjNDbWVxR1doWmFMQWFOdGsxbE10cjhwQjV6VVZXSXVXdWJUSFViXzM3YVF5M3gxeDN5OGJqUWV4UFNjdVZhUzhWX3IxUU55QTc1aDBxeWgyMGxST0VqRGtDMTNCZw?oc=5",
+          "published": "2026-12-24T16:49+09:00",
           "count": 4
         }
       ]
@@ -57,25 +64,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시, AI·반도체주 반등에 일제히 상승…나스닥 1.14%↑",
-          "source": "더퍼블릭",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ERFNyTlhVN0twWTFkQTVKRVVjMnBieFAyMHBiNndHRzRndl9UWGVtT1lLbnVVOTdNNWdiU0V5UVZjeFg5TnJVa1lDV3dlcHJjb09aYms1blY4NWRYRFhEaG5lTDZpakFZdklN0gFvQVVfeXFMUG5rVWVELUVWZFJ4TXV6YjRQd3lHQzNIa1NUSW5UQ1RpOEdHVFd6N3A5V1FyYjUzQ3c5bFVyWkdTZ0ZzVFg5WWsxM1ZLLWF3S0RBWWV0QVJlMzdKLXUzTDBwY1hDREQxbmstUWNVTHFv?oc=5",
-          "published": "2026-12-24T09:42+09:00",
-          "count": 18
+          "title": "뉴욕증시, 미·중 무역휴전 연장에 반등 성공···나스닥 1.14%↑",
+          "source": "투데이코리아",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zUWJhUi1FZHZsdEhPemJxbDluTHJMaFNuR0RfS3JXVEdsQjFaY3UxZG8xYUs5TERiX1ZjRGI4d3RBSTk4N0s4X04zSHM4b1FUYndWY3YyOEVMb3ozdG9jU3BhbHhSVzNHY0tHeEUxV2U?oc=5",
+          "published": "2026-12-24T11:34+09:00",
+          "count": 19
         },
         {
-          "title": "뉴욕증시, 반도체 강세에 하루만에 반등…나스닥 2만 5000선 회복",
-          "source": "우리경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BQlhPRzM5RXJnVk9mS09nTE51UDNtU1RNNEV6bU1mbEVCXzVYcDBaMTQyZUlVZ0JveGNxSUp6NE9VTmZFMHRuRGNiQXo0SkNxRlNzbnFJc1c?oc=5",
-          "published": "2026-12-24T08:58+09:00",
-          "count": 7
+          "title": "다우 5만선 회복·나스닥 2만5,000선 돌파…반도체주 반등",
+          "source": "KNEWSLA",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16ZDlQTFpqTUpac2Q5VVdheU1xTnB3LWhQdWk0Z2o2c3FkcEpGc3VUM1U4N0FRNUhCNV9hUGx0UEF2Y2RqYXNxQlVIR1BCS0R2RUxJRUlCSFo?oc=5",
+          "published": "2026-12-24T11:53+09:00",
+          "count": 10
         },
         {
-          "title": "[뉴욕증시포커스] 美·中 무역 휴전 6개월 연장에 일제히 반등…나스닥 1.14%↑",
-          "source": "굿모닝경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NQ1EzZGl6MGRyZ3BueDZ5V0ZJWFVEcklGamduX2c5bTBIMUVnaW51Ym5RcktmMnRoa2Z0X2lSMEs2elh6aUJWQTVSZ0wzam5uOTFoMU1fSzRHRS1xaFpRXzNkSWN5VUVoZ1VxeA?oc=5",
-          "published": "2026-12-24T08:46+09:00",
-          "count": 5
+          "title": "뉴욕증시, AI주 반등에 나스닥 1.92%",
+          "source": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SW15eVhpUHo3OEhNcEhXOFFJMWhMUUVBcGFKNGVZLWdHRVprQllnTlhaS3FwT3JEajhKSFVEekFtTGpVZjZtZHdNNFlqUDhWT3dXSjdNTTNhS1FLZVprcW5vaUJjak9M?oc=5",
+          "published": "2026-12-24T15:03+09:00",
+          "count": 9
         }
       ]
     }
