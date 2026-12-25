@@ -1,29 +1,43 @@
 {
-  "generated_at": "2026-12-25T11:27+09:00",
+  "generated_at": "2026-12-25T21:33+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "AI 생태계 키운다…하이닉스, 13조 출자",
-          "source": "한국경제",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369535",
+          "title": "한은 '전면전' 선언…李 \"독립성, 소재지가 결정 안해\"",
+          "source": "한국경제TV",
+          "link": "https://n.news.naver.com/mnews/article/215/0001277447",
           "published": null,
-          "count": 54
+          "count": 62
         },
         {
-          "title": "밤 10시 직원 전원 소집…이해욱 DL 회장, 25일 만에 사과",
-          "source": "한국경제",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369485",
+          "title": "갑질 논란 이해욱 DL그룹 회장, 이사회서 사과…조치 수용키로",
+          "source": "연합뉴스",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519486",
           "published": null,
           "count": 53
         },
         {
-          "title": "서울 아파트값 4주 연속 하락…전셋값은 98주째 상승",
-          "source": "동아일보",
-          "link": "https://n.news.naver.com/mnews/article/020/0003772321",
+          "title": "금융노조 \"금융권 지방이전 철회해야...백지화까지 총력투쟁\"",
+          "source": "YTN",
+          "link": "https://n.news.naver.com/mnews/article/052/0002451427",
           "published": null,
-          "count": 39
+          "count": 35
+        },
+        {
+          "title": "AI 호재 반짝…美 긴축 우려에 비트코인 주춤[코인뉴스]",
+          "source": "데일리안",
+          "link": "https://n.news.naver.com/mnews/article/119/0003170216",
+          "published": null,
+          "count": 23
+        },
+        {
+          "title": "왜 유독 30대일까?…부동산 보유가구 비중 56.7%→44.5% ‘뚝’",
+          "source": "헤럴드경제",
+          "link": "https://n.news.naver.com/mnews/article/016/0002741659",
+          "published": null,
+          "count": 19
         }
       ]
     },
@@ -31,25 +45,11 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "[증시 마감] 코스피 0.44% 올라 5,246.43 마감… 현대모비스·현대차 강세",
-          "source": "CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45LUhyZ3ZtYnluaTBRQU9sMmp5alkxdHhPV25aeS1ueVpRNzNuMVAxSDlZQUYzZXR5SExqeHIxVlUtbk1nNVRmTXE0c3pLXzlMQjQ5X2x1UUVUZVFpd2tNSmhvZw?oc=5",
-          "published": "2026-12-25T04:32+09:00",
-          "count": 5
-        },
-        {
-          "title": "[‘클릭’ 증시] 크리스마스이브 차분한 마감...코스피 소폭 상승",
-          "source": "공공뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kQnZMR3hFckpUSjl6UUdqcWpLLWljbkV5c0w5UmQ4SjFVeG1ta0N5blh4X2lFemtfTXNxUDIzLUdwS3FoN0VQcjc0dlBmdkJEelhQd0QtTHlQeGgxQ0x4T3BPUVZRWV9ITXlF0gFuQVVfeXFMTmN4Qks2UVlwbWxIbVF1VlN3bnd3ZW9XdTBPcmlyanJYSU9wWmN3Qi1KTXlfSWxTNzJ2eVJRdmE2QWdoRkp6Q3Rqd0ROZ1d2bVBFQ2thSE92c3Zxdm5EaWE0cjc4QnZkdEVNWVAyaEE?oc=5",
-          "published": "2026-12-24T21:05+09:00",
-          "count": 5
-        },
-        {
-          "title": "기관 1.5조원 순매수에 코스피 이틀 연속 상승…5246.43 마감",
-          "source": "https://www.theconnectmoney.com/",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80OExHUzN0ZFBSbDd6b295S0ZWamM2X0dMYURValhkWFFGTHhxaE4yczVyR1YtczA2b2dVWEtiX3FBSlNab0JaZmh3c2RUa2FHbW9DWjAwLUVkb29LR0ZMWg?oc=5",
-          "published": "2026-12-24T16:59+09:00",
-          "count": 5
+          "title": "증권사 2026년 코스피 전망 빗나가…실제 고점 9000선",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wSlpTaGtlVko1bldqczJNWGlRZDRCOXdrWTFJRlJJaG1WbEQxWnRDNUJramI3WXVoWXU4RnB4VFM5U2h3b0tJcTRSYw?oc=5",
+          "published": "2026-12-25T15:09+09:00",
+          "count": 3
         }
       ]
     },
@@ -61,21 +61,21 @@
           "source": "산경투데이",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTC1NeWdRTHo1MThSNVh6VE5CNXZ5ck5Zc3RlakdvVVc2WWtVWXNuUURMNTlQRW5UdW9EbWtBaTdmMG9NblhiVEdzNG81bWdIVzZGdS1xZDBBQktiMUtWWFl5ZmFJeHR2Q3lONHJ0SHTSAXRBVV95cUxNRlkxeTRzMS1kREZZUnV3NUVMSGg2b2x4REV2SFFPWFdyczRwSlFwMWR0VG8xVXdTVnplV0FDNktwMzUzc1R5SWJMSVpqT3M3cl9BLW8xQWljaVF3MThnMFJNa05vUzVudDVtRmJrbHR1RTJUbQ?oc=5",
           "published": "2026-12-25T10:51+09:00",
-          "count": 12
+          "count": 11
         },
         {
-          "title": "뉴욕증시 산타랠리 첫날 상승…다우 5만539, 반도체지수는 0.9% 하락",
-          "source": "ISSUE ON (이슈온)",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00NmV6c3FjSmUyZXktWE15Tm14ZUhlYTdFcEdOQ2hKNnJfQ3F0dWh5ZXltUzF5NTdqMnByUG10b0NrMU9tVGJkYU02Sm1Ic1VjaEZLcVdrS2xOOEppTFVNeWtMaG9RaG1ESGln?oc=5",
-          "published": "2026-12-25T07:38+09:00",
-          "count": 5
+          "title": "AI주 저가매수에 뉴욕증시 상승…나스닥 0.6%↑",
+          "source": "중소기업신문",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JRkRWb0wwdHNmUm9TeXZWVnlfd0ZWa0l4YzQ5bVBjUUtQV1JFR0JaN2l3Tl9lM0RCbks1MS10S0RPdW5uUmVnWXpOdmdKT2YxNjM4OVVGZzVUa3RpN3ZpaHU3WFNuSkZwd1U0bERR?oc=5",
+          "published": "2026-12-25T13:43+09:00",
+          "count": 6
         },
         {
-          "title": "뉴욕증시, 미·중 무역휴전 6개월 연장에 상승 마감",
-          "source": "이코노미블록",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJcWV2NGpfUDliQWFtQVlyQ3hPSlQtWmRmcnhFRVZ6eGhLWVpaRmVnSHFOZUdXZlgzSUpBOUFlRFF3RTEyQWJsWnFBMnJLcUhL?oc=5",
-          "published": "2026-12-25T04:15+09:00",
-          "count": 4
+          "title": "트럼프 반도체 수출통제법 서명 예고에도 뉴욕증시 상승…산타랠리 첫날 순항",
+          "source": "https://www.theconnectmoney.com/",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Icll3UWlKVEE1MEMxcFFPYjJSUHo4MFphR2VmYUJub0x6RzBBbHY4NXFmWC1JWWZ2aXhoMDM4bFB0bExfdm9pUW10MjFTSF9ORk9YcTUtdmhndGNrVElNVw?oc=5",
+          "published": "2026-12-25T11:40+09:00",
+          "count": 3
         }
       ]
     }
