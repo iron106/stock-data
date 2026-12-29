@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:50+09:00",
+  "updated_at": "2026-12-29T16:18+09:00",
   "rule_followed (매수일만, 상위3)": {
     "trades": 72,
     "days": 24,
@@ -17,20 +17,20 @@
     "sum_net_pct": -4.25
   },
   "all_days (쉬는 날 포함, 상위3)": {
-    "trades": 84,
-    "days": 28,
-    "avg_net_pct": -0.019,
-    "hit_rate_pct": 45.2,
-    "avg_vs_random_pctp": 0.287,
-    "sum_net_pct": -1.62
+    "trades": 87,
+    "days": 29,
+    "avg_net_pct": -0.071,
+    "hit_rate_pct": 46.0,
+    "avg_vs_random_pctp": 0.236,
+    "sum_net_pct": -6.17
   },
   "skip_days_only (쉬는 날 성과 확인용)": {
-    "trades": 12,
-    "days": 4,
-    "avg_net_pct": -0.003,
-    "hit_rate_pct": 41.7,
-    "avg_vs_random_pctp": 0.167,
-    "sum_net_pct": -0.04
+    "trades": 15,
+    "days": 5,
+    "avg_net_pct": -0.306,
+    "hit_rate_pct": 46.7,
+    "avg_vs_random_pctp": -0.107,
+    "sum_net_pct": -4.59
   },
   "backtest_reference": "개발 +0.06~0.12% / 검증 +0.34~0.65%, 적중률 49~60% (RESULTS.md 4차)",
   "monthly": {
@@ -85,6 +85,11 @@
         "kospi_pct": -0.76,
         "cash": true,
         "beat_kospi": true
+      },
+      {
+        "week": "2026-12-28",
+        "status": "보유 중 (다음 주 첫 거래일에 채점)",
+        "picks": 0
       }
     ],
     "scored_weeks": 5,
