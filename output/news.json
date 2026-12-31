@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-31T11:31+09:00",
+  "generated_at": "2026-12-31T22:26+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "인기협, 네이버·두나무 결합 불허에 유감표명…\"금융혁신 제약\"",
-          "source": "연합뉴스",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528636",
+          "title": "한은-예보 등 6곳 노조 “지방이전 원점 재검토를”…연대 투쟁",
+          "source": "동아일보",
+          "link": "https://n.news.naver.com/mnews/article/020/0003773826",
           "published": null,
-          "count": 134
+          "count": 76
         },
         {
-          "title": "尹정부 ‘YTN 민영화’ 뒤집었다…유진이엔티 최대주주 지위 박탈",
-          "source": "중앙일보",
-          "link": "https://n.news.naver.com/mnews/article/025/0003576383",
+          "title": "조현준 효성 회장 “AI 시대 앞서가는 기업으로… 새로운 인재상은 ‘AI 에이스’”",
+          "source": "조선일보",
+          "link": "https://n.news.naver.com/mnews/article/023/0004018569",
           "published": null,
-          "count": 91
+          "count": 33
         },
         {
-          "title": "'강남 1호' 반포현대 재초환 부담금 2억 1천850만 원 부과",
-          "source": "MBC",
-          "link": "https://n.news.naver.com/mnews/article/214/0001545526",
-          "published": null,
-          "count": 47
-        },
-        {
-          "title": "'놓친 실손보험금 한눈에'…2027년 달라지는 보험 제도는",
+          "title": "지방 이전 공공기관 140곳 고시…34곳 법령 개정 후 추진",
           "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005862410",
+          "link": "https://n.news.naver.com/mnews/article/277/0005862910",
           "published": null,
-          "count": 29
+          "count": 31
         },
         {
-          "title": "\"첫차 타고 출근하면 교통비 반값\"…모두의카드, 새벽 4시부터 추가 환급",
-          "source": "머니투데이",
-          "link": "https://n.news.naver.com/mnews/article/008/0005462261",
+          "title": "골프장 캐디피도 카드·간편결제 된다…표준약관 개정",
+          "source": "한겨레",
+          "link": "https://n.news.naver.com/mnews/article/028/0002839347",
+          "published": null,
+          "count": 26
+        },
+        {
+          "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
+          "source": "한국경제",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371953",
           "published": null,
           "count": 26
         }
@@ -43,7 +43,29 @@
     },
     {
       "title": "국내 증시",
-      "items": []
+      "items": [
+        {
+          "title": "“믿을 건 역시 반도체?”…투자자 75% ‘코스피 강세’ 전망",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rd0hZZDBuZlZFWURvVjNoUHJGQjhlUDlYQTBEMXBYZ1NvNFoxa2lFajNScE5lTmMxMTVOU2hzcmo1c3NFMDFPMVVYUjV3c21nLUs4cw?oc=5",
+          "published": "2026-12-31T16:19+09:00",
+          "count": 6
+        },
+        {
+          "title": "2026년 코스피 결산 및 2027년 증시 전망 (feat. 삼성전자, SK하이닉스)",
+          "source": "뉴닉",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42QkxsMVFHbnJxNnRFS25BVjJqbFZ5YXVVRVlFVmN5aGJWQ3NENk91UXdIZHltMkg5bXFxUm55UGw3dVBLLVlUUlFPZEh1ZkNmRWxr?oc=5",
+          "published": "2026-12-31T15:46+09:00",
+          "count": 4
+        },
+        {
+          "title": "KB증권, 1월 코스피 4800~6500 전망…첫 10거래일 관건",
+          "source": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Sb05WWGJjbTkyUkRib2FfcXFvTW0tWlJIN09qR2s4Zi1sV2YtbGpBVmxPbWRWWDhqc0hranJiOGdfc1hqRURKaDhETjUxdFhCM0VDZA?oc=5",
+          "published": "2026-12-31T11:58+09:00",
+          "count": 4
+        }
+      ]
     },
     {
       "title": "미국 증시",
@@ -51,23 +73,23 @@
         {
           "title": "뉴욕증시 사흘 연속 하락…다우 0.98% 내려 5만선 깨져",
           "source": "공감신문",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbjJnVUxIeGViY3ZrZDFpWllmZ3ctZ3NiVk9JRnBrMUxGNGtGVmhQR0pkZWk3RlBJSGl3U2Z5ZmItSVVlRnliWjNoU2VGbzJLTXlaRFJfOGlXSGlvNXpOYnF3eUJmVkk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TcFlheW96b216LXE5MGxKbmQwakxxVXBUaENUeWJvN0NsYk1mYWFPOWRGTTB3X3M3QjZVNS1LX2NIbDB3eUw0T3dHT09NVlluN2U0Z01LWHBsR2V0dXdnaG5NTGZuV1dL?oc=5",
           "published": "2026-12-31T11:22+09:00",
-          "count": 20
+          "count": 19
         },
         {
-          "title": "[해외시황] 뉴욕증시, 연준 추가 긴축·AI 불확실성에 '하락'…나스닥 0.83%↓",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rZ19DdjhfbThDOWpRajgzQjJBcEhmQ2t4VGpXR2tScFBrbEE3VHZTNlF1dlJIaDM0SVB6STFKa2lJTVhLMTRtNU03Q09PVXlBM3QwOFlDY2drTzY1MzJ2d2hjcC1rcldsMkV2X2NwbXRHUQ?oc=5",
-          "published": "2026-12-31T08:23+09:00",
-          "count": 9
-        },
-        {
-          "title": "뉴욕증시, 연준 의사록 앞두고 혼조 출발…나스닥 0.15% 올라",
-          "source": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TaktSWlBlaF9PRG1MZjVpajluUU9peXpiaFZ2NGwxTjBwb2UzOTRrbWpGRDNvY1U3QXJKZGUxMWd0RVN4d0s5ci1rdlJuaU1xVXVUbDY0Tmx4MjNILTkyNHI3RG4weFk?oc=5",
-          "published": "2026-12-31T07:21+09:00",
+          "title": "뉴욕증시, FOMC 의사록 앞두고 혼조…나스닥 0.11%↑",
+          "source": "뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNm9veTdmSkFsOEF3RHd1U1d2MlFlWkQ1aEpqNW9QODV1NmNZTi1oQXNXSGtkNk5vbk5Na3RXMlptUUx5TUdVeUhMb1JuSXZUV0FIMkhicmxZeEMtR1Q5b0daVzUtU2lXZHZLdg?oc=5",
+          "published": "2026-12-31T00:33+09:00",
           "count": 6
+        },
+        {
+          "title": "뉴욕증시 선물 하락...국제유가 5% 급등·연준 긴축 우려",
+          "source": "더페어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRMDFmQy10SDRZNXhCSXhxQ2EwZnZJU09QRW5BLVJ1Umw2TWdrOUhzTUZGRkJRaWxOZG13dGF0Nzh0SUFGRXBpRmdoZ21CT3MwLVBEZTRHTXRxZU1tUi1ZY0JabDVtYXZySk05RFdUMGrSAXRBVV95cUxPR2FkRGZqbjJFS3Rhc3lDaU5JNUVoREpzNl9teENTaHdDNUE2WGgwamozeGRILVF4LUpNSEdud3RlTzZsRmhpTFBrc2dVUHhIRXR6VDFlZkdpVHVrR2t5VkpUVFBaVDd3bEoyQmxxWWhsSXNxOQ?oc=5",
+          "published": "2026-12-31T20:13+09:00",
+          "count": 4
         }
       ]
     }
