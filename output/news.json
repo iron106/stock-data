@@ -1,43 +1,36 @@
 {
-  "generated_at": "2026-12-31T22:26+09:00",
+  "generated_at": "2027-01-01T11:40+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "한은-예보 등 6곳 노조 “지방이전 원점 재검토를”…연대 투쟁",
-          "source": "동아일보",
-          "link": "https://n.news.naver.com/mnews/article/020/0003773826",
-          "published": null,
-          "count": 76
-        },
-        {
-          "title": "조현준 효성 회장 “AI 시대 앞서가는 기업으로… 새로운 인재상은 ‘AI 에이스’”",
-          "source": "조선일보",
-          "link": "https://n.news.naver.com/mnews/article/023/0004018569",
-          "published": null,
-          "count": 33
-        },
-        {
-          "title": "지방 이전 공공기관 140곳 고시…34곳 법령 개정 후 추진",
+          "title": "새해부터 휘발유 최고가격 해제…경유·등유는 유지",
           "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005862910",
+          "link": "https://n.news.naver.com/mnews/article/277/0005863187",
           "published": null,
-          "count": 31
+          "count": 86
         },
         {
-          "title": "골프장 캐디피도 카드·간편결제 된다…표준약관 개정",
-          "source": "한겨레",
-          "link": "https://n.news.naver.com/mnews/article/028/0002839347",
+          "title": "\"밀실 지방 이전 반대\"…눈 내리는 거리로 나온 금융권",
+          "source": "뉴시스",
+          "link": "https://n.news.naver.com/mnews/article/003/0014417375",
           "published": null,
-          "count": 26
+          "count": 77
         },
         {
-          "title": "1200원 안착 vs 1500원 돌파…원·달러 환율 '엇갈린 전망'",
-          "source": "한국경제",
-          "link": "https://n.news.naver.com/mnews/article/015/0005371953",
+          "title": "KAI, KF-21 양산 첫해 8대 인도 완료…목표 100% 달성",
+          "source": "이데일리",
+          "link": "https://n.news.naver.com/mnews/article/018/0006433399",
           "published": null,
-          "count": 26
+          "count": 23
+        },
+        {
+          "title": "송미령 \"올해 농정 대전환 성과 체감…농가 안전망 강화·농협 개혁 속도\"",
+          "source": "뉴스1",
+          "link": "https://n.news.naver.com/mnews/article/421/0009375705",
+          "published": null,
+          "count": 11
         }
       ]
     },
@@ -45,25 +38,11 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "“믿을 건 역시 반도체?”…투자자 75% ‘코스피 강세’ 전망",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rd0hZZDBuZlZFWURvVjNoUHJGQjhlUDlYQTBEMXBYZ1NvNFoxa2lFajNScE5lTmMxMTVOU2hzcmo1c3NFMDFPMVVYUjV3c21nLUs4cw?oc=5",
-          "published": "2026-12-31T16:19+09:00",
-          "count": 6
-        },
-        {
-          "title": "2026년 코스피 결산 및 2027년 증시 전망 (feat. 삼성전자, SK하이닉스)",
-          "source": "뉴닉",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42QkxsMVFHbnJxNnRFS25BVjJqbFZ5YXVVRVlFVmN5aGJWQ3NENk91UXdIZHltMkg5bXFxUm55UGw3dVBLLVlUUlFPZEh1ZkNmRWxr?oc=5",
-          "published": "2026-12-31T15:46+09:00",
-          "count": 4
-        },
-        {
-          "title": "KB증권, 1월 코스피 4800~6500 전망…첫 10거래일 관건",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Sb05WWGJjbTkyUkRib2FfcXFvTW0tWlJIN09qR2s4Zi1sV2YtbGpBVmxPbWRWWDhqc0hranJiOGdfc1hqRURKaDhETjUxdFhCM0VDZA?oc=5",
-          "published": "2026-12-31T11:58+09:00",
-          "count": 4
+          "title": "롤러코스터 코스피에 5대 증권사 순익 ‘반토막’…올해도 24% 추가 급감 전망",
+          "source": "뉴스로드",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1od09uQTFldlAtVU1ka3VRdXRRLWJPOEtzZkJTWF8wcC01MlZnS2I2QVpZOEVGS1hnQl9YY0tyc0VMeXZvaE42eWx1TWR2MjVBWUFneDFkQnNyYUxuVGJJMmtnZVIyaFVWM2N30gFvQVVfeXFMUFpHV3FlMFhrLXpwUk5pV01icG9abVVSclVCTTdCR194VmdLdVZUeUlmQmJwdGZvMVZXNlhnMUtkNHRwQmtVNGlUSVEyYlIxN0lPdm9OMjZiOXlaX21BbmxXbFExNDB0eURtZ3pIbHdz?oc=5",
+          "published": "2027-01-01T09:20+09:00",
+          "count": 3
         }
       ]
     },
@@ -71,25 +50,25 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "뉴욕증시 사흘 연속 하락…다우 0.98% 내려 5만선 깨져",
-          "source": "공감신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TcFlheW96b216LXE5MGxKbmQwakxxVXBUaENUeWJvN0NsYk1mYWFPOWRGTTB3X3M3QjZVNS1LX2NIbDB3eUw0T3dHT09NVlluN2U0Z01LWHBsR2V0dXdnaG5NTGZuV1dL?oc=5",
-          "published": "2026-12-31T11:22+09:00",
-          "count": 19
+          "title": "뉴욕증시, 나흘 연속 하락…’산타’ 없이 마무리",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZklnRFhEY2VvNGJhcTRNaUZUMHNCVFBBNTJRRDF3ZkhKWXcteXhmMVpwUmZfdUtGX3dNcGRQd25QQ2N3NldSN3BRNjNXVlhwV0tTdmlFSlQ0SkRQOTlmUWNkdFBfSU0?oc=5",
+          "published": "2027-01-01T10:46+09:00",
+          "count": 8
         },
         {
-          "title": "뉴욕증시, FOMC 의사록 앞두고 혼조…나스닥 0.11%↑",
-          "source": "뉴시안",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNm9veTdmSkFsOEF3RHd1U1d2MlFlWkQ1aEpqNW9QODV1NmNZTi1oQXNXSGtkNk5vbk5Na3RXMlptUUx5TUdVeUhMb1JuSXZUV0FIMkhicmxZeEMtR1Q5b0daVzUtU2lXZHZLdg?oc=5",
-          "published": "2026-12-31T00:33+09:00",
-          "count": 6
+          "title": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감…나스닥 0.96%↓",
+          "source": "프라임경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BWUhPRjRRQ0oyWmFKSWd1aTZXVHF0MldsNnowdEFvbWFsdU9iMU9DTG8xTmxDNjhKOXRRUU9XZlVHZ2hwR2FkUUlUZEdwVFU1OERYSVlGOXpKcTd5QWRhZTFvOWNqRV9Uak9sWA?oc=5",
+          "published": "2027-01-01T10:05+09:00",
+          "count": 5
         },
         {
-          "title": "뉴욕증시 선물 하락...국제유가 5% 급등·연준 긴축 우려",
-          "source": "더페어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRMDFmQy10SDRZNXhCSXhxQ2EwZnZJU09QRW5BLVJ1Umw2TWdrOUhzTUZGRkJRaWxOZG13dGF0Nzh0SUFGRXBpRmdoZ21CT3MwLVBEZTRHTXRxZU1tUi1ZY0JabDVtYXZySk05RFdUMGrSAXRBVV95cUxPR2FkRGZqbjJFS3Rhc3lDaU5JNUVoREpzNl9teENTaHdDNUE2WGgwamozeGRILVF4LUpNSEdud3RlTzZsRmhpTFBrc2dVUHhIRXR6VDFlZkdpVHVrR2t5VkpUVFBaVDd3bEoyQmxxWWhsSXNxOQ?oc=5",
-          "published": "2026-12-31T20:13+09:00",
-          "count": 4
+          "title": "연준 추가 인상 시사에 뉴욕증시 사흘째 하락",
+          "source": "AMEET MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03WTFWN1Z6R1ZMdzBzTlNFemhXNzdqaTYyRXNoT2hCZU1Rcml2c1FSa2xha0pfZHdoODRTbWlsX2JlZldrdE9kSGtuUzRjNVpIM04xTFdjdFN0TTMxZDFkbWswRDRkYnlJd1duM0duV0FqR05FQUhV?oc=5",
+          "published": "2027-01-01T04:16+09:00",
+          "count": 3
         }
       ]
     }
