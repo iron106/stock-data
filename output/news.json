@@ -1,36 +1,36 @@
 {
-  "generated_at": "2027-01-01T11:40+09:00",
+  "generated_at": "2027-01-01T22:55+09:00",
   "sections": [
     {
       "title": "🔥 오늘 경제 핵심 (많이 다룬 순)",
       "items": [
         {
-          "title": "새해부터 휘발유 최고가격 해제…경유·등유는 유지",
-          "source": "아시아경제",
-          "link": "https://n.news.naver.com/mnews/article/277/0005863187",
+          "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+          "source": "한겨레",
+          "link": "https://n.news.naver.com/mnews/article/028/0002839460",
           "published": null,
-          "count": 86
+          "count": 90
         },
         {
-          "title": "\"밀실 지방 이전 반대\"…눈 내리는 거리로 나온 금융권",
-          "source": "뉴시스",
-          "link": "https://n.news.naver.com/mnews/article/003/0014417375",
+          "title": "지난해 수출 1조 1,931억 달러...세계 4위 전망",
+          "source": "YTN",
+          "link": "https://n.news.naver.com/mnews/article/052/0002454773",
           "published": null,
-          "count": 77
+          "count": 76
         },
         {
-          "title": "KAI, KF-21 양산 첫해 8대 인도 완료…목표 100% 달성",
-          "source": "이데일리",
-          "link": "https://n.news.naver.com/mnews/article/018/0006433399",
+          "title": "美 마러라고 간 정용진… 트럼프·머스크 만난다",
+          "source": "서울신문",
+          "link": "https://n.news.naver.com/mnews/article/081/0003714047",
           "published": null,
-          "count": 23
+          "count": 66
         },
         {
-          "title": "송미령 \"올해 농정 대전환 성과 체감…농가 안전망 강화·농협 개혁 속도\"",
-          "source": "뉴스1",
-          "link": "https://n.news.naver.com/mnews/article/421/0009375705",
+          "title": "조원태 한진그룹 회장, '하나된 대한항공' 새로운 비행 시작[2027 주목할 인물]",
+          "source": "아이뉴스24",
+          "link": "https://n.news.naver.com/mnews/article/031/0001088776",
           "published": null,
-          "count": 11
+          "count": 15
         }
       ]
     },
@@ -38,11 +38,11 @@
       "title": "국내 증시",
       "items": [
         {
-          "title": "롤러코스터 코스피에 5대 증권사 순익 ‘반토막’…올해도 24% 추가 급감 전망",
-          "source": "뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1od09uQTFldlAtVU1ka3VRdXRRLWJPOEtzZkJTWF8wcC01MlZnS2I2QVpZOEVGS1hnQl9YY0tyc0VMeXZvaE42eWx1TWR2MjVBWUFneDFkQnNyYUxuVGJJMmtnZVIyaFVWM2N30gFvQVVfeXFMUFpHV3FlMFhrLXpwUk5pV01icG9abVVSclVCTTdCR194VmdLdVZUeUlmQmJwdGZvMVZXNlhnMUtkNHRwQmtVNGlUSVEyYlIxN0lPdm9OMjZiOXlaX21BbmxXbFExNDB0eURtZ3pIbHdz?oc=5",
-          "published": "2027-01-01T09:20+09:00",
-          "count": 3
+          "title": "롤러코스터 韓증시…올해 증권사 순익 24% 급감 전망",
+          "source": "서플 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14NTUzazZSSWdZQXBTcDNDb1ZpRi0zSjd4UWZoOWJtb1FNY2xfRTlUTjU0M0ctY0lpMk5lNm9uZjRvem0zMFhDajNZa3pkeXY1UEJpZndqNmowZnBH?oc=5",
+          "published": "2027-01-01T15:20+09:00",
+          "count": 4
         }
       ]
     },
@@ -50,24 +50,24 @@
       "title": "미국 증시",
       "items": [
         {
+          "title": "이란 공격 검토 보도에 유가 7% 급등…뉴욕증시 나흘째 하락 마감",
+          "source": "콕스뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfY2dZS0tFQi1sUUc0Sm1RcFZBRVFrM3Q1alNPbFlfZm9FdmNoQ0lZdFBqRHBCT2FmRzBxYzhSalZ4Qmp3bzFJVFVaQmNWUXJmQWxoVG8yd0xzcl9UR3hPZVNjR2Y0S3djdUE?oc=5",
+          "published": "2027-01-01T16:21+09:00",
+          "count": 9
+        },
+        {
           "title": "뉴욕증시, 나흘 연속 하락…’산타’ 없이 마무리",
           "source": "연합뉴스TV",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZklnRFhEY2VvNGJhcTRNaUZUMHNCVFBBNTJRRDF3ZkhKWXcteXhmMVpwUmZfdUtGX3dNcGRQd25QQ2N3NldSN3BRNjNXVlhwV0tTdmlFSlQ0SkRQOTlmUWNkdFBfSU0?oc=5",
           "published": "2027-01-01T10:46+09:00",
-          "count": 8
+          "count": 9
         },
         {
-          "title": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감…나스닥 0.96%↓",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BWUhPRjRRQ0oyWmFKSWd1aTZXVHF0MldsNnowdEFvbWFsdU9iMU9DTG8xTmxDNjhKOXRRUU9XZlVHZ2hwR2FkUUlUZEdwVFU1OERYSVlGOXpKcTd5QWRhZTFvOWNqRV9Uak9sWA?oc=5",
-          "published": "2027-01-01T10:05+09:00",
-          "count": 5
-        },
-        {
-          "title": "연준 추가 인상 시사에 뉴욕증시 사흘째 하락",
-          "source": "AMEET MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03WTFWN1Z6R1ZMdzBzTlNFemhXNzdqaTYyRXNoT2hCZU1Rcml2c1FSa2xha0pfZHdoODRTbWlsX2JlZldrdE9kSGtuUzRjNVpIM04xTFdjdFN0TTMxZDFkbWswRDRkYnlJd1duM0duV0FqR05FQUhV?oc=5",
-          "published": "2027-01-01T04:16+09:00",
+          "title": "뉴욕증시 2026년 마지막 날 나흘째 하락, S&P500 연간 6.14% 상승에 그쳐",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMXRpeWhYR1RYN1BsYlJybzZhWFJDZDM1eUVBS1A1dEJFNzRRZThlazhzWlhPYjNUQTVuUndIYmxCc2hqRnJuSnVaN1JZSDNPMlVrNzhpMThIOXNNMmVaYWJkNUNTS2M?oc=5",
+          "published": "2027-01-01T11:57+09:00",
           "count": 3
         }
       ]
